@@ -16,11 +16,18 @@ Mid-funnel volumes are down YoY as bidding shifts to the new interest form, whic
 
 ## Key takeaways
 
+### What's working
+
+1. **Adding a down-funnel goal is lifting traffic quality.** The interest form gives bidding a deeper conversion to optimise toward for the first time. Spend is moving away from cheap, high-volume clicks and toward users who raise their hand: 1,973 submits so far at about $96 each, 92% of them through PMax (1,819). Each mid-funnel action costs more, but the traffic behind it is more likely to be a real prospect. The application data will show how far that quality carries through.
+2. **South Asia is an efficient lead engine.** Cost per form submit is $18 in Bangladesh, $42 in Nepal and $44 in India, well under the $96 average. India alone delivered 1,307 submits, two thirds of the total.
+
+### Watch-outs
+
 1. **The interest form is new this season.** It was not yet available in SEM1 2026, so there is no YoY comparison. So far it has brought 1,973 submits at about $96 each, 1,307 of them from India.
 2. **Part of the mid-funnel drop is a change in what the campaigns optimise for.** With no interest form in SEM1 2026, automated bidding (PMax especially) had only mid-funnel events to chase, so course-guide downloads and studylink clicks were inflated: India PMax alone logged 2.93M downloads. In SEM1 2027 the form gives bidding a deeper goal, and PMax now drives 92% of submits (1,819 of 1,973). Fewer, higher-intent mid-funnel actions are the expected result. Read the YoY fall in downloads and studylinks as a shift in signal, not purely as weaker performance. The real test is cost per application once Fed Uni data arrives.
 3. **Studylink cost is up about 12x** ($9.40 → $116.70). The bidding shift accounts for much of this in South Asia, where form submits have picked up the slack. It does not explain Vietnam (29 studylinks, 2 form submits) or Onshore (71 studylinks, 5 form submits), where both mid- and down-funnel events are weak.
 
-To check before presenting takeaway 2: confirm in Google Ads that file download / studylink were the primary conversion goals in SEM1 2026, and that the interest form is the primary goal in SEM1 2027.
+To check before presenting watch-out 2 and what's working 1: confirm in Google Ads that file download / studylink were the primary conversion goals in SEM1 2026, and that the interest form is the primary goal in SEM1 2027.
 
 ## Spend by market
 
