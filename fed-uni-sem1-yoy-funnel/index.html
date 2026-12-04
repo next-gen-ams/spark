@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fed Uni SEM1 YoY Funnel</title>
+<link rel="stylesheet" href="assets/workspace.css">
+<style>
+/* VOICE: GMS internal reporting, calm and numbers first
+   IDEA: Frost Glass workspace holding the mirrored YoY funnel cards
+   PICTURE: per-market mirrored bars, deep orange SEM1 2026 left, Active Blue SEM1 2027 right
+   COLOUR and TYPE: Active Blue header, mist coral/sky canvas, glass panels; DM Sans
+   LAYOUT: header, sticky section nav, overview panels then region groups, KMT footer */
+html,body{margin:0}body{overflow-x:clip}
+.gfw{--y26:#c54311;--y26s:#eda283;--y27:#007fc8;--y27s:#7cc3ea;--up:#b42318;--dn:#1d7a4c;--pend:rgb(37 40 43 / .07)}
+.gfw[data-theme=dark]{--y26:#ff7a4a;--y26s:#b5694c;--y27:#4cb3f0;--y27s:#3f7fa6;--up:#ff8a7a;--dn:#6fd3a0;--pend:rgb(255 255 255 / .08)}
+.gfw *{min-width:0}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.mut{color:var(--gfw-muted)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.gfw-header{justify-content:flex-start}
+.hdiv{width:1px;height:30px;background:rgb(255 255 255 / .55)}
+.gfw-header .gfw-header-detail{margin-left:auto;font-size:13px}
+.gfw-menu{margin-left:auto;padding:8px 14px;border-radius:10px;border:1px solid rgb(255 255 255 / .7);background:#006fab;color:#fff;font-weight:600;cursor:pointer}
+.gfw-content>section{scroll-margin-top:16px}
+@media(max-width:900px){.hdiv{display:none}.gfw-header{gap:10px 12px}.gfw-header h1{flex:1 1 160px;font-size:18px}.gfw-menu{margin-left:0}.gfw-header .gfw-header-detail{order:5;margin-left:0;font-size:12px}}
+.gfw-content h2{margin:0 0 6px;font-weight:700}
+.gfw-content h3.reg{font-size:22px;margin:36px 0 14px;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.gfw[hidden]{display:none!important}
+/* Password gate: client-side only, not access control. The data is still readable in the page source and the repository. */
+.gate-wrap{align-items:center;justify-content:center;padding:24px 16px}
+.gate-card{width:min(420px,100%);border:1px solid var(--gfw-edge);border-radius:16px;background:var(--gfw-strong);box-shadow:var(--gfw-shadow);overflow:hidden;backdrop-filter:blur(26px) saturate(120%);-webkit-backdrop-filter:blur(26px) saturate(120%)}
+.gate-head{display:flex;align-items:center;gap:12px;padding:16px 20px;background:var(--gfw-header)}
+.gate-head img{height:28px;width:auto}.gate-head span{color:#fff;font-weight:700;font-size:17px;line-height:1.2}
+.gate-body{display:grid;gap:12px;padding:20px}.gate-body p{margin:0;color:var(--gfw-muted)}
+.gate-body label{font-weight:650;font-size:13px}
+.gate-body input[type=password]{min-height:44px;padding:8px 12px;border:1px solid var(--gfw-control-edge);border-radius:10px;background:var(--gfw-control);color:var(--gfw-ink);font-size:16px}
+.gate-remember{display:flex;align-items:center;gap:8px;font-weight:500!important;color:var(--gfw-muted)}
+.gate-error{min-height:1.3em;color:#b42318;font-size:13px;font-weight:600}
+.gfw[data-theme=dark] .gate-error{color:#ff8a7a}
+</style>
+</head>
+<body>
+<div class="gfw gate-wrap" data-theme="light" id="gate">
+<form class="gate-card" id="gate-form" autocomplete="on">
+<div class="gate-head"><img src="assets/gms-logo-white.png" alt="GMS" width="116" height="28"><span>Fed Uni SEM1 YoY Funnel</span></div>
+<div class="gate-body">
+<p>Enter the shared password to view this report.</p>
+<label for="gate-pw">Password</label>
+<input id="gate-pw" type="password" autocomplete="current-password" required maxlength="128" aria-describedby="gate-error">
+<label class="gate-remember" for="gate-remember"><input id="gate-remember" type="checkbox" checked> Remember this device for 7 days</label>
+<button class="gfw-button gfw-button-primary" type="submit" id="gate-submit">View report</button>
+<p class="gate-error" id="gate-error" role="alert"></p>
+</div>
+</form>
+</div>
+<div class="gfw" data-theme="light" id="app" hidden>
+<div class="gfw-shell">
+<header class="gfw-header">
+<img class="gfw-logo" src="assets/gms-logo-white.png" alt="GMS">
+<span class="hdiv" aria-hidden="true"></span>
+<h1>Fed Uni SEM1 YoY Funnel</h1>
+<span class="gfw-header-detail">SEM1 2026 full season vs SEM1 2027 to 30 Nov</span>
+<button class="gfw-menu" type="button" aria-expanded="false" aria-controls="nav" id="menuBtn">Sections</button>
+</header>
+<div class="gfw-layout">
+<nav class="gfw-nav" id="nav" aria-label="Report sections">
+<a href="#overview" aria-current="page">Overview</a>
+<a href="#onshore">Onshore</a>
+<a href="#south-asia">South Asia</a>
+<a href="#south-east-asia">South East Asia</a>
+<a href="#china-hong-kong">China &amp; Hong Kong</a>
+<a href="#notes">Data notes</a>
+</nav>
+<main class="gfw-content">
+
+<style>
+.lede{max-width:72ch;margin:0 0 14px;color:var(--gfw-muted)}
+.finding{font-size:17px;font-weight:600;margin:0 0 6px;max-width:72ch}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;margin-bottom:18px;color:var(--gfw-muted)}
+.kpis,.regions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.regions{margin-top:16px}
+.kpi.gfw-panel{padding:16px 18px}
+.kpi .l{font-size:13px;color:var(--gfw-muted)}
+.kpi .v{font-size:clamp(17px,1.9vw,22px);font-weight:700;margin:4px 0 2px;display:flex;flex-wrap:wrap;gap:0 6px}
+.kpi .s{font-size:13px}
+.take{margin-top:16px}.take h3{margin:0 0 6px;font-size:15px}.take ul{margin:0;padding-left:18px}.take li{margin:5px 0}
+@media(max-width:1150px){.kpis,.regions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="overview">
+<h2>Overview</h2>
+<p class="finding">Mid-funnel volumes are down YoY as bidding shifts to the new interest form, which is delivering leads at about $96 each.</p>
+<p class="lede">SEM1 2026 is the full season; SEM1 2027 is to date (15 Sep – 30 Nov 2026), so spend is not like-for-like. Compare the cost-per columns, not the raw volumes.</p>
+<div class="legend"><span><span class="dot" style="background:var(--y26)"></span>SEM1 2026 · full season</span><span><span class="dot" style="background:var(--y27)"></span>SEM1 2027 · to date (15 Sep – 30 Nov)</span><span>Cost per: <b style="color:var(--dn)">green</b> = cheaper, <b style="color:var(--up)">red</b> = dearer</span><span><b>Filled tag</b> = channel used in that year only</span><span><b>n/a</b> = interest form not yet available in SEM1 2026</span></div>
+<div class="kpis" id="kpis"></div>
+<div class="regions" id="regions"></div>
+<div class="gfw-panel take">
+<h3>Key takeaways</h3>
+<ul>
+<li><b>The interest form is new this season.</b> It was not yet available in SEM1 2026, so there is no YoY comparison. So far it has brought 1,973 submits at about $96 each, 1,307 of them from India.</li>
+<li><b>Part of the mid-funnel drop is a change in what the campaigns optimise for.</b> With no interest form in SEM1 2026, automated bidding (PMax especially) had only mid-funnel events to chase, so course-guide downloads and studylink clicks were inflated: India PMax alone logged 2.93M downloads. In SEM1 2027 the form gives bidding a deeper goal, and PMax now drives 92% of submits (1,819 of 1,973). Fewer, higher-intent mid-funnel actions are the expected result. Read the YoY fall in downloads and studylinks as a shift in signal, not purely as weaker performance. The real test is cost per application once Fed Uni data lands on Monday.</li>
+<li><b>Studylink cost is up about 12x</b> ($9.40 → $116.70). The bidding shift accounts for much of this in South Asia, where form submits have picked up the slack. It does not explain Vietnam (29 studylinks, 2 form submits) or Onshore (71 studylinks, 5 form submits), where both mid- and down-funnel events are weak.</li>
+</ul>
+</div>
+</section>
+
+<style>
+.card.gfw-panel{margin-bottom:16px}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.hd h4{margin:0;font-size:19px}
+.sb{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.sb .chg{color:var(--gfw-muted);font-weight:600}
+.tags{display:grid;gap:5px;margin:10px 0 4px;font-size:12px}
+.tags div{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.tags .yl{width:74px;color:var(--gfw-muted)}
+.tag{padding:1px 8px;border-radius:99px;border:1px solid var(--gfw-line);background:var(--gfw-control)}
+.tag.o{border-color:color-mix(in srgb,var(--y26) 45%,transparent)}.tag.g{border-color:color-mix(in srgb,var(--y27) 45%,transparent)}
+.tag.o.only{background:color-mix(in srgb,var(--y26) 16%,var(--gfw-control));font-weight:650}.tag.g.only{background:color-mix(in srgb,var(--y27) 16%,var(--gfw-control));font-weight:650}
+.stg{font-size:12px;color:var(--gfw-muted);margin:14px 0 4px;display:grid;grid-template-columns:minmax(0,1fr) 160px;gap:10px}
+.stg span:last-child{text-align:right}
+.row{display:grid;grid-template-columns:62px minmax(0,1fr) 140px minmax(0,1fr) 62px 160px;gap:8px;align-items:center;font-size:13px;min-height:24px}
+.row .lab{text-align:center}.row .lv{text-align:right}
+.bar{height:14px;border-radius:3px}.bl{justify-self:end}.br{justify-self:start}
+.cp{text-align:right;font-size:12px}
+.single .row{grid-template-columns:140px minmax(0,1fr) 62px 160px}.single .row .lab{text-align:right}
+.pend .bar{background:var(--pend)!important;width:40%!important}
+.pend .lv,.pend .rv{color:var(--gfw-muted)}
+.hand{margin-top:12px;font-size:13px}
+.hand div{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--gfw-line);padding:7px 0}
+.note{font-size:12px;color:var(--up);margin-top:8px}
+@media(max-width:700px){.row{grid-template-columns:60px minmax(0,1fr) 84px minmax(0,1fr) 50px;gap:5px;font-size:12px}.single .row{grid-template-columns:84px minmax(0,1fr) 50px}
+.row .cp{grid-column:1/-1;text-align:center;margin:-2px 0 4px}.stg{grid-template-columns:1fr}.stg span:last-child{display:none}.card.gfw-panel{padding:16px 12px}}
+</style>
+<div id="board"></div>
+
+<style>
+#notes .gfw-panel{font-size:13px;color:var(--gfw-muted);margin-top:8px}
+#notes ul{margin:0;padding-left:18px}#notes li{margin:5px 0}
+#notes code{overflow-wrap:anywhere}
+</style>
+<section id="notes">
+<h3 class="reg">Data notes</h3>
+<div class="gfw-panel">
+<ul>
+<li>Event mapping: file download = <code>course_summaryguide_click</code> (2026) / <code>file_download</code> (2027); studylink = <code>studylink_click</code> both years; interest form submit = <code>intl_register_interest_form_submit</code>, which became available in SEM1 2027. It shows as n/a for SEM1 2026.</li>
+<li>Spend, SEM1 2026 = Total Spend including fees, all channels (Advertorial, Influencer, PMP and China platforms included). Spend, SEM1 2027 = Fed Uni budget recon to 30 Nov 2026 ($189,049.40), digital plus ATL: Credible publishers, Influencer and Onshore DOOH. GA4 events for SEM1 2027 still come from the Looker raw data. Cost per = total market spend ÷ event count, so ATL spend is included. "–" means the event count is zero.</li>
+<li>The SEM1 2027 Onshore TikTok row in the raw data ($1,000) duplicated the SEM3 2026 row. The budget recon has no Onshore TikTok spend, which confirms the duplicate.</li>
+<li>Application / Offers / COEs / Enrollments and handoff rates are pending Fed Uni data (Mon 7 Dec).</li>
+<li>Sources: Fed Uni Looker Raw Data 2025 (Cost and conversion, SEM1 2026 rows); Fed Uni Looker Raw Data 2026 (Summary, SEM1 2027 GA4 events); SEM1 2027 budget recon to 30 Nov.</li>
+</ul>
+</div>
+</section>
+
+</main>
+</div>
+<footer class="gfw-footer" aria-label="Site information">
+<a class="gfw-footer-logo-link" href="https://kmt.global/" target="_blank" rel="noopener noreferrer" aria-label="Visit Kaleidoscope Management Technology"><img class="gfw-footer-logo" src="assets/kmt-logo.png" alt="KMT"></a>
+<p class="gfw-footer-tagline">See Infinitely.</p>
+<p class="gfw-footer-copyright">© 2026 Kaleidoscope Management Technology. All rights reserved.</p>
+</footer>
+</div>
+</div>
+
+<script>
+{
+const A={"China":{"spend":30000.02,"fd":0,"sl":0,"form":null,"ch":["WeChat","RED","Baidu"]},"Onshore":{"spend":99397.88,"fd":5985,"sl":10403,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","RED"]},"Vietnam":{"spend":73207.72,"fd":46269,"sl":3601,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok","PMP","Advertorial","Influencer"]},"Bangladesh":{"spend":41634.58,"fd":320420,"sl":5543,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok"]},"India":{"spend":144120.26,"fd":2956714,"sl":23636,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","Advertorial"]},"Nepal":{"spend":21972.03,"fd":242174,"sl":1837,"form":null,"ch":["Google SEM","Google PMax","Meta"]},"Sri Lanka":{"spend":41503.88,"fd":136075,"sl":2481,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok"]},"Cambodia":{"spend":11862.65,"fd":21629,"sl":1816,"form":null,"ch":["Google PMax","Meta"]}};
+const B={"Onshore":{"spend":40206.4,"fd":593,"sl":71,"form":5,"ch":["Meta","Google SEM","Google PMax","PMP","RED","DOOH","Influencer"]},"Bangladesh":{"spend":6891.23,"fd":13871,"sl":548,"form":374,"ch":["Meta","Google SEM","Google PMax"]},"India":{"spend":57466.8,"fd":21392,"sl":451,"form":1307,"ch":["Meta","Google SEM","Google PMax","Credible publishers","Influencer"]},"Nepal":{"spend":5981.57,"fd":3411,"sl":247,"form":144,"ch":["Meta","Google SEM","Google PMax"]},"Philippines":{"spend":24054.97,"fd":19104,"sl":94,"form":75,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers","Influencer"]},"Sri Lanka":{"spend":18399.98,"fd":2766,"sl":180,"form":66,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers"]},"Vietnam":{"spend":33507.47,"fd":67941,"sl":29,"form":2,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers","Influencer"]},"Hong Kong":{"spend":2540.99,"fd":14,"sl":0,"form":0,"ch":["Meta"]}};
+const REG=[["Onshore","onshore",["Onshore"]],["South Asia","south-asia",["India","Bangladesh","Nepal","Sri Lanka"]],["South East Asia","south-east-asia",["Vietnam","Philippines","Cambodia"]],["China & Hong Kong","china-hong-kong",["China","Hong Kong"]]];
+const ACQ=[["fd","File download"],["sl","Studylink click"],["form","Interest form submit"]];
+const CONV=["Application","Offers","COEs","Enrollments"];
+const NOTES={"Onshore":"SEM1 2027 includes DOOH (Asian grocery, $15,000) and Influencer ($8,000). Onshore GA4 tracking was incomplete in some SEM1 2027 Looker pulls.","India":"SEM1 2026 India PMax logged 2.93M course-guide clicks, so 2026 cost per download is not a fair baseline.","Vietnam":"SEM1 2026 includes Advertorial ($5,902), Influencer ($4,830) and PMP Display ($11,266)."};
+const ORD=["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok","PMP","RED","WeChat","Baidu","Advertorial","Credible publishers","Influencer","DOOH"];
+const ord=c=>{const i=ORD.indexOf(c);return i<0?99:i};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const NA='<span class="mut" title="Not available in SEM1 2026">n/a</span>';
+const n=v=>v==null?NA:Math.round(v).toLocaleString("en-AU");
+const $=v=>"$"+Math.round(v).toLocaleString("en-AU");
+const k=v=>v==null?"n/a":v>=1e6?(v/1e6).toFixed(2)+"M":v>=1e4?(v/1e3).toFixed(1)+"K":Math.round(v).toLocaleString("en-AU");
+const $c=v=>v>=100?"$"+Math.round(v).toLocaleString("en-AU"):"$"+v.toFixed(2);
+const pct=(a,b)=>{const p=(b-a)/a*100;return (p>0?"+":"")+(Math.abs(p)>=1000?Math.round(p).toLocaleString("en-AU"):p.toFixed(1))+"%"};
+const cp=(s,c)=>c==null?undefined:c>0?s/c:null;
+const cv=v=>v===undefined?NA:v==null?"–":$c(v);
+const w=(v,max)=>!v||max<=0?0:Math.max(2,v/max*100);
+function cpCell(a,b){
+  if(a===null&&b===null)return '<span class="mut">–</span>';
+  if(a==null||b==null)return `<span class="num">${cv(a)} → ${cv(b)}</span>`;
+  const col=b<a?"var(--dn)":"var(--up)";
+  return `<span class="num">${$c(a)} → ${$c(b)} <b style="color:${col}">${pct(a,b)}</b></span>`;
+}
+function cpSingle(v){return v==null?`<span class="mut">${v===undefined?"n/a":"–"}</span>`:`<span class="num">${$c(v)}</span>`}
+function tags(list,cls,label,other){return `<div><span class="yl">${label}</span>${[...list].sort((x,y)=>ord(x)-ord(y)).map(c=>`<span class="tag ${cls}${other&&!other.includes(c)?" only":""}">${esc(c)}</span>`).join("")}</div>`}
+const conv=single=>CONV.map(l=>single?`<div class="row pend"><span class="lab">${l}</span><div class="bar br"></div><span class="rv">…</span><span></span></div>`:`<div class="row pend"><span class="lv">…</span><div class="bar bl"></div><span class="lab">${l}</span><div class="bar br"></div><span class="rv">…</span><span></span></div>`).join("");
+function pairCard(m){
+  const a=A[m],b=B[m];
+  const ma=Math.max(...ACQ.map(x=>a[x[0]]||0)),mb=Math.max(...ACQ.map(x=>b[x[0]]||0));
+  const acq=ACQ.map(([f,l])=>`<div class="row"><span class="lv num">${n(a[f])}</span><div class="bar bl" style="width:${w(a[f],ma)}%;background:var(--y26)"></div><span class="lab">${l}</span><div class="bar br" style="width:${w(b[f],mb)}%;background:var(--y27)"></div><span class="rv num">${n(b[f])}</span><span class="cp">${cpCell(cp(a.spend,a[f]),cp(b.spend,b[f]))}</span></div>`).join("");
+  return `<article class="card gfw-panel"><div class="hd"><h4>${esc(m)}</h4><div class="sb"><span class="num"><span class="dot" style="background:var(--y26)"></span>${$(a.spend)}</span><span class="num"><span class="dot" style="background:var(--y27)"></span>${$(b.spend)}</span><span class="chg num">${pct(a.spend,b.spend)}</span></div></div>
+  <div class="tags">${tags(a.ch,"o","SEM1 2026",b.ch)}${tags(b.ch,"g","SEM1 2027",a.ch)}</div>
+  <div class="stg"><span>Acquisition stage</span><span>Cost per · 2026 → 2027</span></div>${acq}
+  <div class="stg"><span>Conversion stage · pending Fed Uni data (Mon 7 Dec)</span><span></span></div>${conv(false)}
+  <div class="hand"><div class="mut" style="border:0;padding-bottom:0">Handoff conversion (YoY)</div><div><span>File download → Application</span><span class="mut">pending</span></div><div><span>Studylink click → Application</span><span class="mut">pending</span></div></div>
+  ${NOTES[m]?`<div class="note">⚠ ${esc(NOTES[m])}</div>`:""}</article>`;
+}
+function singleCard(m){
+  const inA=!!A[m],d=inA?A[m]:B[m],col=inA?"var(--y26)":"var(--y27)",lab=inA?"SEM1 2026 · full season":"SEM1 2027 · to date";
+  const mx=Math.max(...ACQ.map(x=>d[x[0]]||0));
+  const acq=ACQ.map(([f,l])=>`<div class="row"><span class="lab">${l}</span><div class="bar br" style="width:${w(d[f],mx)}%;background:${col}"></div><span class="rv num">${n(d[f])}</span><span class="cp">${cpSingle(cp(d.spend,d[f]))}</span></div>`).join("");
+  const extra=m==="China"?`<div class="note" style="color:var(--gfw-muted)">China runs on WeChat, RED and Baidu leads (2,203 platform leads), not GA4 site events, so the acquisition rows are 0.</div>`:"";
+  return `<article class="card gfw-panel single"><div class="hd"><h4>${esc(m)} <span class="mut" style="font-size:13px;font-weight:400">· no YoY</span></h4><div class="sb"><span class="num"><span class="dot" style="background:${col}"></span>${lab} ${$(d.spend)}</span></div></div>
+  <div class="tags">${tags(d.ch,inA?"o":"g",inA?"SEM1 2026":"SEM1 2027")}</div>
+  <div class="stg"><span>Acquisition stage</span><span>Cost per</span></div>${acq}
+  <div class="stg"><span>Conversion stage · pending Fed Uni data (Mon 7 Dec)</span><span></span></div>${conv(true)}${extra}</article>`;
+}
+const sum=(o,f)=>Object.values(o).some(d=>d[f]==null)?null:Object.values(o).reduce((s,d)=>s+d[f],0);
+const ta={spend:sum(A,"spend")},tb={spend:sum(B,"spend")};ACQ.forEach(([f])=>{ta[f]=sum(A,f);tb[f]=sum(B,f)});
+const kpi=(l,a,b,cpa,cpb,isSpend)=>`<div class="kpi gfw-panel"><div class="l">${l}</div><div class="v num"><span style="color:var(--y26)">${a}</span><span class="mut" style="font-weight:400">→</span><span style="color:var(--y27)">${b}</span></div><div class="s">${isSpend?`<span class="mut">${pct(ta.spend,tb.spend)} · 2027 is to date</span>`:`<span class="mut">Cost per</span> ${cpCell(cpa,cpb)}`}</div></div>`;
+document.getElementById("kpis").innerHTML=kpi("Total spend","$"+k(ta.spend),"$"+k(tb.spend),0,0,true)+ACQ.map(([f,l])=>kpi(l,k(ta[f]),k(tb[f]),cp(ta.spend,ta[f]),cp(tb.spend,tb[f]))).join("");
+document.getElementById("regions").innerHTML=REG.map(([r,,ms])=>{const a=ms.reduce((s,m)=>s+(A[m]?A[m].spend:0),0),b=ms.reduce((s,m)=>s+(B[m]?B[m].spend:0),0);return `<div class="kpi gfw-panel"><div class="l">${r} spend</div><div class="v num" style="font-size:18px"><span style="color:var(--y26)">${$(a)}</span><span class="mut" style="font-weight:400">→</span><span style="color:var(--y27)">${$(b)}</span></div><div class="s mut num">${pct(a,b)}</div></div>`}).join("");
+document.getElementById("board").innerHTML=REG.map(([r,id,ms])=>`<section id="${id}"><h3 class="reg">${r}</h3>`+ms.map(m=>A[m]&&B[m]?pairCard(m):singleCard(m)).join("")+`</section>`).join("");
+const app=document.getElementById("app"),root=document.documentElement;
+const mq=window.matchMedia("(prefers-color-scheme: dark)");
+const gateEl=document.getElementById("gate");
+const theme=()=>{const t=root.dataset.theme,v=t==="dark"||t==="light"?t:(mq.matches?"dark":"light");app.dataset.theme=v;gateEl.dataset.theme=v};
+theme();const themeObs=new MutationObserver(theme);themeObs.observe(root,{attributes:true,attributeFilter:["data-theme"]});mq.addEventListener&&mq.addEventListener("change",theme);
+const btn=document.getElementById("menuBtn"),links=[...document.querySelectorAll(".gfw-nav a")];
+btn.addEventListener("click",()=>{const o=app.dataset.menuOpen!=="true";app.dataset.menuOpen=o;btn.setAttribute("aria-expanded",o)});
+const setCur=id=>links.forEach(a=>a.getAttribute("href")==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+links.forEach(a=>a.addEventListener("click",()=>{app.dataset.menuOpen="false";btn.setAttribute("aria-expanded","false")}));
+const secs=links.map(a=>document.getElementById(a.getAttribute("href").slice(1))).filter(Boolean);
+const secObs=new IntersectionObserver(es=>{const v=es.filter(e=>e.isIntersecting).sort((x,y)=>x.boundingClientRect.top-y.boundingClientRect.top)[0];if(v)setCur(v.target.id)},{rootMargin:"-10% 0px -70% 0px"});
+secs.forEach(s=>secObs.observe(s));
+}
+</script>
+<script>
+(() => {
+  // Client-side password gate, same pattern as rmit-inton-performance. Not access control.
+  // Set the password with: node fed-uni-sem1-yoy-funnel/set-password.mjs (see README). Only the verifier is stored here.
+  const CFG = Object.freeze({"iterations": 310000, "salt": "3L96TZNMwuDmuiLponbsEA", "verifier": "uaz1MN_Zh63yDhqgrNy4lAhgva_AnOO9nVXcQee0hDQ"});
+  const KEY = "fed-uni-sem1-yoy-funnel-access", REMEMBER_MS = 7 * 24 * 60 * 60 * 1000;
+  const gate = document.getElementById("gate"), app = document.getElementById("app");
+  const form = document.getElementById("gate-form"), pw = document.getElementById("gate-pw");
+  const remember = document.getElementById("gate-remember"), err = document.getElementById("gate-error"), btn = document.getElementById("gate-submit");
+  const b64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(s.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
+  const enc = (bytes) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/u, "");
+  async function verify(candidate) {
+    if (CFG.verifier === "UNSET" || typeof candidate !== "string" || candidate.length < 1 || candidate.length > 128) return false;
+    const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(candidate), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: b64(CFG.salt), iterations: CFG.iterations }, key, 256);
+    const got = enc(new Uint8Array(bits));
+    if (got.length !== CFG.verifier.length) return false;
+    let diff = 0;
+    for (let i = 0; i < got.length; i += 1) diff |= got.charCodeAt(i) ^ CFG.verifier.charCodeAt(i);
+    return diff === 0;
+  }
+  function remembered() {
+    if (CFG.verifier === "UNSET") return false;
+    try { if (sessionStorage.getItem(KEY) === CFG.verifier) return true; } catch (e) {}
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (v && v.version === 1 && v.verifier === CFG.verifier && Number.isFinite(v.expiresAt) && v.expiresAt > Date.now()) return true;
+      localStorage.removeItem(KEY);
+    } catch (e) {}
+    return false;
+  }
+  function open() { gate.hidden = true; app.hidden = false; window.dispatchEvent(new Event("resize")); }
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault(); err.textContent = ""; btn.disabled = true;
+    try {
+      if (await verify(pw.value)) {
+        try {
+          if (remember.checked) localStorage.setItem(KEY, JSON.stringify({ version: 1, verifier: CFG.verifier, expiresAt: Date.now() + REMEMBER_MS }));
+          else localStorage.removeItem(KEY);
+        } catch (e) {}
+        try { sessionStorage.setItem(KEY, CFG.verifier); } catch (e) {}
+        pw.value = ""; open();
+      } else { err.textContent = CFG.verifier === "UNSET" ? "The password has not been set up yet." : "That password is not correct."; pw.select(); }
+    } catch (e) { err.textContent = "Password check is not available in this browser."; }
+    btn.disabled = false;
+  });
+  if (remembered()) open(); else pw.focus();
+})();
+</script>
+</body>
+</html>

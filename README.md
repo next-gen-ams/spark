@@ -19,6 +19,7 @@ to pass on an up-to-date branch. Merging still triggers the existing Pages relea
 | `gms-tracking-v2/` | Current V2 paid performance dashboard | Published from the separate Tracking Dashboard source project |
 | `pr-dashboard/` | RMIT DSC China PR tracker | Editable static app, refresh scripts and tests; see its [README](pr-dashboard/README.md) |
 | `rmit-inton-performance/` | RMIT INTON paid performance (Meta and TikTok) | Compiled static export from a private source project; see its [README](rmit-inton-performance/README.md) |
+| `fed-uni-sem1-yoy-funnel/` | Fed Uni SEM1 YoY funnel report (spend, channels, acquisition events by market) | Editable static page behind a client-side password gate (not access control); data and analysis notes in its [README](fed-uni-sem1-yoy-funnel/README.md) and [ANALYSIS.md](fed-uni-sem1-yoy-funnel/ANALYSIS.md) |
 | `uq-info-day/` | UQ China Info Day planner | Standalone static page and preserved ExcelJS URL |
 | `uq-china-social-wip/` | UQ social and boosting planner | Standalone static page and preserved ExcelJS URL |
 | `gms-way-quiz/` | GMS Way quiz | Standalone static page |
