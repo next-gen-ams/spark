@@ -7,10 +7,20 @@
 - Runtime and build prerequisites; exact build/export command and base path: none. The page uses relative `assets/` paths, so it works under `/fed-uni-sem1-yoy-funnel/` with no base-path setting.
 - Local preview command and test URL: from the repository root, `python3 -m http.server 8000 --bind 127.0.0.1`, then open http://127.0.0.1:8000/fed-uni-sem1-yoy-funnel/
 - Tests and dependency/security audit commands: the repository checks in [CONTRIBUTING.md](../CONTRIBUTING.md). The page has no third-party scripts, no npm dependencies and no network requests.
-- Configuration names and secret references (never values): none. No API keys, backend or password gate.
-- Public-data suitability and authentication/backend boundaries: the page holds aggregated campaign spend and GA4 event counts by market and channel group. It has no personal data, platform IDs or credentials. Everything in this repository is public, including history; the client spend figures are visible to anyone who opens the page or the repository.
+- Configuration names and secret references (never values): the shared viewing password. It is set locally with `set-password.mjs` and shared with viewers outside GitHub (keep it in 1Password). It is never committed; `index.html` holds only a random salt and a PBKDF2-SHA256 verifier (310,000 iterations). No API keys or backend.
+- Public-data suitability and authentication/backend boundaries: the page holds aggregated campaign spend and GA4 event counts by market and channel group, approved by the owner for publication on Spark. It has no personal data, platform IDs or credentials. The password screen is a client-side gate only, in the same style as `rmit-inton-performance/`: it is not access control, and anyone can read the data in the page source, in ANALYSIS.md or in this repository's history. `noindex, nofollow` only discourages indexing.
 - Release/export steps, assets to retain and recovery procedure: one PR per data refresh, following the delivery flow in [CONTRIBUTING.md](../CONTRIBUTING.md). Keep `assets/` (GMS and KMT logos, Frost Glass `workspace.css`, DM Sans font and its OFL licence). Recovery: revert the release PR on a new branch and merge the revert through a PR.
 - Known limitations or external services needed for verification: data is a point-in-time snapshot. SEM1 2027 is to date (15 Sep – 30 Nov 2026), so spend is not like-for-like. The conversion stage is pending Fed Uni data. See [ANALYSIS.md](ANALYSIS.md) for definitions and caveats.
+
+## Set or change the password
+
+Run this yourself in a terminal, from the repository root (Node.js 18+). Do not run it through a coding agent, so the password is typed only by you:
+
+```sh
+node fed-uni-sem1-yoy-funnel/set-password.mjs
+```
+
+Type the new password twice at the hidden prompt (10 to 128 characters). The script writes a new salt and verifier into the `CFG` line of `index.html` and stores nothing else. Commit `index.html` through a branch and PR, and share the password with viewers outside GitHub. Changing the password signs out every remembered device. Until a password is set, `CFG` says `UNSET` and the page cannot be opened.
 
 ## How to update the data
 

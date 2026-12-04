@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Fed Uni SEM1 YoY Funnel</title>
 <link rel="stylesheet" href="assets/workspace.css">
 <style>
@@ -27,10 +28,35 @@ html,body{margin:0}body{overflow-x:clip}
 .gfw-content h2{margin:0 0 6px;font-weight:700}
 .gfw-content h3.reg{font-size:22px;margin:36px 0 14px;font-weight:700}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.gfw[hidden]{display:none!important}
+/* Password gate: client-side only, not access control. The data is still readable in the page source and the repository. */
+.gate-wrap{align-items:center;justify-content:center;padding:24px 16px}
+.gate-card{width:min(420px,100%);border:1px solid var(--gfw-edge);border-radius:16px;background:var(--gfw-strong);box-shadow:var(--gfw-shadow);overflow:hidden;backdrop-filter:blur(26px) saturate(120%);-webkit-backdrop-filter:blur(26px) saturate(120%)}
+.gate-head{display:flex;align-items:center;gap:12px;padding:16px 20px;background:var(--gfw-header)}
+.gate-head img{height:28px;width:auto}.gate-head span{color:#fff;font-weight:700;font-size:17px;line-height:1.2}
+.gate-body{display:grid;gap:12px;padding:20px}.gate-body p{margin:0;color:var(--gfw-muted)}
+.gate-body label{font-weight:650;font-size:13px}
+.gate-body input[type=password]{min-height:44px;padding:8px 12px;border:1px solid var(--gfw-control-edge);border-radius:10px;background:var(--gfw-control);color:var(--gfw-ink);font-size:16px}
+.gate-remember{display:flex;align-items:center;gap:8px;font-weight:500!important;color:var(--gfw-muted)}
+.gate-error{min-height:1.3em;color:#b42318;font-size:13px;font-weight:600}
+.gfw[data-theme=dark] .gate-error{color:#ff8a7a}
 </style>
 </head>
 <body>
-<div class="gfw" data-theme="light" id="app">
+<div class="gfw gate-wrap" data-theme="light" id="gate">
+<form class="gate-card" id="gate-form" autocomplete="on">
+<div class="gate-head"><img src="assets/gms-logo-white.png" alt="GMS" width="116" height="28"><span>Fed Uni SEM1 YoY Funnel</span></div>
+<div class="gate-body">
+<p>Enter the shared password to view this report.</p>
+<label for="gate-pw">Password</label>
+<input id="gate-pw" type="password" autocomplete="current-password" required maxlength="128" aria-describedby="gate-error">
+<label class="gate-remember" for="gate-remember"><input id="gate-remember" type="checkbox" checked> Remember this device for 7 days</label>
+<button class="gfw-button gfw-button-primary" type="submit" id="gate-submit">View report</button>
+<p class="gate-error" id="gate-error" role="alert"></p>
+</div>
+</form>
+</div>
+<div class="gfw" data-theme="light" id="app" hidden>
 <div class="gfw-shell">
 <header class="gfw-header">
 <img class="gfw-logo" src="assets/gms-logo-white.png" alt="GMS">
@@ -195,7 +221,8 @@ document.getElementById("regions").innerHTML=REG.map(([r,,ms])=>{const a=ms.redu
 document.getElementById("board").innerHTML=REG.map(([r,id,ms])=>`<section id="${id}"><h3 class="reg">${r}</h3>`+ms.map(m=>A[m]&&B[m]?pairCard(m):singleCard(m)).join("")+`</section>`).join("");
 const app=document.getElementById("app"),root=document.documentElement;
 const mq=window.matchMedia("(prefers-color-scheme: dark)");
-const theme=()=>{const t=root.dataset.theme;app.dataset.theme=t==="dark"||t==="light"?t:(mq.matches?"dark":"light")};
+const gateEl=document.getElementById("gate");
+const theme=()=>{const t=root.dataset.theme,v=t==="dark"||t==="light"?t:(mq.matches?"dark":"light");app.dataset.theme=v;gateEl.dataset.theme=v};
 theme();const themeObs=new MutationObserver(theme);themeObs.observe(root,{attributes:true,attributeFilter:["data-theme"]});mq.addEventListener&&mq.addEventListener("change",theme);
 const btn=document.getElementById("menuBtn"),links=[...document.querySelectorAll(".gfw-nav a")];
 btn.addEventListener("click",()=>{const o=app.dataset.menuOpen!=="true";app.dataset.menuOpen=o;btn.setAttribute("aria-expanded",o)});
@@ -205,6 +232,55 @@ const secs=links.map(a=>document.getElementById(a.getAttribute("href").slice(1))
 const secObs=new IntersectionObserver(es=>{const v=es.filter(e=>e.isIntersecting).sort((x,y)=>x.boundingClientRect.top-y.boundingClientRect.top)[0];if(v)setCur(v.target.id)},{rootMargin:"-10% 0px -70% 0px"});
 secs.forEach(s=>secObs.observe(s));
 }
+</script>
+<script>
+(() => {
+  // Client-side password gate, same pattern as rmit-inton-performance. Not access control.
+  // Set the password with: node fed-uni-sem1-yoy-funnel/set-password.mjs (see README). Only the verifier is stored here.
+  const CFG = Object.freeze({"iterations": 310000, "salt": "UNSET", "verifier": "UNSET"});
+  const KEY = "fed-uni-sem1-yoy-funnel-access", REMEMBER_MS = 7 * 24 * 60 * 60 * 1000;
+  const gate = document.getElementById("gate"), app = document.getElementById("app");
+  const form = document.getElementById("gate-form"), pw = document.getElementById("gate-pw");
+  const remember = document.getElementById("gate-remember"), err = document.getElementById("gate-error"), btn = document.getElementById("gate-submit");
+  const b64 = (s) => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(s.length / 4) * 4, "=")), (c) => c.charCodeAt(0));
+  const enc = (bytes) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/u, "");
+  async function verify(candidate) {
+    if (CFG.verifier === "UNSET" || typeof candidate !== "string" || candidate.length < 1 || candidate.length > 128) return false;
+    const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(candidate), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: b64(CFG.salt), iterations: CFG.iterations }, key, 256);
+    const got = enc(new Uint8Array(bits));
+    if (got.length !== CFG.verifier.length) return false;
+    let diff = 0;
+    for (let i = 0; i < got.length; i += 1) diff |= got.charCodeAt(i) ^ CFG.verifier.charCodeAt(i);
+    return diff === 0;
+  }
+  function remembered() {
+    if (CFG.verifier === "UNSET") return false;
+    try { if (sessionStorage.getItem(KEY) === CFG.verifier) return true; } catch (e) {}
+    try {
+      const v = JSON.parse(localStorage.getItem(KEY) || "null");
+      if (v && v.version === 1 && v.verifier === CFG.verifier && Number.isFinite(v.expiresAt) && v.expiresAt > Date.now()) return true;
+      localStorage.removeItem(KEY);
+    } catch (e) {}
+    return false;
+  }
+  function open() { gate.hidden = true; app.hidden = false; window.dispatchEvent(new Event("resize")); }
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault(); err.textContent = ""; btn.disabled = true;
+    try {
+      if (await verify(pw.value)) {
+        try {
+          if (remember.checked) localStorage.setItem(KEY, JSON.stringify({ version: 1, verifier: CFG.verifier, expiresAt: Date.now() + REMEMBER_MS }));
+          else localStorage.removeItem(KEY);
+        } catch (e) {}
+        try { sessionStorage.setItem(KEY, CFG.verifier); } catch (e) {}
+        pw.value = ""; open();
+      } else { err.textContent = CFG.verifier === "UNSET" ? "The password has not been set up yet." : "That password is not correct."; pw.select(); }
+    } catch (e) { err.textContent = "Password check is not available in this browser."; }
+    btn.disabled = false;
+  });
+  if (remembered()) open(); else pw.focus();
+})();
 </script>
 </body>
 </html>
