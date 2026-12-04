@@ -1,0 +1,101 @@
+# Fed Uni SEM1 YoY funnel: analysis notes
+
+Snapshot: SEM1 2026 full season vs SEM1 2027 to date (15 Sep – 30 Nov 2026).
+Page: [index.html](index.html). Status: acquisition stage complete; conversion stage pending Fed Uni data.
+
+## Headline
+
+Mid-funnel volumes are down YoY as bidding shifts to the new interest form, which is delivering leads at about $96 each.
+
+| Metric | SEM1 2026 (full season) | SEM1 2027 (to date) | Change |
+|---|---:|---:|---:|
+| Spend | $463,699 | $189,049 | -59.2% (not like-for-like) |
+| File download | 3,729,266 | 129,092 | cost per $0.12 → $1.46 |
+| Studylink click | 49,317 | 1,620 | cost per $9.40 → $116.70 |
+| Interest form submit | n/a (not yet available) | 1,973 | cost per n/a → $95.82 |
+
+## Key takeaways
+
+1. **The interest form is new this season.** It was not yet available in SEM1 2026, so there is no YoY comparison. So far it has brought 1,973 submits at about $96 each, 1,307 of them from India.
+2. **Part of the mid-funnel drop is a change in what the campaigns optimise for.** With no interest form in SEM1 2026, automated bidding (PMax especially) had only mid-funnel events to chase, so course-guide downloads and studylink clicks were inflated: India PMax alone logged 2.93M downloads. In SEM1 2027 the form gives bidding a deeper goal, and PMax now drives 92% of submits (1,819 of 1,973). Fewer, higher-intent mid-funnel actions are the expected result. Read the YoY fall in downloads and studylinks as a shift in signal, not purely as weaker performance. The real test is cost per application once Fed Uni data arrives.
+3. **Studylink cost is up about 12x** ($9.40 → $116.70). The bidding shift accounts for much of this in South Asia, where form submits have picked up the slack. It does not explain Vietnam (29 studylinks, 2 form submits) or Onshore (71 studylinks, 5 form submits), where both mid- and down-funnel events are weak.
+
+To check before presenting takeaway 2: confirm in Google Ads that file download / studylink were the primary conversion goals in SEM1 2026, and that the interest form is the primary goal in SEM1 2027.
+
+## Spend by market
+
+Markets are grouped as on the page: Onshore, South Asia, South East Asia, China & Hong Kong.
+
+| Region | Market | SEM1 2026 | SEM1 2027 | YoY |
+|---|---|---:|---:|---:|
+| Onshore | Onshore | $99,398 | $40,206 | -59.6% |
+| South Asia | India | $144,120 | $57,467 | -60.1% |
+| South Asia | Bangladesh | $41,635 | $6,891 | -83.4% |
+| South Asia | Nepal | $21,972 | $5,982 | -72.8% |
+| South Asia | Sri Lanka | $41,504 | $18,400 | -55.7% |
+| South East Asia | Vietnam | $73,208 | $33,507 | -54.2% |
+| South East Asia | Philippines | – | $24,055 | no YoY |
+| South East Asia | Cambodia | $11,863 | – | no YoY |
+| China & Hong Kong | China | $30,000 | – | no YoY |
+| China & Hong Kong | Hong Kong | – | $2,541 | no YoY |
+| | **Total** | **$463,699** | **$189,049** | **-59.2%** |
+
+Region subtotals: Onshore $99,398 → $40,206; South Asia $249,231 → $88,740; South East Asia $85,070 → $57,562; China & Hong Kong $30,000 → $2,541.
+
+## Acquisition events and cost per event
+
+FD = file download, SL = studylink click, Form = interest form submit. Cost per = total market spend ÷ event count (ATL spend included). "–" = zero events or market not run.
+
+| Market | FD 26 | FD 27 | $/FD 26 | $/FD 27 | SL 26 | SL 27 | $/SL 26 | $/SL 27 | Form 27 | $/Form 27 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Onshore | 5,985 | 593 | $16.61 | $67.80 | 10,403 | 71 | $9.55 | $566 | 5 | $8,041 |
+| India | 2,956,714 | 21,392 | $0.05 | $2.69 | 23,636 | 451 | $6.10 | $127 | 1,307 | $43.97 |
+| Bangladesh | 320,420 | 13,871 | $0.13 | $0.50 | 5,543 | 548 | $7.51 | $12.58 | 374 | $18.43 |
+| Nepal | 242,174 | 3,411 | $0.09 | $1.75 | 1,837 | 247 | $11.96 | $24.22 | 144 | $41.54 |
+| Sri Lanka | 136,075 | 2,766 | $0.31 | $6.65 | 2,481 | 180 | $16.73 | $102 | 66 | $279 |
+| Vietnam | 46,269 | 67,941 | $1.58 | $0.49 | 3,601 | 29 | $20.33 | $1,155 | 2 | $16,754 |
+| Philippines | – | 19,104 | – | $1.26 | – | 94 | – | $256 | 75 | $321 |
+| Cambodia | 21,629 | – | $0.55 | – | 1,816 | – | $6.53 | – | – | – |
+| China | 0 | – | – | – | 0 | – | – | – | – | – |
+| Hong Kong | – | 14 | – | $181 | – | 0 | – | – | 0 | – |
+
+China runs on WeChat, RED and Baidu platform leads (2,203 in SEM1 2026), not GA4 site events.
+
+## Channels by market
+
+| Market | SEM1 2026 | SEM1 2027 |
+|---|---|---|
+| Onshore | Google SEM, Google PMax, Google Demand Gen, Meta, RED | Google SEM, Google PMax, Meta, PMP, RED, Influencer, DOOH |
+| India | Google SEM, Google PMax, Google Demand Gen, Meta, Advertorial | Google SEM, Google PMax, Meta, Credible publishers, Influencer |
+| Bangladesh | Google SEM, Google PMax, Google Demand Gen, Meta, TikTok | Google SEM, Google PMax, Meta |
+| Nepal | Google SEM, Google PMax, Meta | Google SEM, Google PMax, Meta |
+| Sri Lanka | Google SEM, Google PMax, Google Demand Gen, Meta, TikTok | Google SEM, Google PMax, Meta, TikTok, PMP, Credible publishers |
+| Vietnam | Google SEM, Google PMax, Google Demand Gen, Meta, TikTok, PMP, Advertorial, Influencer | Google SEM, Google PMax, Meta, TikTok, PMP, Credible publishers, Influencer |
+| Philippines | – | Google SEM, Google PMax, Meta, TikTok, PMP, Credible publishers, Influencer |
+| Cambodia | Google PMax, Meta | – |
+| China | RED, WeChat, Baidu | – |
+| Hong Kong | – | Meta |
+
+Advertorial (2026) and Credible publishers (2027) are likely the same type of publisher placement under different names; the page currently treats them as different channels.
+
+## Definitions and data sources
+
+- **SEM1 2026 spend and events:** Fed Uni Looker Raw Data 2025, sheet "Cost and conversion", SEM1 2026 rows. Spend = Total Spend including fees, all channels (Advertorial, Influencer, PMP and China platforms included).
+- **SEM1 2027 spend:** Fed Uni budget recon to 30 Nov 2026 (total $189,049.40), digital plus ATL (Credible publishers, Influencer, Onshore DOOH).
+- **SEM1 2027 events:** Fed Uni Looker Raw Data 2026, sheet "Summary", SEM1 2027 rows.
+- **Event mapping:** file download = `course_summaryguide_click` (2026) / `file_download` (2027); studylink = `studylink_click` (both); interest form submit = `intl_register_interest_form_submit`, available from SEM1 2027 only (n/a for 2026).
+- **Excluded:** the SEM1 2027 Onshore TikTok row in the raw data ($1,000, 120,387 impressions, 2,834 clicks) duplicated the SEM3 2026 row and is not in the budget recon.
+
+## Caveats
+
+- SEM1 2027 is to date, so spend and volume changes are not like-for-like. Compare cost per event.
+- SEM1 2026 PMax download volumes are inflated (India 2.93M, Bangladesh 308K), so 2026 cost per download is not a fair baseline in South Asia.
+- Onshore GA4 tracking was incomplete in some SEM1 2027 Looker pulls.
+- Cost per includes ATL spend, which does not drive GA4 events directly.
+
+## Open items
+
+- [ ] Fed Uni to provide Application / Offers / COEs / Enrollments by market for both seasons (expected Mon 7 Dec 2026). Then add the conversion stage and the two handoff rates (File download → Application, Studylink click → Application).
+- [ ] Confirm Google Ads primary conversion goals per season (supports takeaway 2).
+- [ ] Decide whether to merge Advertorial and Credible publishers into one channel name.
+- [ ] Refresh with the final SEM1 2027 numbers when the season closes.
