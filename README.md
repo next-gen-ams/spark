@@ -14,6 +14,7 @@ to pass on an up-to-date branch. Merging still triggers the existing Pages relea
 
 | Directory | Purpose | Maintenance |
 | --- | --- | --- |
+| `editorial-calendar/` | KMT internal editorial calendar | Static entry to a domain-restricted Workspace app; see its [README](editorial-calendar/README.md) |
 | `emt-tracker/` | Executive agendas, decisions and reminders | Compiled React/Vite release; see its [README](emt-tracker/README.md) and the [`emt-tracker-source` branch](https://github.com/next-gen-ams/spark/tree/emt-tracker-source) for editable source |
 | `gms-tracking/` | Original paid performance dashboard | Retained V1 deployment; coordinate changes with the Tracking Dashboard source project |
 | `gms-tracking-v2/` | Current V2 paid performance dashboard | Published from the separate Tracking Dashboard source project |
