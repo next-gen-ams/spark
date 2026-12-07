@@ -93,8 +93,9 @@ html,body{margin:0}body{overflow-x:clip}
 <h2>Overview</h2>
 <p class="finding">Mid-funnel volumes are down YoY as bidding shifts to the new interest form, which is delivering leads at about $96 each.</p>
 <p class="lede">SEM1 2026 is the full season; SEM1 2027 is to date (15 Sep – 30 Nov 2026), so spend is not like-for-like. Compare the cost-per columns, not the raw volumes.</p>
-<div class="legend"><span><span class="dot" style="background:var(--y26)"></span>SEM1 2026 · full season</span><span><span class="dot" style="background:var(--y27)"></span>SEM1 2027 · to date (15 Sep – 30 Nov)</span><span>Cost per: <b style="color:var(--dn)">green</b> = cheaper, <b style="color:var(--up)">red</b> = dearer</span><span><b>Filled tag</b> = channel used in that year only</span><span><b>n/a</b> = interest form not yet available in SEM1 2026</span></div>
+<div class="legend"><span><span class="dot" style="background:var(--y26)"></span>SEM1 2026 · full season</span><span><span class="dot" style="background:var(--y27)"></span>SEM1 2027 · to date (15 Sep – 30 Nov)</span><span>Cost per: <b style="color:var(--dn)">green</b> = cheaper, <b style="color:var(--up)">red</b> = dearer</span><span><b>Filled tag</b> = channel used in that year only</span><span><b>n/a</b> = interest form not yet available in SEM1 2026</span><span>Applications to Enrollments = Fed Uni totals by market, all sources</span></div>
 <div class="kpis" id="kpis"></div>
+<div class="kpis" id="kpis2" style="margin-top:16px"></div>
 <div class="regions" id="regions"></div>
 <div class="gfw-panel take">
 <h3>What's working</h3>
@@ -152,8 +153,8 @@ html,body{margin:0}body{overflow-x:clip}
 <li>Event mapping: file download = <code>course_summaryguide_click</code> (2026) / <code>file_download</code> (2027); studylink = <code>studylink_click</code> both years; interest form submit = <code>intl_register_interest_form_submit</code>, which became available in SEM1 2027. It shows as n/a for SEM1 2026.</li>
 <li>Spend, SEM1 2026 = Total Spend including fees, all channels (Advertorial, Influencer, PMP and China platforms included). Spend, SEM1 2027 = Fed Uni budget recon to 30 Nov 2026 ($189,049.40), digital plus ATL: Credible publishers, Influencer and Onshore DOOH. GA4 events for SEM1 2027 still come from the Looker raw data. Cost per = total market spend ÷ event count, so ATL spend is included. "–" means the event count is zero.</li>
 <li>The SEM1 2027 Onshore TikTok row in the raw data ($1,000) duplicated the SEM3 2026 row. The budget recon has no Onshore TikTok spend, which confirms the duplicate.</li>
-<li>Application / Offers / COEs / Enrollments and handoff rates are pending Fed Uni data (Mon 7 Dec).</li>
-<li>Sources: Fed Uni Looker Raw Data 2025 (Cost and conversion, SEM1 2026 rows); Fed Uni Looker Raw Data 2026 (Summary, SEM1 2027 GA4 events); SEM1 2027 budget recon to 30 Nov.</li>
+<li>Conversion stage: Fed Uni International tracking for S1 2026 and S1 2027, received 7 Dec 2026. Applications, Offers, COEs and Enrollments are Fed Uni's totals for each market from all sources, not only GMS campaigns. Cost per application and handoff rates are therefore blended and directional, and a handoff rate can exceed 100%. Overview conversion tiles count only markets where GMS ran a campaign that season and Fed Uni supplied data. SEM1 2027 COEs and Enrollments are early in the cycle and not comparable with the full SEM1 2026 season. Bangladesh and Hong Kong were not in the file.</li>
+<li>Sources: Fed Uni Looker Raw Data 2025 (Cost and conversion, SEM1 2026 rows); Fed Uni Looker Raw Data 2026 (Summary, SEM1 2027 GA4 events); SEM1 2027 budget recon to 30 Nov; Fed Uni International tracking S1 2026 / 2027 (conversion stage).</li>
 </ul>
 </div>
 </section>
@@ -172,9 +173,14 @@ html,body{margin:0}body{overflow-x:clip}
 {
 const A={"China":{"spend":30000.02,"fd":0,"sl":0,"form":null,"ch":["WeChat","RED","Baidu"]},"Onshore":{"spend":99397.88,"fd":5985,"sl":10403,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","RED"]},"Vietnam":{"spend":73207.72,"fd":46269,"sl":3601,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok","PMP","Advertorial","Influencer"]},"Bangladesh":{"spend":41634.58,"fd":320420,"sl":5543,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok"]},"India":{"spend":144120.26,"fd":2956714,"sl":23636,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","Advertorial"]},"Nepal":{"spend":21972.03,"fd":242174,"sl":1837,"form":null,"ch":["Google SEM","Google PMax","Meta"]},"Sri Lanka":{"spend":41503.88,"fd":136075,"sl":2481,"form":null,"ch":["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok"]},"Cambodia":{"spend":11862.65,"fd":21629,"sl":1816,"form":null,"ch":["Google PMax","Meta"]}};
 const B={"Onshore":{"spend":40206.4,"fd":593,"sl":71,"form":5,"ch":["Meta","Google SEM","Google PMax","PMP","RED","DOOH","Influencer"]},"Bangladesh":{"spend":6891.23,"fd":13871,"sl":548,"form":374,"ch":["Meta","Google SEM","Google PMax"]},"India":{"spend":57466.8,"fd":21392,"sl":451,"form":1307,"ch":["Meta","Google SEM","Google PMax","Credible publishers","Influencer"]},"Nepal":{"spend":5981.57,"fd":3411,"sl":247,"form":144,"ch":["Meta","Google SEM","Google PMax"]},"Philippines":{"spend":24054.97,"fd":19104,"sl":94,"form":75,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers","Influencer"]},"Sri Lanka":{"spend":18399.98,"fd":2766,"sl":180,"form":66,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers"]},"Vietnam":{"spend":33507.47,"fd":67941,"sl":29,"form":2,"ch":["Meta","Google SEM","Google PMax","TikTok","PMP","Credible publishers","Influencer"]},"Hong Kong":{"spend":2540.99,"fd":14,"sl":0,"form":0,"ch":["Meta"]}};
+// Conversion stage: Fed Uni International tracking (S1 2026 / 2027), received 7 Dec 2026.
+// [Applications, Offers, COEs, Enrolments], Fed Uni totals per market from all sources. Bangladesh and Hong Kong were not in the file.
+const CV26={"Onshore":[1149,394,104,103],"India":[2427,1528,77,70],"Sri Lanka":[198,116,15,13],"Nepal":[400,272,17,15],"Philippines":[19,4,2,2],"Vietnam":[30,17,4,4],"Cambodia":[24,7,0,0],"China":[76,34,6,6]};
+const CV27={"Onshore":[569,236,23,2],"India":[791,431,21,4],"Sri Lanka":[202,118,3,2],"Nepal":[79,45,1,0],"Philippines":[33,24,1,0],"Vietnam":[29,23,3,0],"Cambodia":[34,22,3,0],"China":[103,68,3,0]};
 const REG=[["Onshore","onshore",["Onshore"]],["South Asia","south-asia",["India","Bangladesh","Nepal","Sri Lanka"]],["South East Asia","south-east-asia",["Vietnam","Philippines","Cambodia"]],["China & Hong Kong","china-hong-kong",["China","Hong Kong"]]];
 const ACQ=[["fd","File download"],["sl","Studylink click"],["form","Interest form submit"]];
 const CONV=["Application","Offers","COEs","Enrollments"];
+const NP='<span class="mut">not provided</span>';
 const NOTES={"Onshore":"SEM1 2027 includes DOOH (Asian grocery, $15,000) and Influencer ($8,000). Onshore GA4 tracking was incomplete in some SEM1 2027 Looker pulls.","India":"SEM1 2026 India PMax logged 2.93M course-guide clicks, so 2026 cost per download is not a fair baseline.","Vietnam":"SEM1 2026 includes Advertorial ($5,902), Influencer ($4,830) and PMP Display ($11,266)."};
 const ORD=["Google SEM","Google PMax","Google Demand Gen","Meta","TikTok","PMP","RED","WeChat","Baidu","Advertorial","Credible publishers","Influencer","DOOH"];
 const ord=c=>{const i=ORD.indexOf(c);return i<0?99:i};
@@ -194,9 +200,33 @@ function cpCell(a,b){
   const col=b<a?"var(--dn)":"var(--up)";
   return `<span class="num">${$c(a)} → ${$c(b)} <b style="color:${col}">${pct(a,b)}</b></span>`;
 }
+const rate=(x,y)=>x==null||!y?null:x/y*100;
+const fp=v=>v==null?"–":(v<0.1?v.toFixed(3):v<10?v.toFixed(2):v.toLocaleString("en-AU",{maximumFractionDigits:1}))+"%";
+function rateCell(a,b){
+  if(a==null||b==null)return `<span class="num">${fp(a)} → ${fp(b)}</span>`;
+  const col=b>=a?"var(--dn)":"var(--up)";
+  return `<span class="num">${fp(a)} → ${fp(b)} <b style="color:${col}">${a>0?pct(a,b):""}</b></span>`;
+}
 function cpSingle(v){return v==null?`<span class="mut">${v===undefined?"n/a":"–"}</span>`:`<span class="num">${$c(v)}</span>`}
 function tags(list,cls,label,other){return `<div><span class="yl">${label}</span>${[...list].sort((x,y)=>ord(x)-ord(y)).map(c=>`<span class="tag ${cls}${other&&!other.includes(c)?" only":""}">${esc(c)}</span>`).join("")}</div>`}
-const conv=single=>CONV.map(l=>single?`<div class="row pend"><span class="lab">${l}</span><div class="bar br"></div><span class="rv">…</span><span></span></div>`:`<div class="row pend"><span class="lv">…</span><div class="bar bl"></div><span class="lab">${l}</span><div class="bar br"></div><span class="rv">…</span><span></span></div>`).join("");
+function convPair(m){
+  const ca=CV26[m],cb=CV27[m],a=A[m],b=B[m];
+  if(!ca||!cb)return CONV.map(l=>`<div class="row pend"><span class="lv">${ca?"":"–"}</span><div class="bar bl"></div><span class="lab">${l}</span><div class="bar br"></div><span class="rv">${cb?"":"–"}</span><span class="cp">${l==="Application"?NP:""}</span></div>`).join("");
+  const ma=Math.max(...ca),mb=Math.max(...cb);
+  return CONV.map((l,i)=>`<div class="row"><span class="lv num">${n(ca[i])}</span><div class="bar bl" style="width:${w(ca[i],ma)}%;background:var(--y26s)"></div><span class="lab">${l}</span><div class="bar br" style="width:${w(cb[i],mb)}%;background:var(--y27s)"></div><span class="rv num">${n(cb[i])}</span><span class="cp">${i===0?cpCell(cp(a.spend,ca[0]),cp(b.spend,cb[0])):""}</span></div>`).join("");
+}
+function handPair(m){
+  const ca=CV26[m],cb=CV27[m],a=A[m],b=B[m];
+  const row=(l,f)=>`<div><span>${l}</span>${ca&&cb?rateCell(rate(ca[0],a[f]),rate(cb[0],b[f])):NP}</div>`;
+  return `<div class="hand"><div class="mut" style="border:0;padding-bottom:0">Handoff conversion (YoY)</div>${row("File download → Application","fd")}${row("Studylink click → Application","sl")}</div>`;
+}
+function convSingle(m,inA){
+  const c=(inA?CV26:CV27)[m],d=(inA?A:B)[m],col=inA?"var(--y26s)":"var(--y27s)";
+  if(!c)return CONV.map(l=>`<div class="row pend"><span class="lab">${l}</span><div class="bar br"></div><span class="rv">–</span><span class="cp">${l==="Application"?NP:""}</span></div>`).join("");
+  const mx=Math.max(...c);
+  return CONV.map((l,i)=>`<div class="row"><span class="lab">${l}</span><div class="bar br" style="width:${w(c[i],mx)}%;background:${col}"></div><span class="rv num">${n(c[i])}</span><span class="cp">${i===0?cpSingle(cp(d.spend,c[0])):""}</span></div>`).join("")
+   +`<div class="hand"><div class="mut" style="border:0;padding-bottom:0">Handoff conversion</div><div><span>File download → Application</span><span class="num">${fp(rate(c[0],d.fd))}</span></div><div><span>Studylink click → Application</span><span class="num">${fp(rate(c[0],d.sl))}</span></div></div>`;
+}
 function pairCard(m){
   const a=A[m],b=B[m];
   const ma=Math.max(...ACQ.map(x=>a[x[0]]||0)),mb=Math.max(...ACQ.map(x=>b[x[0]]||0));
@@ -204,24 +234,30 @@ function pairCard(m){
   return `<article class="card gfw-panel"><div class="hd"><h4>${esc(m)}</h4><div class="sb"><span class="num"><span class="dot" style="background:var(--y26)"></span>${$(a.spend)}</span><span class="num"><span class="dot" style="background:var(--y27)"></span>${$(b.spend)}</span><span class="chg num">${pct(a.spend,b.spend)}</span></div></div>
   <div class="tags">${tags(a.ch,"o","SEM1 2026",b.ch)}${tags(b.ch,"g","SEM1 2027",a.ch)}</div>
   <div class="stg"><span>Acquisition stage</span><span>Cost per · 2026 → 2027</span></div>${acq}
-  <div class="stg"><span>Conversion stage · pending Fed Uni data (Mon 7 Dec)</span><span></span></div>${conv(false)}
-  <div class="hand"><div class="mut" style="border:0;padding-bottom:0">Handoff conversion (YoY)</div><div><span>File download → Application</span><span class="mut">pending</span></div><div><span>Studylink click → Application</span><span class="mut">pending</span></div></div>
+  <div class="stg"><span>Conversion stage · Fed Uni totals for the market</span><span>Cost per application</span></div>${convPair(m)}
+  ${handPair(m)}
   ${NOTES[m]?`<div class="note">⚠ ${esc(NOTES[m])}</div>`:""}</article>`;
 }
 function singleCard(m){
   const inA=!!A[m],d=inA?A[m]:B[m],col=inA?"var(--y26)":"var(--y27)",lab=inA?"SEM1 2026 · full season":"SEM1 2027 · to date";
   const mx=Math.max(...ACQ.map(x=>d[x[0]]||0));
   const acq=ACQ.map(([f,l])=>`<div class="row"><span class="lab">${l}</span><div class="bar br" style="width:${w(d[f],mx)}%;background:${col}"></div><span class="rv num">${n(d[f])}</span><span class="cp">${cpSingle(cp(d.spend,d[f]))}</span></div>`).join("");
+  const oc=(inA?CV27:CV26)[m];
+  const other=oc?`<div class="note" style="color:var(--gfw-muted)">Fed Uni also reports ${n(oc[0])} applications and ${n(oc[1])} offers for ${inA?"SEM1 2027":"SEM1 2026"}, when GMS ran no campaign here.</div>`:"";
   const extra=m==="China"?`<div class="note" style="color:var(--gfw-muted)">China runs on WeChat, RED and Baidu leads (2,203 platform leads), not GA4 site events, so the acquisition rows are 0.</div>`:"";
   return `<article class="card gfw-panel single"><div class="hd"><h4>${esc(m)} <span class="mut" style="font-size:13px;font-weight:400">· no YoY</span></h4><div class="sb"><span class="num"><span class="dot" style="background:${col}"></span>${lab} ${$(d.spend)}</span></div></div>
   <div class="tags">${tags(d.ch,inA?"o":"g",inA?"SEM1 2026":"SEM1 2027")}</div>
   <div class="stg"><span>Acquisition stage</span><span>Cost per</span></div>${acq}
-  <div class="stg"><span>Conversion stage · pending Fed Uni data (Mon 7 Dec)</span><span></span></div>${conv(true)}${extra}</article>`;
+  <div class="stg"><span>Conversion stage · Fed Uni totals for the market</span><span>Cost per application</span></div>${convSingle(m,inA)}${other}${extra}</article>`;
 }
 const sum=(o,f)=>Object.values(o).some(d=>d[f]==null)?null:Object.values(o).reduce((s,d)=>s+d[f],0);
 const ta={spend:sum(A,"spend")},tb={spend:sum(B,"spend")};ACQ.forEach(([f])=>{ta[f]=sum(A,f);tb[f]=sum(B,f)});
 const kpi=(l,a,b,cpa,cpb,isSpend)=>`<div class="kpi gfw-panel"><div class="l">${l}</div><div class="v num"><span style="color:var(--y26)">${a}</span><span class="mut" style="font-weight:400">→</span><span style="color:var(--y27)">${b}</span></div><div class="s">${isSpend?`<span class="mut">${pct(ta.spend,tb.spend)} · 2027 is to date</span>`:`<span class="mut">Cost per</span> ${cpCell(cpa,cpb)}`}</div></div>`;
 document.getElementById("kpis").innerHTML=kpi("Total spend","$"+k(ta.spend),"$"+k(tb.spend),0,0,true)+ACQ.map(([f,l])=>kpi(l,k(ta[f]),k(tb[f]),cp(ta.spend,ta[f]),cp(tb.spend,tb[f]))).join("");
+const ct=(src,CV)=>{const t={spend:0,v:[0,0,0,0]};Object.keys(src).forEach(m=>{if(CV[m]){t.spend+=src[m].spend;CV[m].forEach((x,i)=>t.v[i]+=x)}});return t};
+const c26=ct(A,CV26),c27=ct(B,CV27);
+const sub=["","Offer rate "+fp(c26.v[1]/c26.v[0]*100)+" → "+fp(c27.v[1]/c27.v[0]*100),"SEM1 2027 still early in the cycle","SEM1 2027 still early in the cycle"];
+document.getElementById("kpis2").innerHTML=CONV.map((l,i)=>`<div class="kpi gfw-panel"><div class="l">${l==="Application"?"Applications":l}</div><div class="v num"><span style="color:var(--y26)">${k(c26.v[i])}</span><span class="mut" style="font-weight:400">→</span><span style="color:var(--y27)">${k(c27.v[i])}</span></div><div class="s">${i===0?`<span class="mut">Cost per</span> ${cpCell(c26.spend/c26.v[0],c27.spend/c27.v[0])}`:`<span class="mut">${sub[i]}</span>`}</div></div>`).join("");
 document.getElementById("regions").innerHTML=REG.map(([r,,ms])=>{const a=ms.reduce((s,m)=>s+(A[m]?A[m].spend:0),0),b=ms.reduce((s,m)=>s+(B[m]?B[m].spend:0),0);return `<div class="kpi gfw-panel"><div class="l">${r} spend</div><div class="v num" style="font-size:18px"><span style="color:var(--y26)">${$(a)}</span><span class="mut" style="font-weight:400">→</span><span style="color:var(--y27)">${$(b)}</span></div><div class="s mut num">${pct(a,b)}</div></div>`}).join("");
 document.getElementById("board").innerHTML=REG.map(([r,id,ms])=>`<section id="${id}"><h3 class="reg">${r}</h3>`+ms.map(m=>A[m]&&B[m]?pairCard(m):singleCard(m)).join("")+`</section>`).join("");
 const app=document.getElementById("app"),root=document.documentElement;
