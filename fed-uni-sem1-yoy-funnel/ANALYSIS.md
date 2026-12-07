@@ -1,7 +1,7 @@
 # Fed Uni SEM1 YoY funnel: analysis notes
 
 Snapshot: SEM1 2026 full season vs SEM1 2027 to date (15 Sep – 30 Nov 2026).
-Page: [index.html](index.html). Status: acquisition stage and conversion stage complete (Fed Uni conversion data received 7 Dec 2026; Bangladesh and Hong Kong not provided).
+Page: [index.html](index.html). Status: acquisition stage and conversion stage complete (Fed Uni conversion data received 7 Dec 2026, updated file).
 
 ## Headline
 
@@ -13,12 +13,12 @@ Mid-funnel volumes are down YoY as bidding shifts to the new interest form, whic
 | File download | 3,729,266 | 129,092 | cost per $0.12 → $1.46 |
 | Studylink click | 49,317 | 1,620 | cost per $9.40 → $116.70 |
 | Interest form submit | n/a (not yet available) | 1,973 | cost per n/a → $95.82 |
-| Applications* | 4,304 | 1,703 | cost per $98.06 → $105.47 (+7.6%) |
-| Offers* | 2,368 | 877 | offer rate 55.0% → 51.5% |
-| COEs* | 223 | 52 | SEM1 2027 early in the cycle |
-| Enrollments* | 211 | 8 | SEM1 2027 early in the cycle |
+| Applications* | 6,108 | 1,777 | cost per $75.92 → $106.39 (+40.1%) |
+| Offers* | 3,510 | 907 | offer rate 57.5% → 51.0% |
+| COEs* | 376 | 53 | SEM1 2027 early in the cycle |
+| Enrollments* | 360 | 8 | SEM1 2027 early in the cycle |
 
-\* Fed Uni totals (all sources) for markets where GMS ran a campaign that season and Fed Uni supplied data. SEM1 2026: Onshore, India, Nepal, Sri Lanka, Vietnam, Cambodia, China. SEM1 2027: Onshore, India, Nepal, Sri Lanka, Vietnam, Philippines. Cost per application uses the spend of those markets only.
+\* Fed Uni totals (all sources) for markets where GMS ran a campaign that season and Fed Uni supplied data. SEM1 2026: Onshore, India, Bangladesh, Nepal, Sri Lanka, Vietnam, Cambodia, China. SEM1 2027: Onshore, India, Bangladesh, Nepal, Sri Lanka, Vietnam, Philippines, Hong Kong. Cost per application uses the spend of those markets only.
 
 ## Key takeaways
 
@@ -76,20 +76,20 @@ China runs on WeChat, RED and Baidu platform leads (2,203 in SEM1 2026), not GA4
 
 ## Conversion stage by market
 
-Source: Fed Uni International tracking, S1 2026 / 2027, received 7 Dec 2026. Values are Applications / Offers / COEs / Enrollments. These are Fed Uni's totals for each market from all sources, not only GMS campaigns. "(no campaign)" marks a season in which GMS did not run in that market.
+Source: Fed Uni International tracking, S1 2026 / 2027 (updated file), received 7 Dec 2026. Values are Applications / Offers / COEs / Enrollments. These are Fed Uni's totals for each market from all sources, not only GMS campaigns. "(no campaign)" marks a season in which GMS did not run in that market.
 
 | Market | SEM1 2026 | SEM1 2027 | Applications YoY | $/application 26 | $/application 27 |
 |---|---|---|---:|---:|---:|
 | Onshore | 1,149 / 394 / 104 / 103 | 569 / 236 / 23 / 2 | -50.5% | $86.51 | $70.66 |
 | India | 2,427 / 1,528 / 77 / 70 | 791 / 431 / 21 / 4 | -67.4% | $59.38 | $72.65 |
-| Bangladesh | not provided | not provided | – | – | – |
+| Bangladesh | 1,804 / 1,142 / 153 / 149 | 67 / 26 / 1 / 0 | -96.3% | $23.08 | $103 |
 | Nepal | 400 / 272 / 17 / 15 | 79 / 45 / 1 / 0 | -80.2% | $54.93 | $75.72 |
 | Sri Lanka | 198 / 116 / 15 / 13 | 202 / 118 / 3 / 2 | +2.0% | $210 | $91.09 |
 | Vietnam | 30 / 17 / 4 / 4 | 29 / 23 / 3 / 0 | -3.3% | $2,440 | $1,155 |
 | Philippines | 19 / 4 / 2 / 2 (no campaign) | 33 / 24 / 1 / 0 | +73.7% | – | $729 |
 | Cambodia | 24 / 7 / 0 / 0 | 34 / 22 / 3 / 0 (no campaign) | +41.7% | $494 | – |
 | China | 76 / 34 / 6 / 6 | 103 / 68 / 3 / 0 (no campaign) | +35.5% | $395 | – |
-| Hong Kong | not provided | not provided | – | – | – |
+| Hong Kong | 5 / 1 / 0 / 0 (no campaign) | 7 / 4 / 0 / 0 | +40.0% | – | $363 |
 
 ### Handoff conversion
 
@@ -99,11 +99,13 @@ Applications ÷ event count. Because applications come from all sources, these r
 |---|---:|---:|---:|---:|
 | Onshore | 19.2% | 96.0% | 11.0% | 801.4% |
 | India | 0.082% | 3.70% | 10.3% | 175.4% |
+| Bangladesh | 0.56% | 0.48% | 32.5% | 12.2% |
 | Nepal | 0.17% | 2.32% | 21.8% | 32.0% |
 | Sri Lanka | 0.15% | 7.30% | 7.98% | 112.2% |
 | Vietnam | 0.065% | 0.043% | 0.83% | 100.0% |
 | Philippines | – | 0.17% | – | 35.1% |
 | Cambodia | 0.11% | – | 1.32% | – |
+| Hong Kong | – | 50.0% | – | – |
 
 ## Channels by market
 
@@ -128,7 +130,7 @@ Advertorial (2026) and Credible publishers (2027) are likely the same type of pu
 - **SEM1 2027 spend:** Fed Uni budget recon to 30 Nov 2026 (total $189,049.40), digital plus ATL (Credible publishers, Influencer, Onshore DOOH).
 - **SEM1 2027 events:** Fed Uni Looker Raw Data 2026, sheet "Summary", SEM1 2027 rows.
 - **Event mapping:** file download = `course_summaryguide_click` (2026) / `file_download` (2027); studylink = `studylink_click` (both); interest form submit = `intl_register_interest_form_submit`, available from SEM1 2027 only (n/a for 2026).
-- **Conversion stage:** Fed Uni International tracking, S1 2026 / 2027 (received 7 Dec 2026). All-source market totals; Bangladesh and Hong Kong not in the file.
+- **Conversion stage:** Fed Uni International tracking, S1 2026 / 2027 (updated file, received 7 Dec 2026). All-source market totals.
 - **Excluded:** the SEM1 2027 Onshore TikTok row in the raw data ($1,000, 120,387 impressions, 2,834 clicks) duplicated the SEM3 2026 row and is not in the budget recon.
 
 ## Caveats
@@ -137,13 +139,12 @@ Advertorial (2026) and Credible publishers (2027) are likely the same type of pu
 - SEM1 2026 PMax download volumes are inflated (India 2.93M, Bangladesh 308K), so 2026 cost per download is not a fair baseline in South Asia.
 - Onshore GA4 tracking was incomplete in some SEM1 2027 Looker pulls.
 - Cost per includes ATL spend, which does not drive GA4 events directly.
-- Applications to Enrollments are Fed Uni's all-source totals, so cost per application and handoff rates are blended, not GMS-attributed. Philippines, Cambodia and China show applications in seasons without a GMS campaign, which shows how much comes from other sources.
+- Applications to Enrollments are Fed Uni's all-source totals, so cost per application and handoff rates are blended, not GMS-attributed. Philippines, Cambodia, China and Hong Kong show applications in seasons without a GMS campaign, which shows how much comes from other sources.
 - SEM1 2027 COEs and Enrollments are early in the cycle; compare Applications and Offers YoY, not COEs or Enrollments.
 
 ## Open items
 
 - [x] Conversion stage and handoff rates added from Fed Uni data (7 Dec 2026).
-- [ ] Ask Fed Uni for Bangladesh and Hong Kong conversion data.
 - [ ] Ask Fed Uni whether applications can be split by source, so cost per application can be GMS-attributed.
 - [ ] Confirm Google Ads primary conversion goals per season (supports takeaway 2).
 - [ ] Decide whether to merge Advertorial and Credible publishers into one channel name.
