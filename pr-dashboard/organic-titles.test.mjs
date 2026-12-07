@@ -29,3 +29,12 @@ test('peak-day articles fall back to the source title when a translation is unav
   assert.doesNotMatch(javascript, /English title pending review/);
   assert.match(javascript, /title\.textContent = mention\.titleEn \|\| mention\.title/);
 });
+
+test('the published snapshot includes English headlines for all Chinese mentions and peak-day articles', async () => {
+  const snapshot = JSON.parse(await readFile(new URL('./data/meltwater.json', import.meta.url), 'utf8'));
+  const rows = [...snapshot.mentions, ...snapshot.peaks.flatMap(({ mentions }) => mentions)];
+  const hasHan = /\p{Script=Han}/u;
+  const missing = rows.filter(({ title, titleEn }) =>
+    hasHan.test(title) && (!/\p{Script=Latin}/u.test(titleEn ?? '') || hasHan.test(titleEn)));
+  assert.deepEqual([...new Set(missing.map(({ title }) => title))], []);
+});

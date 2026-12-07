@@ -560,12 +560,17 @@ function showPeakTooltip(peak, point, pinned = false) {
     link.rel = 'noopener noreferrer';
     const title = document.createElement('strong');
     title.textContent = mention.titleEn || mention.title;
-    const titleCn = document.createElement('span');
-    titleCn.className = 'trend-title-cn';
-    titleCn.textContent = mention.title;
+    link.append(title);
+    if (mention.titleEn && mention.titleEn !== mention.title) {
+      const sourceTitle = document.createElement('span');
+      sourceTitle.className = 'trend-title-cn';
+      sourceTitle.textContent = mention.title;
+      if (/^zh(?:-|$)/i.test(mention.language || '')) sourceTitle.lang = 'zh';
+      link.append(sourceTitle);
+    }
     const meta = document.createElement('small');
     meta.textContent = `${mention.source} · Reach ${formatCompact(mention.reach)}`;
-    link.append(title, titleCn, meta);
+    link.append(meta);
     tooltip.append(link);
   });
 

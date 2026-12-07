@@ -43,6 +43,11 @@ six reviewed English titles; see the [maintenance record](../docs/repository-mai
 Every release must still confirm the protected PR, Pages deployment and live
 snapshot; an active schedule alone does not prove that data has been refreshed.
 
+Review the English headlines in every refreshed mention and peak-day article
+before publishing. Preserve the original titles and links. The test suite blocks
+a snapshot if any Chinese headline in those records lacks its English translation.
+The trend popover leads with English and shows the Chinese source title below it.
+
 Run the local tests with:
 
 ```sh

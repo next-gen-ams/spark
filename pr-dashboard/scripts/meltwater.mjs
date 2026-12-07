@@ -1,12 +1,43 @@
 const API_BASE = 'https://api.meltwater.com';
 
-const REVIEWED_TITLES = Object.freeze({
+const REVIEWED_TITLES = new Map(Object.entries({
   '台湾传媒类专业硕士留学申请难度等同于澳洲平面设计硕士申请': 'Applying for a Media Master’s in Taiwan Is as Competitive as Applying for a Graphic Design Master’s in Australia',
   '创意工作者反击AI数据抓取：RMIT推出免费网页扩展与机器无法读取的字体': 'Creative Workers Push Back Against AI Scraping: RMIT Releases a Free Browser Extension and a Machine-Unreadable Font',
   '预算832万 中国安全生产科学研究院采购仪器设备': 'China Academy of Safety Science and Technology Budgets RMB 8.32 Million for Equipment',
   '预算366.6万元 疆生产建设兵团第七师医院采购消毒供应中心设备': 'Xinjiang Production and Construction Corps Seventh Division Hospital Budgets RMB 3.666 Million for Sterile Supply Equipment',
   '2026年上海交互设计留学作品 垂直专精': '2026 Shanghai Interaction Design Study-Abroad Portfolios Focus on Specialisation',
   '游戏圈顶流齐聚，浙江加速打造游戏产业高地，这场大会看点拉满': 'Gaming Industry Leaders Gather as Zhejiang Builds Its Games Sector',
+  '2026澳洲平面设计专业硕士留学作品集要求介绍': '2026 Portfolio Requirements for a Graphic Design Master’s in Australia',
+  '澳洲服装设计本科留学申请要求是什么': 'What Are the Entry Requirements for Undergraduate Fashion Design in Australia?',
+  '第十届数字地球峰会在澳大利亚墨尔本成功召开': 'The 10th Digital Earth Summit Takes Place in Melbourne',
+  '澳大利亚通过数字关怀义务法：5%全球营收罚款，AI聊天机器人首次被纳入法律强制安全义务': 'Australia Passes Digital Duty of Care Law: Penalties of 5% of Global Revenue and Safety Obligations for AI Chatbots',
+  'APEC大学领导人论坛在深圳举行': 'APEC University Leaders’ Forum Takes Place in Shenzhen',
+  '澳洲视觉传达设计研究生留学回来好就业吗': 'What Are the Job Prospects After Returning from Postgraduate Visual Communication Design Study in Australia?',
+  '澳洲设计类研究生就业方向': 'Career Paths for Postgraduate Design Students in Australia',
+  '营口出国留学办理机构2026澳洲数字媒体技术研究生申请条件': 'Yingkou Study-Abroad Agency Outlines 2026 Entry Requirements for Postgraduate Digital Media Technology in Australia',
+  '接地气的国际部：苏城外的“中进高出、领航新港”从何而来': 'How a Suzhou International Programme Developed Its Approach to Student Progress and International Pathways',
+  '中戏出国留学条件2026申请流程与工薪适配方案': 'Central Academy of Drama Study-Abroad Entry Requirements and Application Process for 2026, with Options for Working Families',
+  '澳洲室内设计本科留学有什么条件': 'What Are the Entry Requirements for Undergraduate Interior Design in Australia?',
+  '澳洲美术专业研究生留学申请条件及作品集要求详解': 'Postgraduate Fine Art in Australia: Entry and Portfolio Requirements',
+  '中澳设计教育论坛在上海举行': 'China–Australia Design Education Forum Takes Place in Shanghai',
+  '养老大调研丨从安全监测到情感陪伴，国外智慧养老给北京哪些启示？': 'From Safety Monitoring to Companionship: What Can Beijing Learn from Smart Aged Care Abroad?',
+  '固态电池神话破灭？中科院发“王炸”，2026电池江湖或将迎新变局': 'Is the Solid-State Battery Hype Over? Chinese Academy of Sciences Announces a Breakthrough That Could Reshape the Sector in 2026',
+  '固态电池神话破灭？中科院连发“王炸”，2026电池江湖彻底变天！': 'Is the Solid-State Battery Hype Over? A Series of Advances from the Chinese Academy of Sciences Could Transform the Sector in 2026',
+  '固态电池神话破灭？中科院“王炸”接连落地，2026电池或迎大变局': 'Is the Solid-State Battery Hype Over? Research Advances from the Chinese Academy of Sciences Could Reshape the Sector in 2026',
+  '澳洲动画专业本科就业前景解读：2026年就业方向与薪资水平分析': '2026 Career Paths and Salary Outlook for Undergraduate Animation Graduates in Australia',
+  '澳洲艺术专业研究生留学申请条件及作品集要求2026最新解析': '2026 Entry and Portfolio Requirements for Postgraduate Arts Study in Australia',
+  '南京艺术学院国际本科班3+1留学项目2026年学费及申请条件解析': '2026 Tuition and Entry Requirements for Nanjing University of the Arts’ 3+1 International Undergraduate Programme',
+  '河北工业大学国际本科2+2直升班2026招生专业及留学方向解析': 'Hebei University of Technology’s 2026 International 2+2 Undergraduate Pathway: Majors and Overseas Study Options',
+  '2026全球游戏设计硕士名校推荐：英美加澳顶尖院校申请指南': '2026 Guide to Applying for Leading Game Design Master’s Programmes in the UK, US, Canada and Australia',
+  '固态电池神话破灭吗？中科院连续放大招，2026电池江湖变天了！': 'Is the Solid-State Battery Hype Over? Successive Chinese Academy of Sciences Advances Could Change the Sector in 2026',
+  '北京服装学院中外合作国际本科2+2留学费用详解（含英澳主流国家对比）': 'Beijing Institute of Fashion Technology’s 2+2 International Undergraduate Costs, with UK and Australia Comparisons',
+  '革命性进展，中国科学家使固态电池神话破灭': 'Chinese Scientists’ Solid-State Battery Findings Challenge the Hype',
+  '中澳学者在沪共论AI时代设计教育新范式': 'Chinese and Australian Scholars Discuss Design Education in the AI Era in Shanghai',
+  '澳洲动画专业博士留学申请条件及作品集要求详解': 'Animation PhDs in Australia: Entry and Portfolio Requirements',
+  '固态电池神话破灭？中科院连发“王炸”，2026电池江湖或迎大变局': 'Is the Solid-State Battery Hype Over? A Series of Chinese Academy of Sciences Advances Could Reshape the Sector in 2026',
+  '澳洲建筑与城市设计硕士留学申请条件及作品集要求详解': 'Architecture and Urban Design Master’s in Australia: Entry and Portfolio Requirements',
+  'SS2027 BFW NEXT亮相北京时装周主会场-王府井步行街': 'SS2027 BFW NEXT Debuts on Wangfujing Pedestrian Street, Beijing Fashion Week’s Main Venue',
+  '2026年9月全国计算机专业3+1留学靠谱院校清单': 'September 2026 List of Chinese Institutions with 3+1 Computer Science Study-Abroad Pathways',
   '冯清 刘淑华：“亚洲世纪”背景下澳大利亚-东盟高等教育合作路径研究': 'Feng Qing and Liu Shuhua: Pathways for Australia–ASEAN Higher Education Cooperation in the Asian Century',
   '任和，在零下40度“追云”': 'Ren He Chases Clouds at Minus 40 Degrees',
   '沈农 ×匈牙利塞格德农村发展硕士项目是什么？博泰教育从哪些维度筛选这类中外合作项目？': 'What Is the Shenyang Agricultural University–University of Szeged Master’s in Rural Development? How Does Botai Education Assess Joint Programmes?',
@@ -26,7 +57,7 @@ const REVIEWED_TITLES = Object.freeze({
   '澳洲游戏设计专业申请流程解析': 'The Application Process for Game Design Programs in Australia',
   '澳洲服装设计本科留学申请要求': 'Entry Requirements for Undergraduate Fashion Design Study in Australia',
   '澳洲奢侈品管理专业研究生留学入学条件': 'Entry Requirements for Postgraduate Luxury Management Study in Australia',
-});
+}).map(([title, english]) => [normalizeTitleKey(title), english]));
 
 const TOPIC_LABELS = {
   colleges_and_universities: 'Colleges & universities',
@@ -288,9 +319,14 @@ function normalizeMention(document) {
   };
 }
 
+function normalizeTitleKey(title) {
+  return title.replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
+}
+
 function translateTitle(title) {
-  const normalized = title.replace(/[“”]/g, '"').replace(/\s+/g, ' ').trim();
-  if (Object.hasOwn(REVIEWED_TITLES, normalized)) return REVIEWED_TITLES[normalized];
+  const normalized = normalizeTitleKey(title);
+  const reviewedTitle = REVIEWED_TITLES.get(normalized);
+  if (reviewedTitle) return reviewedTitle;
   if (normalized.includes('上海性价比高的国际中本贯通学校：东鼎新加坡方向深度解析')) {
     return 'A Detailed Look at Shanghai Dongding\'s Singapore Pathway';
   }
