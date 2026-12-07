@@ -1,3 +1,5 @@
+import { SNAPSHOT_LIMITS } from './snapshot-utils.mjs';
+
 const API_BASE = 'https://api.meltwater.com';
 
 const REVIEWED_TITLES = new Map(Object.entries({
@@ -59,6 +61,10 @@ const REVIEWED_TITLES = new Map(Object.entries({
   '澳洲奢侈品管理专业研究生留学入学条件': 'Entry Requirements for Postgraduate Luxury Management Study in Australia',
 }).map(([title, english]) => [normalizeTitleKey(title), english]));
 
+if (REVIEWED_TITLES.size > SNAPSHOT_LIMITS.reviewedTitles) {
+  throw new Error(`Review and trim the headline mappings to ${SNAPSHOT_LIMITS.reviewedTitles} entries before refreshing`);
+}
+
 const TOPIC_LABELS = {
   colleges_and_universities: 'Colleges & universities',
   study_abroad: 'Study abroad',
@@ -105,7 +111,7 @@ export async function fetchMeltwaterDashboard({ apiKey, searchId, now = new Date
       start: range.start,
       end: range.end,
       page: 1,
-      page_size: 100,
+      page_size: SNAPSHOT_LIMITS.recentArticles,
       sort_by: 'date',
       sort_order: 'desc',
       tz: 'Australia/Melbourne',
@@ -126,12 +132,12 @@ export async function fetchMeltwaterDashboard({ apiKey, searchId, now = new Date
     }),
   }).catch(() => ({}));
 
-  const peakDays = selectPeakDays(analytics.time_series || [], 3);
+  const peakDays = selectPeakDays(analytics.time_series || [], SNAPSHOT_LIMITS.peakDays);
   const recentDocuments = mentionsResponse.result?.documents || [];
   const peakResults = [];
   for (const peak of peakDays) {
-    const cachedDocuments = selectDocumentsForDate(recentDocuments, peak.date, 4);
-    if (cachedDocuments.length) {
+    const cachedDocuments = selectDocumentsForDate(recentDocuments, peak.date, SNAPSHOT_LIMITS.articlesPerPeak);
+    if (cachedDocuments.length === peak.count) {
       peakResults.push({ ...peak, documents: cachedDocuments });
       continue;
     }
@@ -143,19 +149,17 @@ export async function fetchMeltwaterDashboard({ apiKey, searchId, now = new Date
           start: dayRange.start,
           end: dayRange.end,
           page: 1,
-          page_size: 4,
+          page_size: SNAPSHOT_LIMITS.articlesPerPeak,
           sort_by: 'reach',
           sort_order: 'desc',
           tz: 'Australia/Melbourne',
           template: { name: 'api.json' },
         }),
       });
-      peakResults.push({
-        ...peak,
-        documents: response.result?.documents || [],
-      });
+      const peakDocuments = response.result?.documents || [];
+      peakResults.push({ ...peak, documents: peakDocuments.length ? peakDocuments : cachedDocuments });
     } catch {
-      peakResults.push({ ...peak, documents: [] });
+      peakResults.push({ ...peak, documents: cachedDocuments });
     }
   }
 
@@ -240,7 +244,7 @@ export function normalizeDashboard({ search = {}, analytics = {}, topics = [], d
     peaks: peakResults.map((peak) => {
       const peakDocuments = peak.documents?.length
         ? peak.documents
-        : selectDocumentsForDate(documents, peak.date, 4);
+        : selectDocumentsForDate(documents, peak.date, SNAPSHOT_LIMITS.articlesPerPeak);
       return {
         date: peak.date,
         count: numberOrZero(peak.count),
@@ -289,7 +293,7 @@ function selectTopics(topics) {
   return leaves
     .filter((topic) => TOPIC_LABELS[topic.topic])
     .sort((a, b) => numberOrZero(b.document_count) - numberOrZero(a.document_count))
-    .slice(0, 6)
+    .slice(0, SNAPSHOT_LIMITS.topics)
     .map((topic) => ({
       name: TOPIC_LABELS[topic.topic] || topic.display_name || topic.topic,
       count: numberOrZero(topic.document_count),
@@ -298,8 +302,7 @@ function selectTopics(topics) {
 }
 
 function normalizeMention(document) {
-  const matchedKeywords = Array.isArray(document.matched?.keywords) ? document.matched.keywords : [];
-  const title = cleanText(document.content?.title || document.content?.opening_text || 'Untitled mention');
+  const title = cleanText(document.content?.title);
   return {
     id: String(document.id || document.external_id || ''),
     title,
@@ -312,8 +315,6 @@ function normalizeMention(document) {
       ? document.enrichments.sentiment
       : 'neutral',
     language: cleanText(document.enrichments?.language_code || ''),
-    matchedKeywords: matchedKeywords.slice(0, 6).map(cleanText),
-    hitSentence: cleanText(document.matched?.hit_sentence || '').slice(0, 280),
     reach: numberOrZero(document.source?.metrics?.reach),
     estimatedViews: numberOrZero(document.metrics?.estimated_views),
   };

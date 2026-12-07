@@ -48,6 +48,16 @@ before publishing. Preserve the original titles and links. The test suite blocks
 a snapshot if any Chinese headline in those records lacks its English translation.
 The trend popover leads with English and shows the Chinese source title below it.
 
+The PR Dashboard publishes two JSON files: the current snapshot and the previous
+refresh for rollback. Full Meltwater aggregates cover the rolling three calendar
+months. The published detail is limited to 93 daily trend points, six topics, 50
+recent article summaries, and three peak days with up to three articles each.
+Articles retain the headline, link and measurement fields without text excerpts
+or matched keywords. The refresh checks a 96 KiB budget before writing the new
+snapshot. Keep the 256 newest useful exact headline mappings and retain any
+needed by the current snapshot. Earlier releases remain in Git history. The
+campaign coverage register is maintained separately from the rolling snapshot.
+
 Run the local tests with:
 
 ```sh

@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchMeltwaterDashboard } from './meltwater.mjs';
-import { archivePreviousSnapshot, getNextMelbourneWeeklyRefresh } from './snapshot-utils.mjs';
+import { archivePreviousSnapshot, getNextMelbourneWeeklyRefresh, limitSnapshotDetails, serializeSnapshot } from './snapshot-utils.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputPath = path.join(root, 'data', 'meltwater.json');
@@ -18,7 +18,7 @@ const data = process.env.SNAPSHOT_SOURCE_URL
       searchId: Number(process.env.MELTWATER_SEARCH_ID || 29175637),
       now: generatedAt,
     });
-const snapshot = {
+const snapshot = limitSnapshotDetails({
   ...data,
   meta: {
     ...data.meta,
@@ -26,9 +26,10 @@ const snapshot = {
     refreshMode: 'weekly',
     nextRefreshAt: getNextMelbourneWeeklyRefresh(generatedAt).toISOString(),
   },
-};
+});
 
+const serialized = serializeSnapshot(snapshot);
 await mkdir(path.join(root, 'data'), { recursive: true });
 await archivePreviousSnapshot({ currentPath: outputPath, previousPath, nextSnapshot: snapshot });
-await writeFile(outputPath, `${JSON.stringify(snapshot, null, 2)}\n`, 'utf8');
+await writeFile(outputPath, serialized, 'utf8');
 console.log(`Saved Meltwater snapshot generated at ${snapshot.meta.generatedAt}`);

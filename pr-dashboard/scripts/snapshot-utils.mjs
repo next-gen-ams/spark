@@ -3,6 +3,43 @@ import path from 'node:path';
 
 const MELBOURNE_TIME_ZONE = 'Australia/Melbourne';
 
+export const SNAPSHOT_LIMITS = Object.freeze({
+  trendDays: 93,
+  recentArticles: 50,
+  peakDays: 3,
+  articlesPerPeak: 3,
+  topics: 6,
+  reviewedTitles: 256,
+  bytes: 96 * 1024,
+});
+
+export function limitSnapshotDetails(snapshot) {
+  const articleSummaries = (articles, limit) => articles.slice(0, limit).map(({
+    id, title, titleEn, source, sourceType, url, publishedDate, sentiment, language, reach, estimatedViews,
+  }) => ({ id, title, titleEn, source, sourceType, url, publishedDate, sentiment, language, reach, estimatedViews }));
+
+  return {
+    meta: snapshot.meta,
+    summary: snapshot.summary,
+    trend: [...snapshot.trend].sort((left, right) => left.date.localeCompare(right.date)).slice(-SNAPSHOT_LIMITS.trendDays),
+    topics: snapshot.topics.slice(0, SNAPSHOT_LIMITS.topics),
+    mentions: articleSummaries(snapshot.mentions, SNAPSHOT_LIMITS.recentArticles),
+    peaks: snapshot.peaks.slice(0, SNAPSHOT_LIMITS.peakDays).map(({ date, count, mentions }) => ({
+      date,
+      count,
+      mentions: articleSummaries(mentions, SNAPSHOT_LIMITS.articlesPerPeak),
+    })),
+  };
+}
+
+export function serializeSnapshot(snapshot) {
+  const json = `${JSON.stringify(snapshot, null, 2)}\n`;
+  if (Buffer.byteLength(json) > SNAPSHOT_LIMITS.bytes) {
+    throw new Error(`Meltwater snapshot exceeds the ${SNAPSHOT_LIMITS.bytes}-byte cap`);
+  }
+  return json;
+}
+
 export function getNextMelbourneWeeklyRefresh(now = new Date()) {
   const local = getZonedParts(now, MELBOURNE_TIME_ZONE);
   const weekday = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(local.weekday);
