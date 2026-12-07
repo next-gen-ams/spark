@@ -5,7 +5,7 @@ Page: [index.html](index.html). Status: acquisition stage and conversion stage c
 
 ## Headline
 
-Mid-funnel volumes are down YoY as bidding shifts to the new interest form, which is delivering leads at about $96 each.
+Cost per application is up 40% YoY ($76 → $106), almost entirely because Bangladesh applications fell from 1,804 to 67. Sri Lanka, Vietnam and Onshore all became cheaper per application.
 
 | Metric | SEM1 2026 (full season) | SEM1 2027 (to date) | Change |
 |---|---:|---:|---:|
@@ -24,16 +24,19 @@ Mid-funnel volumes are down YoY as bidding shifts to the new interest form, whic
 
 ### What's working
 
-1. **Adding a down-funnel goal is lifting traffic quality.** The interest form gives bidding a deeper conversion to optimise toward for the first time. Spend is moving away from cheap, high-volume clicks and toward users who raise their hand: 1,973 submits so far at about $96 each, 92% of them through PMax (1,819). Each mid-funnel action costs more, but the traffic behind it is more likely to be a real prospect. The application data will show how far that quality carries through.
-2. **South Asia is an efficient lead engine.** Cost per form submit is $18 in Bangladesh, $42 in Nepal and $44 in India, well under the $96 average. India alone delivered 1,307 submits, two thirds of the total.
+1. **Sri Lanka, Vietnam and Onshore are converting more efficiently.** Sri Lanka kept applications flat (198 → 202) on 44% of last season's spend, cutting cost per application from $210 to $91. Vietnam halved its cost from $2,440 to $1,155, and Onshore fell 18% to $71.
+2. **Adding a down-funnel goal is lifting traffic quality.** The interest form gives bidding a deeper conversion to optimise toward for the first time. Spend is moving away from cheap, high-volume clicks and toward users who raise their hand: 1,973 submits so far at about $96 each, 92% of them through PMax (1,819). Each mid-funnel action costs more, but the traffic behind it is more likely to be a real prospect. Application data supports this in Sri Lanka, Vietnam and Onshore, but not yet in South Asia's biggest lead markets (see Watch-outs).
+3. **South Asia delivers the cheapest leads.** Cost per form submit is $18 in Bangladesh, $42 in Nepal and $44 in India, well under the $96 average; India alone delivered 1,307 submits. Turning those leads into applications is the open question.
 
 ### Watch-outs
 
-1. **The interest form is new this season.** It was not yet available in SEM1 2026, so there is no YoY comparison. So far it has brought 1,973 submits at about $96 each, 1,307 of them from India.
-2. **Part of the mid-funnel drop is a change in what the campaigns optimise for.** With no interest form in SEM1 2026, automated bidding (PMax especially) had only mid-funnel events to chase, so course-guide downloads and studylink clicks were inflated: India PMax alone logged 2.93M downloads. In SEM1 2027 the form gives bidding a deeper goal, and PMax now drives 92% of submits (1,819 of 1,973). Fewer, higher-intent mid-funnel actions are the expected result. Read the YoY fall in downloads and studylinks as a shift in signal, not purely as weaker performance. The real test is cost per application once Fed Uni data arrives.
-3. **Studylink cost is up about 12x** ($9.40 → $116.70). The bidding shift accounts for much of this in South Asia, where form submits have picked up the slack. It does not explain Vietnam (29 studylinks, 2 form submits) or Onshore (71 studylinks, 5 form submits), where both mid- and down-funnel events are weak.
+1. **Bangladesh applications have collapsed.** Applications fell from 1,804 to 67 (-96%) on 17% of last season's spend, so cost per application rose from $23 to $103, despite 374 form submits at $18 each. India (+22%, to $73) and Nepal (+38%, to $76; applications 400 → 79) are also dearer per application. Check with Fed Uni whether this is intake timing, agent activity or data completeness before drawing conclusions.
+2. **The interest form is new this season.** It was not yet available in SEM1 2026, so there is no YoY comparison. So far it has brought 1,973 submits at about $96 each, 1,307 of them from India.
+3. **Part of the mid-funnel drop is a change in what the campaigns optimise for.** With no interest form in SEM1 2026, automated bidding (PMax especially) had only mid-funnel events to chase, so course-guide downloads and studylink clicks were inflated: India PMax alone logged 2.93M downloads. In SEM1 2027 the form gives bidding a deeper goal, and PMax now drives 92% of submits (1,819 of 1,973). Fewer, higher-intent mid-funnel actions are the expected result. Read the YoY fall in downloads and studylinks as a shift in signal, not purely as weaker performance. Application data so far supports this in Sri Lanka, Vietnam and Onshore, but not in Bangladesh, India or Nepal.
+4. **Studylink cost is up about 12x** ($9.40 → $116.70). The bidding shift accounts for much of this in South Asia, where form submits have picked up the slack. It does not explain Vietnam (29 studylinks, 2 form submits) or Onshore (71 studylinks, 5 form submits), where both mid- and down-funnel events are weak.
+5. **Applications are Fed Uni totals from all sources**, so cost per application is blended, not GMS-attributed. SEM1 2027 COEs and Enrollments are still early in the cycle.
 
-To check before presenting watch-out 2 and what's working 1: confirm in Google Ads that file download / studylink were the primary conversion goals in SEM1 2026, and that the interest form is the primary goal in SEM1 2027.
+To check before presenting watch-out 3 and what's working 2: confirm in Google Ads that file download / studylink were the primary conversion goals in SEM1 2026, and that the interest form is the primary goal in SEM1 2027.
 
 ## Spend by market
 
