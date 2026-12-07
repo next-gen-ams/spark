@@ -1,6 +1,12 @@
 const API_BASE = 'https://api.meltwater.com';
 
 const REVIEWED_TITLES = Object.freeze({
+  '台湾传媒类专业硕士留学申请难度等同于澳洲平面设计硕士申请': 'Applying for a Media Master’s in Taiwan Is as Competitive as Applying for a Graphic Design Master’s in Australia',
+  '创意工作者反击AI数据抓取：RMIT推出免费网页扩展与机器无法读取的字体': 'Creative Workers Push Back Against AI Scraping: RMIT Releases a Free Browser Extension and a Machine-Unreadable Font',
+  '预算832万 中国安全生产科学研究院采购仪器设备': 'China Academy of Safety Science and Technology Budgets RMB 8.32 Million for Equipment',
+  '预算366.6万元 疆生产建设兵团第七师医院采购消毒供应中心设备': 'Xinjiang Production and Construction Corps Seventh Division Hospital Budgets RMB 3.666 Million for Sterile Supply Equipment',
+  '2026年上海交互设计留学作品 垂直专精': '2026 Shanghai Interaction Design Study-Abroad Portfolios Focus on Specialisation',
+  '游戏圈顶流齐聚，浙江加速打造游戏产业高地，这场大会看点拉满': 'Gaming Industry Leaders Gather as Zhejiang Builds Its Games Sector',
   '冯清 刘淑华：“亚洲世纪”背景下澳大利亚-东盟高等教育合作路径研究': 'Feng Qing and Liu Shuhua: Pathways for Australia–ASEAN Higher Education Cooperation in the Asian Century',
   '任和，在零下40度“追云”': 'Ren He Chases Clouds at Minus 40 Degrees',
   '沈农 ×匈牙利塞格德农村发展硕士项目是什么？博泰教育从哪些维度筛选这类中外合作项目？': 'What Is the Shenyang Agricultural University–University of Szeged Master’s in Rural Development? How Does Botai Education Assess Joint Programmes?',
