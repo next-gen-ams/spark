@@ -3,6 +3,11 @@ import { SNAPSHOT_LIMITS } from './snapshot-utils.mjs';
 const API_BASE = 'https://api.meltwater.com';
 
 const REVIEWED_TITLES = new Map(Object.entries({
+  '澳洲动画专业博士留学入学要求一览': 'Entry Requirements for Animation PhD Study in Australia',
+  '探校 | 怕中考锁死、怕高一选错？松江爱菊给出第三条升学路': 'School Visit | Songjiang Aiju Offers a Third Education Pathway Beyond Exam and Subject-Choice Concerns',
+  '2026 广东初中毕业留学新加坡本科机构推荐：粤港教育等低龄升学盘点指南': '2026 Guide to Singapore Undergraduate Study Agencies for Guangdong Junior Secondary Graduates, Including Yuegang Education',
+  '皇艺伦艺圣马丁RMIT…我拿了英澳大满贯': 'Royal College of Art, University of the Arts London, Central Saint Martins, RMIT: I Received Offers Across the UK and Australia',
+  '澳洲平面设计专业研究生有前途吗': 'What Are the Career Prospects for Graphic Design Postgraduates in Australia?',
   '台湾传媒类专业硕士留学申请难度等同于澳洲平面设计硕士申请': 'Applying for a Media Master’s in Taiwan Is as Competitive as Applying for a Graphic Design Master’s in Australia',
   '创意工作者反击AI数据抓取：RMIT推出免费网页扩展与机器无法读取的字体': 'Creative Workers Push Back Against AI Scraping: RMIT Releases a Free Browser Extension and a Machine-Unreadable Font',
   '预算832万 中国安全生产科学研究院采购仪器设备': 'China Academy of Safety Science and Technology Budgets RMB 8.32 Million for Equipment',
