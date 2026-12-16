@@ -412,7 +412,7 @@
   .platform-summary th:first-child { text-align:left; padding-left:18px; }
   .platform-summary tbody tr:last-child > * { border-bottom:0; }
   .platform-summary td { font-size:14px; font-weight:550; }
-  .platform-summary td:nth-child(2), .platform-summary td:nth-child(3) { font-size:17px; font-weight:750; }
+  .platform-summary td:nth-child(2) { font-size:17px; font-weight:750; }
   .platform-summary td:nth-child(2) { background:color-mix(in srgb,var(--blue) 5%,transparent); }
   .platform-summary .breakdown > * { padding-block:8px; color:var(--ink-2); font-size:13px; }
   .platform-identity { display:flex; align-items:center; gap:10px; font-size:14px; font-weight:700; }
@@ -448,15 +448,14 @@
     .platform-summary.compact tr > :is(th,td) { padding:10px 7px; }
     .platform-summary.compact tr > td { text-align:right; font-size:13px; }
     .platform-summary.compact tr > td:nth-child(2) { font-size:16px; }
-    .platform-summary.compact tr > :nth-child(n+5), .platform-summary.compact td::before { display:none; }
+    .platform-summary.compact tr > :nth-child(n+4), .platform-summary.compact td::before { display:none; }
     .platform-summary, .platform-summary tbody { display:block; }
     .platform-summary thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
     .platform-summary tbody tr { display:grid; align-items:center; grid-template-columns:repeat(6,minmax(0,1fr)); padding:12px 16px; gap:10px 5px; }
     .platform-summary tbody tr + tr { border-top:1px solid var(--line); }
     .platform-summary tbody tr > :is(td,th) { border:0; padding:0; text-align:left; }
-    .platform-summary tbody tr th { grid-column:span 4; }
-    .platform-summary td:nth-child(2) { background:transparent; }
-    .platform-summary td:nth-child(-n+3) { text-align:right; font-size:16px; font-weight:750; }
+    .platform-summary tbody tr th { grid-column:span 5; }
+    .platform-summary td:nth-child(2) { background:transparent; text-align:right; font-size:16px; font-weight:750; }
     .platform-summary td::before { content:attr(data-label); display:block; margin-bottom:2px; font-size:10.5px; color:var(--ink-2); font-weight:500; }
     .platform-summary .breakdown { background:color-mix(in srgb,var(--ch-wechat) 4%,transparent); }
     .breakdown .platform-identity { padding-left:10px; }
@@ -478,7 +477,7 @@
   @media (max-width:580px) {
     .organic-actions select { padding-inline:5px; }
     .platform-summary tbody tr { padding:10px 12px; grid-template-columns:repeat(6,minmax(0,1fr)); }
-    .platform-summary tbody tr th { grid-column:span 2; }
+    .platform-summary tbody tr th { grid-column:span 4; }
     .platform-summary tbody td { grid-column:span 2; }
     .platform-identity { font-size:12px; gap:5px; }
     .platform-identity img { width:20px; height:20px; border-radius:5px; }
@@ -930,7 +929,7 @@
   <div class="organic-kpis" id="organicKpis" aria-live="polite"></div>
   <section class="chartcard organic-card">
     <div class="organic-card-head">
-      <div><h3>Posts by channel</h3><p>Posted shows calendar entries marked as published. Reported shows posts with performance data.</p></div>
+      <div><h3>Posts by channel</h3><p>Posted counts published calendar entries. Performance metrics use posts with available data.</p></div>
       <span class="period-chip" id="organicOverviewPeriod"></span>
       <button type="button" class="organic-metrics-toggle" id="organicMetrics" aria-expanded="false" aria-controls="organicPlatformOverview">Show all metrics</button>
     </div>
@@ -1986,7 +1985,7 @@ function organicIdentity(item,child=false){
   const name=child?item.name.replace("WeChat ",""):item.name;
   return `<span class="platform-identity">${logo&&!child?`<img src="${logo}" alt="">`:""}${esc(name)}</span>`;
 }
-function renderOrganicSummary({periodText,totals:t,overview,split,calendarStart,stats}){
+function renderOrganicSummary({periodText,totals:t,overview,split,calendarStart}){
   const postedNote=calendarStart?"Calendar from "+monthLabel(calendarStart):t.posted==null?"Outside calendar coverage":periodText;
   $("#organicKpis").innerHTML=`
     <div class="kpi"><div class="rail" style="background:var(--blue)"></div><div class="cap">Posted</div><div class="val tnum">${metricText(t.posted)}</div><div class="sub">${esc(postedNote)}</div></div>
@@ -1994,7 +1993,7 @@ function renderOrganicSummary({periodText,totals:t,overview,split,calendarStart,
     <div class="kpi"><div class="rail" style="background:var(--ch-wechat)"></div><div class="cap">Reads</div><div class="val tnum">${metricText(t.reads)}</div><div class="sub">${t.avg==null?"No reads reported":metricText(t.avg)+" per reported post"}</div></div>
     <div class="kpi"><div class="rail" style="background:var(--orange)"></div><div class="cap">Engagement</div><div class="val tnum">${metricText(t.eng)}</div><div class="sub">${t.eng==null?"No engagement reported":organicPercent(t.er)+" rate · "+metricText(t.shares)+" shares"}</div></div>`;
   $("#organicOverviewPeriod").textContent=periodText;
-  const columns=[["posted","Posted"],["reported","Reported"],["reads","Reads"],["avg","Reads / post"],
+  const columns=[["posted","Posted"],["reads","Reads"],["avg","Reads / post"],
     ["eng","Engagement"],["er","Eng. rate",organicPercent],["shares","Shares"],["openRate","Avg. open rate",organicPercent]];
   $("#organicPlatformOverview").innerHTML=`<thead><tr><th scope="col">Channel</th>${columns.map(([,label])=>`<th scope="col">${label}</th>`).join("")}</tr></thead>
     <tbody>${overview.map(item=>{
@@ -2005,7 +2004,6 @@ function renderOrganicSummary({periodText,totals:t,overview,split,calendarStart,
   if(calendarStart)notes.push("Calendar counts start in "+monthLabel(calendarStart)+".");
   if(t.posted==null)notes.push("No calendar coverage for this period.");
   if(t.reported===0)notes.push("No performance records for this selection.");
-  else if(stats.some(x=>x.posted!=null&&x.reported!==x.posted))notes.push("Counts differ between sources. Only reported posts contribute to the metrics.");
   if(split)notes.push("WeChat totals count individual Social and Alumni articles.");
   $("#organicCoverage").textContent=notes.join(" ");
 }
