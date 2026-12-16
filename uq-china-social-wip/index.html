@@ -476,6 +476,7 @@
     .organic .organic-card-head p { margin-top:3px; }
   }
   @media (max-width:580px) {
+    .organic-actions select { padding-inline:5px; }
     .platform-summary tbody tr { padding:10px 12px; grid-template-columns:repeat(6,minmax(0,1fr)); }
     .platform-summary tbody tr th { grid-column:span 2; }
     .platform-summary tbody td { grid-column:span 2; }
@@ -1941,7 +1942,7 @@ function organicFilters({months,latest,current}){
     el.onchange=()=>{onChange(el.value);renderOrganic();};
   }
   select("#organicPeriod",[
-    ["latest",current.length?"Latest report ("+monthLabel(latest)+")":"Latest month"],
+    ["latest",current.length?"Latest report":"Latest month"],
     ["custom","Custom range"],["last3","Last 3 months"],["all","All time"],...options.slice().reverse()
   ],organicPeriod,v=>organicPeriod=v);
   select("#organicChannel",channels,organicChannel,v=>organicChannel=v);
