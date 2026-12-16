@@ -47,6 +47,19 @@ delivery statuses. Headline, Sub article, 3rd and unassigned are distinct.
 The shared push planner and Summary count one push per date with at least one
 explicit, standalone headline.
 
+Organic Performance supports a single month, the latest report, the last three
+months ending with that report, all time and a custom range including both
+endpoints. **Posted** counts active calendar entries marked Posted by calendar
+date. **Reported** counts current performance records by publication date.
+The two sources can cover different months and posts. Only reported posts
+contribute to reads, engagement, shares, rankings and post details. Engagement
+rate uses total engagements divided by total reads.
+
+WeChat totals include Social and Alumni articles. The shared WeChat account
+contributes once to follower totals, using the latest snapshot in the selected
+range. The dashboard shows a dash for unavailable metrics. On smaller screens
+use **Show all metrics** to expand the channel comparison.
+
 Post-publish links have a platform per row and export with platform labels.
 Apply the [additional publish links migration](uq-china-social-wip/migrations/20261110_uq_additional_publish_links.sql)
 before releasing the editor. The first URL for the card's own platform stays

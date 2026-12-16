@@ -359,31 +359,13 @@
   .sync-summary b { color:var(--ink-2); }
   .organic-kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:16px; }
   .organic-kpis .kpi .val { font-size:27px; }
-  .organic-report-grid { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr); gap:16px; margin-bottom:16px; align-items:stretch; }
-  .organic-chart-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(340px,.65fr); gap:16px; margin-bottom:16px; align-items:stretch; }
-  .organic-card { min-width:0; padding:0; overflow:hidden; }
+  .organic-chart-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+  .organic-card { min-width:0; overflow:hidden; }
   .organic-card-head { display:flex; align-items:flex-end; justify-content:space-between; gap:14px; padding:15px 17px 12px; border-bottom:1px solid var(--line); }
   .organic-card-head h3 { margin:0 0 3px; font-size:14px; }
   .organic-card-head p { margin:0; color:var(--ink-3); font-size:11.5px; }
   .organic-card-head .period-chip { flex:none; color:var(--orange-deep); background:var(--orange-soft); padding:3px 8px; border-radius:6px; font-size:10px; font-weight:750; }
-  .platform-overview { padding:0; }
-  .platform-summary { padding:4px 17px 8px; }
-  .platform-summary-row { display:grid; grid-template-columns:minmax(145px,1.05fr) repeat(3,minmax(82px,.72fr)); gap:12px; align-items:center; min-height:82px; border-bottom:1px solid var(--line); }
-  .platform-summary-row:last-child { border-bottom:0; }
-  .platform-identity { min-width:0; display:flex; align-items:center; gap:10px; }
-  .platform-mark { width:36px; height:36px; display:block; flex:none; overflow:hidden; border:1px solid color-mix(in srgb,var(--pc) 24%,var(--line)); border-radius:10px; box-shadow:0 2px 6px color-mix(in srgb,var(--pc) 12%,transparent); }
-  .platform-mark img { display:block; width:100%; height:100%; object-fit:cover; }
-  .platform-identity b { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:13px; }
-  .platform-identity span { display:block; margin-top:3px; color:var(--ink-3); font-size:10.5px; }
-  .platform-metric { min-width:0; }
-  .platform-metric span { display:block; margin-bottom:3px; color:var(--ink-3); font-size:9.5px; font-weight:700; text-transform:uppercase; letter-spacing:.35px; }
-  .platform-metric b { display:block; overflow:hidden; text-overflow:ellipsis; font-size:18px; font-weight:780; font-variant-numeric:tabular-nums; white-space:nowrap; }
-  .platform-metric small { display:block; min-height:14px; margin-top:2px; color:var(--ink-3); font-size:9.5px; white-space:nowrap; }
-  .platform-metric small.up { color:var(--good); }
-  .platform-metric small.down { color:var(--crit); }
-  .organic-chart { min-width:0; padding:0; }
-  .chart-frame { position:relative; height:270px; padding:12px 15px 15px; }
-  .organic-chart-grid .chart-frame { height:292px; }
+  .chart-frame { position:relative; height:235px; padding:12px 15px 15px; }
   .chart-frame canvas { width:100%!important; height:100%!important; }
   .organic-top-posts { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); }
   .organic-post { min-width:0; padding:14px 15px 15px; border-right:1px solid var(--line); }
@@ -416,9 +398,100 @@
   .organic-title a:hover { color:var(--orange-deep); text-decoration:underline; }
   .organic-title span { display:block; margin-top:2px; color:var(--ink-3); font-size:10.5px; }
   .organic-empty { padding:36px 18px; text-align:center; color:var(--ink-3); font-size:12.5px; }
-  @media (max-width:1120px){ .organic-report-grid,.organic-chart-grid{grid-template-columns:1fr;} .organic-top-posts{grid-template-columns:repeat(3,1fr);} .organic-post:nth-child(3){border-right:0;} .organic-post:nth-child(n+4){border-top:1px solid var(--line);} }
-  @media (max-width:760px){ .organic-head{align-items:flex-start;flex-direction:column;} .organic-actions{margin-left:0;justify-content:flex-start;} .organic-kpis{grid-template-columns:repeat(2,1fr);} .platform-summary-row{grid-template-columns:minmax(130px,1.1fr) repeat(2,minmax(74px,.8fr));}.platform-summary-row .platform-metric.engagement{display:none;} .organic-top-posts{grid-template-columns:1fr;} .organic-post{border-right:0;border-bottom:1px solid var(--line);} .organic-post:nth-child(n+4){border-top:0;} .organic-post:last-child{border-bottom:0;} }
-  @media (max-width:480px){ .organic-actions{display:grid;grid-template-columns:1fr 1fr;width:100%;}.organic-actions label{display:block;}.organic-actions select{display:block;width:100%;margin-top:4px;}.organic-sync{grid-column:1/-1;width:max-content;} .platform-summary{padding:2px 12px 7px;}.platform-summary-row{grid-template-columns:minmax(122px,1fr) repeat(2,minmax(68px,.7fr));gap:7px;}.platform-mark{width:31px;height:31px;border-radius:8px;}.platform-metric b{font-size:15px;}.platform-metric small{white-space:normal;}.chart-frame{height:235px;padding:10px 8px 12px;}.organic-chart-grid .chart-frame{height:260px;} }
+  @media (max-width:1120px){ .organic-top-posts{grid-template-columns:repeat(3,1fr);} .organic-post:nth-child(3){border-right:0;} .organic-post:nth-child(n+4){border-top:1px solid var(--line);} }
+  @media (max-width:760px){ .organic-head{align-items:flex-start;flex-direction:column;} .organic-top-posts{grid-template-columns:1fr;} .organic-post{border-right:0;border-bottom:1px solid var(--line);} .organic-post:nth-child(n+4){border-top:0;} .organic-post:last-child{border-bottom:0;} }
+  .organic-actions [hidden], .organic [hidden] { display:none; }
+  .organic-actions select { max-width:100%; min-width:0; }
+  .organic .organic-card { padding:0; margin-bottom:16px; }
+  .organic .organic-card-head { align-items:center; flex-wrap:wrap; gap:8px; }
+  .organic .organic-card-head p, .organic .sync-summary, .organic .kpi .cap, .organic-actions label { color:var(--ink-2); }
+  .organic .period-chip { font-size:12px; color:color-mix(in srgb,var(--orange-deep) 54%,var(--ink)); }
+  .platform-summary { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; text-align:right; }
+  .platform-summary :is(th,td) { padding:11px 14px; border-bottom:1px solid var(--line); }
+  .platform-summary thead { background:var(--surface-2); font-size:11px; color:var(--ink-2); }
+  .platform-summary th:first-child { text-align:left; padding-left:18px; }
+  .platform-summary tbody tr:last-child > * { border-bottom:0; }
+  .platform-summary td { font-size:14px; font-weight:550; }
+  .platform-summary td:nth-child(2), .platform-summary td:nth-child(3) { font-size:17px; font-weight:750; }
+  .platform-summary td:nth-child(2) { background:color-mix(in srgb,var(--blue) 5%,transparent); }
+  .platform-summary .breakdown > * { padding-block:8px; color:var(--ink-2); font-size:13px; }
+  .platform-identity { display:flex; align-items:center; gap:10px; font-size:14px; font-weight:700; }
+  .platform-identity img { width:27px; height:27px; border-radius:7px; }
+  .breakdown .platform-identity { padding-left:21px; font-size:13px; font-weight:600; }
+  .breakdown .platform-identity::before { content:""; width:8px; height:8px; border-radius:50%; background:var(--pc); }
+  .platform-summary tbody tr:hover { background:var(--surface-2); }
+  .organic-note { margin:0; padding:10px 17px; border-top:1px solid var(--line); font-size:11.5px; color:var(--ink-2); }
+  .organic-note:empty { display:none; }
+  .organic-audience { display:grid; grid-template-columns:minmax(270px,1fr) minmax(0,2fr); align-items:center; }
+  .organic-accounts { padding:14px 18px; }
+  .organic-accounts > div { display:grid; grid-template-columns:1fr auto; align-items:center; gap:2px 12px; padding:9px 0; font-size:13px; }
+  .organic-accounts > div + div { border-top:1px solid var(--line); }
+  .organic-accounts small { grid-column:1/-1; color:var(--ink-2); }
+  .organic-accounts b { font-size:16px; }
+  .organic-accounts .platform-identity img { width:21px; height:21px; border-radius:5px; }
+  .organic .chart-frame:has(.organic-empty) { display:grid; place-items:center; height:auto; }
+  .organic-metrics-toggle { display:none; }
+  .organic .chart-frame .organic-empty { color:var(--ink-2); }
+  @media (max-width:1150px) {
+    .organic-head { flex-wrap:wrap; gap:10px; }
+    .organic-actions { margin-left:0; justify-content:flex-start; }
+    .platform-summary :is(th,td) { padding:10px 8px; }
+    .platform-summary td { font-size:13px; }
+  }
+  @media (max-width:960px) {
+    .organic .organic-chart-grid, .organic-audience { grid-template-columns:1fr; }
+    .organic-metrics-toggle { display:block; background:var(--surface); color:var(--ink-2); font:inherit; font-size:12px; font-weight:650; border:1px solid var(--line-2); border-radius:7px; padding:7px 10px; }
+    .platform-summary.compact { display:table; }
+    .platform-summary.compact thead { position:static; width:auto; height:auto; clip-path:none; }
+    .platform-summary.compact tbody { display:table-row-group; }
+    .platform-summary.compact tr { display:table-row; }
+    .platform-summary.compact tr > :is(th,td) { padding:10px 7px; }
+    .platform-summary.compact tr > td { text-align:right; font-size:13px; }
+    .platform-summary.compact tr > td:nth-child(2) { font-size:16px; }
+    .platform-summary.compact tr > :nth-child(n+5), .platform-summary.compact td::before { display:none; }
+    .platform-summary, .platform-summary tbody { display:block; }
+    .platform-summary thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .platform-summary tbody tr { display:grid; align-items:center; grid-template-columns:repeat(6,minmax(0,1fr)); padding:12px 16px; gap:10px 5px; }
+    .platform-summary tbody tr + tr { border-top:1px solid var(--line); }
+    .platform-summary tbody tr > :is(td,th) { border:0; padding:0; text-align:left; }
+    .platform-summary tbody tr th { grid-column:span 4; }
+    .platform-summary td:nth-child(2) { background:transparent; }
+    .platform-summary td:nth-child(-n+3) { text-align:right; font-size:16px; font-weight:750; }
+    .platform-summary td::before { content:attr(data-label); display:block; margin-bottom:2px; font-size:10.5px; color:var(--ink-2); font-weight:500; }
+    .platform-summary .breakdown { background:color-mix(in srgb,var(--ch-wechat) 4%,transparent); }
+    .breakdown .platform-identity { padding-left:10px; }
+    .organic-accounts { padding-block:4px; }
+  }
+  @media (max-width:760px) {
+    .organic .kpi { padding:12px; }
+    .organic .kpi .val { font-size:23px; }
+    .organic .organic-kpis { gap:8px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .organic-actions { display:grid; width:100%; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .organic-actions label { display:block; }
+    .organic-actions select { display:block; width:100%; margin-top:3px; min-height:35px; }
+    .organic-actions label:has(#organicChannel) { grid-area:1/2; }
+    .organic .organic-sync { grid-column:1/-1; width:max-content; }
+    .organic .organic-card-head { padding:12px; }
+    .organic .organic-card-head .period-chip { font-size:11px; }
+    .organic .organic-card-head p { margin-top:3px; }
+  }
+  @media (max-width:580px) {
+    .platform-summary tbody tr { padding:10px 12px; grid-template-columns:repeat(6,minmax(0,1fr)); }
+    .platform-summary tbody tr th { grid-column:span 2; }
+    .platform-summary tbody td { grid-column:span 2; }
+    .platform-identity { font-size:12px; gap:5px; }
+    .platform-identity img { width:20px; height:20px; border-radius:5px; }
+    .organic .kpi .cap { font-size:10px; }
+    .organic .kpi .sub { font-size:11px; }
+    .organic .chart-frame { padding:10px 8px; }
+    .organic-note { padding-inline:12px; }
+    .platform-summary.compact tr > :is(th,td) { padding:9px 5px; }
+    .platform-summary.compact tr > td { font-size:12px; }
+    .platform-summary.compact tr > td:nth-child(2) { font-size:14px; }
+    .platform-summary.compact thead { font-size:10px; }
+    .platform-summary.compact th:first-child { width:36%; }
+    .platform-summary.compact .platform-identity { overflow-wrap:anywhere; }
+  }
   .chartcard { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:16px 18px; box-shadow:var(--shadow); }
   .chartcard h3 { margin:0 0 3px; font-size:14px; font-weight:700; }
   .chartcard .csub { font-size:12px; color:var(--ink-3); margin-bottom:16px; }
@@ -843,35 +916,46 @@
 
 <div class="organic" id="organicView">
   <div class="organic-head">
-    <div><h2>Organic Performance</h2></div>
+    <h2>Organic Performance</h2>
     <div class="organic-actions">
-      <label>Period <select id="organicPeriod"><option value="latest">Latest month</option></select></label>
+      <label>Period <select id="organicPeriod"><option value="latest">Latest report</option></select></label>
+      <label hidden>From <select id="organicFrom"></select></label>
+      <label hidden>To <select id="organicTo"></select></label>
       <label>Channel <select id="organicChannel"><option value="All">All channels</option></select></label>
       <button class="organic-sync" id="syncOrganic" type="button">Sync now</button>
     </div>
   </div>
   <div class="sync-summary" id="organicSyncSummary">No performance sync has run yet.</div>
-  <div class="organic-kpis" id="organicKpis"></div>
-  <div class="organic-report-grid">
-    <section class="chartcard organic-card platform-overview">
-      <div class="organic-card-head"><div><h3>Platform overview</h3><p>Monthly output, reads, engagement and audience size.</p></div><span class="period-chip" id="organicOverviewPeriod">Latest month</span></div>
-      <div class="platform-summary" id="organicPlatformOverview"></div>
-    </section>
-    <section class="chartcard organic-card organic-chart">
-      <div class="organic-card-head"><div><h3>Reads by platform</h3><p id="organicReadsSub">Share of reads in the selected period.</p></div></div>
-      <div class="chart-frame"><canvas id="organicReadsChart" role="img" aria-label="Reads by platform chart"></canvas></div>
-    </section>
-  </div>
+  <div class="organic-kpis" id="organicKpis" aria-live="polite"></div>
+  <section class="chartcard organic-card">
+    <div class="organic-card-head">
+      <div><h3>Posts by channel</h3><p>Posted shows calendar entries marked as published. Reported shows posts with performance data.</p></div>
+      <span class="period-chip" id="organicOverviewPeriod"></span>
+      <button type="button" class="organic-metrics-toggle" id="organicMetrics" aria-expanded="false" aria-controls="organicPlatformOverview">Show all metrics</button>
+    </div>
+    <table class="platform-summary compact" id="organicPlatformOverview" aria-label="Posts and performance by channel"></table>
+    <p class="organic-note" id="organicCoverage"></p>
+  </section>
   <div class="organic-chart-grid">
-    <section class="chartcard organic-card organic-chart">
-      <div class="organic-card-head"><div><h3>Follower growth trend</h3><p>Month-end accumulated followers, latest eight reporting months.</p></div></div>
-      <div class="chart-frame"><canvas id="organicFollowersChart" role="img" aria-label="Follower growth trend chart"></canvas></div>
+    <section class="chartcard organic-card">
+      <div class="organic-card-head"><div><h3>Reads by channel</h3><p>Total reads on reported posts.</p></div></div>
+      <div class="chart-frame"><canvas id="organicReadsChart" role="img" aria-label="Reads by channel"></canvas></div>
     </section>
-    <section class="chartcard organic-card organic-chart">
-      <div class="organic-card-head"><div><h3>Engagement rate</h3><p>Total engagement as a share of reads.</p></div></div>
-      <div class="chart-frame"><canvas id="organicEngagementChart" role="img" aria-label="Engagement rate by platform chart"></canvas></div>
+    <section class="chartcard organic-card">
+      <div class="organic-card-head"><div><h3>Engagement rate</h3><p>Total engagements divided by total reads.</p></div></div>
+      <div class="chart-frame"><canvas id="organicEngagementChart" role="img" aria-label="Engagement rate by channel"></canvas></div>
     </section>
   </div>
+  <section class="chartcard organic-card">
+    <div class="organic-card-head">
+      <div><h3>Month-end followers</h3><p id="organicFollowersSub"></p></div>
+      <span class="period-chip" id="organicAudience"></span>
+    </div>
+    <div class="organic-audience">
+      <div class="organic-accounts tnum" id="organicAccounts"></div>
+      <div class="chart-frame"><canvas id="organicFollowersChart" role="img" aria-label="Month-end followers by account"></canvas></div>
+    </div>
+  </section>
   <section class="chartcard organic-card">
     <div class="organic-card-head"><div><h3>Top posts</h3><p id="organicTopPostsSub">Highest-read posts in the selected period.</p></div></div>
     <div class="organic-top-posts" id="organicTopPosts"></div>
@@ -1056,7 +1140,8 @@ function rebuildMonths(){
   mi=idx; _monthsReady=true;
 }
 let mi=2, q="", view="cal", boostFilter="all", chFilter="All";
-let organicPeriod="latest", organicChannel="All";
+let organicPeriod="latest", organicChannel="All", organicFrom="", organicTo="";
+let organicLoaded=false;
 let organicSort={field:"publishDate",dir:"desc"};
 const ORGANIC_CHARTS={};
 let budgetSeriesOn={budgeted:1,booked:1,actual:1};
@@ -1803,26 +1888,125 @@ const ORGANIC_LOGOS={
   WeChat:"data:image/jpeg;base64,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",
   Weibo:"data:image/jpeg;base64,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",
 };
+const WECHAT_TOTAL="WeChat total";
 const ORGANIC_GROUPS=[
-  {key:"RED",name:"RED",logo:ORGANIC_LOGOS.RED,channels:["RED"],followers:["RED"],color:"#FF2E4D"},
-  {key:"WeChat",name:"WeChat",logo:ORGANIC_LOGOS.WeChat,channels:["WeChat","Alumni WeChat"],followers:["WeChat"],color:"#1BB255"},
-  {key:"Weibo",name:"Weibo",logo:ORGANIC_LOGOS.Weibo,channels:["Weibo"],followers:["Weibo"],color:"#E29A0E"},
+  {key:"WeChat",name:"WeChat Social",account:"WeChat",color:CH.WeChat.raw},
+  {key:"Alumni WeChat",name:"WeChat Alumni",account:"WeChat",color:CH["Alumni WeChat"].raw},
+  {key:"RED",name:"RED",account:"RED",color:CH.RED.raw},
+  {key:"Weibo",name:"Weibo",account:"Weibo",color:CH.Weibo.raw},
 ];
-function organicGroups(){
-  if(organicChannel==="All")return ORGANIC_GROUPS;
-  if(organicChannel==="Alumni WeChat")return [{key:"Alumni WeChat",name:"Alumni WeChat",logo:ORGANIC_LOGOS.WeChat,channels:["Alumni WeChat"],followers:["WeChat"],color:"#7C9A57",shared:true}];
-  if(organicChannel==="WeChat")return [{key:"WeChat",name:"WeChat",logo:ORGANIC_LOGOS.WeChat,channels:["WeChat"],followers:["WeChat"],color:"#1BB255"}];
-  const source=ORGANIC_GROUPS.find(g=>g.channels.includes(organicChannel));
-  return source?[{...source,channels:[organicChannel]}]:[];
+const organicLabel=key=>ORGANIC_GROUPS.find(g=>g.key===key)?.name||key;
+function organicYearMonth(date){
+  const key=String(date||"").slice(0,7);
+  return /^\d{4}-(0[1-9]|1[0-2])$/.test(key)?key:"";
+}
+function organicMonths(first,last){
+  const months=[];
+  if(!first||!last)return months;
+  for(let ym=first;ym<=last;){
+    months.push(ym);
+    const month=Number(ym.slice(5));
+    if(ym===last)break;
+    ym=month===12?String(Number(ym.slice(0,4))+1).padStart(4,"0")+"-01":ym.slice(0,5)+String(month+1).padStart(2,"0");
+  }
+  return months;
+}
+function organicSources(){
+  // The calendar and the synced report have independent coverage. Do not add the sources or join by date.
+  const current=ORGANIC.filter(x=>x.sourcePresent&&organicYearMonth(x.publishDate));
+  // SEED contains examples until the first successful data load.
+  const calendar=organicLoaded?SEED.filter(x=>!x.deletedAt&&organicYearMonth(x.date)):[];
+  const posted=calendar.filter(x=>x.del==="Posted");
+  const reports=current.map(x=>organicYearMonth(x.publishDate)).sort();
+  const dates=calendar.map(x=>organicYearMonth(x.date)).sort();
+  const available=reports.concat(posted.map(x=>organicYearMonth(x.date))).sort();
+  const months=organicMonths(available[0],available.at(-1));
+  return {current,posted,months,latest:reports.at(-1)||months.at(-1),firstCalendar:dates[0],lastCalendar:dates.at(-1)};
+}
+function organicFilters({months,latest,current}){
+  const options=months.map(ym=>[ym,monthLabel(ym)]);
+  const extras=[...new Set(current.map(x=>x.channel))].filter(ch=>!ORGANIC_GROUPS.some(g=>g.key===ch));
+  const groups=ORGANIC_GROUPS.concat(extras.map(key=>({key,name:key,account:key,color:"#76716b"})));
+  const channels=[["All","All channels"],[WECHAT_TOTAL,"WeChat (all)"],...groups.map(g=>[g.key,g.name])];
+  if(!channels.some(([key])=>key===organicChannel))organicChannel="All";
+  if(!["latest","last3","all","custom",...months].includes(organicPeriod))organicPeriod="latest";
+  // The latest calendar posts may not have a corresponding monthly report yet.
+  const recent=months.filter(ym=>ym<=latest).slice(-3);
+  if(!months.includes(organicFrom))organicFrom=recent[0]||"";
+  if(!months.includes(organicTo))organicTo=latest||"";
+  if(organicFrom>organicTo)organicFrom=organicTo;
+  function select(id,choices,selected,onChange){
+    const el=$(id);
+    el.replaceChildren(...choices.map(([key,name])=>new Option(name,key,false,key===selected)));
+    el.onchange=()=>{onChange(el.value);renderOrganic();};
+  }
+  select("#organicPeriod",[
+    ["latest",current.length?"Latest report ("+monthLabel(latest)+")":"Latest month"],
+    ["custom","Custom range"],["last3","Last 3 months"],["all","All time"],...options.slice().reverse()
+  ],organicPeriod,v=>organicPeriod=v);
+  select("#organicChannel",channels,organicChannel,v=>organicChannel=v);
+  select("#organicFrom",options,organicFrom,v=>{organicFrom=v;if(v>organicTo)organicTo=v;});
+  select("#organicTo",options,organicTo,v=>{organicTo=v;if(v<organicFrom)organicFrom=v;});
+  for(const id of ["#organicFrom","#organicTo"])$(id).parentElement.hidden=organicPeriod!=="custom";
+  const reportMonths=organicPeriod==="all"?months:organicPeriod==="last3"?recent:
+    organicPeriod==="custom"?months.filter(ym=>ym>=organicFrom&&ym<=organicTo):
+    months.filter(ym=>ym===(organicPeriod==="latest"?latest:organicPeriod));
+  const selected=groups.filter(g=>organicChannel==="All"||(organicChannel===WECHAT_TOTAL?g.account==="WeChat":g.key===organicChannel));
+  return {reportMonths,groups:selected};
 }
 function organicAggregate(rows){
-  const total=rows.reduce((a,x)=>{a.reads+=metricNumber(x.reads);a.eng+=metricNumber(x.totalEngagement);a.shares+=metricNumber(x.shares);a.views+=metricNumber(x.followersAfterViewing);if(x.openRatePct!=null&&x.openRatePct!=="")a.open.push(metricNumber(x.openRatePct));return a;},{reads:0,eng:0,shares:0,views:0,open:[]});
-  total.er=total.reads?total.eng/total.reads*100:0;total.openRate=total.open.length?total.open.reduce((a,n)=>a+n,0)/total.open.length:null;return total;
+  const values=key=>rows.map(x=>x[key]).filter(v=>v!=null&&v!==""&&Number.isFinite(Number(v))).map(Number);
+  const sum=arr=>arr.reduce((a,n)=>a+n,0);
+  const total=key=>{const arr=values(key);return arr.length?sum(arr):null;};
+  const counts=values("reads"),reads=counts.length?sum(counts):null,eng=total("totalEngagement"),open=values("openRatePct");
+  return {reads,eng,shares:total("shares"),avg:reads==null?null:Math.round(reads/counts.length),
+    er:reads>0&&eng!=null?eng/reads*100:null,openRate:open.length?sum(open)/open.length:null};
 }
-function groupFollowerAt(group,endMonth){
-  const byMonth={};FOLLOWERS.filter(x=>x.sourcePresent&&group.followers.includes(x.channel)&&(!endMonth||x.month.slice(0,7)<=endMonth)).forEach(x=>{const ym=x.month.slice(0,7);byMonth[ym]=(byMonth[ym]||0)+metricNumber(x.accumulatedFollowers);});
-  const months=Object.keys(byMonth).sort(),last=months[months.length-1],prev=months[months.length-2];
-  return {value:last?byMonth[last]:0,delta:last&&prev?byMonth[last]-byMonth[prev]:null,month:last||""};
+function organicReport(source,{reportMonths,groups}){
+  const from=reportMonths[0],to=reportMonths.at(-1);
+  const selected=new Set(groups.map(g=>g.key));
+  const inPeriod=date=>date.slice(0,7)>=from&&date.slice(0,7)<=to;
+  const rows=source.current.filter(x=>selected.has(x.channel)&&inPeriod(x.publishDate)).sort((a,b)=>b.publishDate.localeCompare(a.publishDate));
+  const posted=source.posted.filter(x=>selected.has(x.ch)&&inPeriod(x.date));
+  const covered=!!(source.firstCalendar&&from<=source.lastCalendar&&to>=source.firstCalendar);
+  function summary(matches){
+    const records=rows.filter(x=>matches(x.channel));
+    return {posted:covered?posted.filter(x=>matches(x.ch)).length:null,reported:records.length,...organicAggregate(records)};
+  }
+  const stats=groups.map(g=>({...g,...summary(ch=>ch===g.key)}));
+  const split=groups.filter(g=>g.account==="WeChat").length===2;
+  const overview=split?[{key:WECHAT_TOTAL,account:"WeChat",name:WECHAT_TOTAL,...summary(isWeChat)},...stats]:stats;
+  return {from,to,periodText:from?rangeLabel(from,to):"No reporting months",reportMonths,rows,stats,overview,split,
+    totals:summary(()=>true),calendarStart:covered&&from<source.firstCalendar?source.firstCalendar:null};
+}
+function organicPercent(v){return v==null?"—":v.toFixed(2)+"%";}
+function organicIdentity(item,child=false){
+  const logo=Object.hasOwn(ORGANIC_LOGOS,item.account)?ORGANIC_LOGOS[item.account]:"";
+  const name=child?item.name.replace("WeChat ",""):item.name;
+  return `<span class="platform-identity">${logo&&!child?`<img src="${logo}" alt="">`:""}${esc(name)}</span>`;
+}
+function renderOrganicSummary({periodText,totals:t,overview,split,calendarStart,stats}){
+  const postedNote=calendarStart?"Calendar from "+monthLabel(calendarStart):t.posted==null?"Outside calendar coverage":periodText;
+  $("#organicKpis").innerHTML=`
+    <div class="kpi"><div class="rail" style="background:var(--blue)"></div><div class="cap">Posted</div><div class="val tnum">${metricText(t.posted)}</div><div class="sub">${esc(postedNote)}</div></div>
+    <div class="kpi"><div class="rail" style="background:var(--uq)"></div><div class="cap">Reported posts</div><div class="val tnum">${metricText(t.reported)}</div><div class="sub">${esc(periodText)}</div></div>
+    <div class="kpi"><div class="rail" style="background:var(--ch-wechat)"></div><div class="cap">Reads</div><div class="val tnum">${metricText(t.reads)}</div><div class="sub">${t.avg==null?"No reads reported":metricText(t.avg)+" per reported post"}</div></div>
+    <div class="kpi"><div class="rail" style="background:var(--orange)"></div><div class="cap">Engagement</div><div class="val tnum">${metricText(t.eng)}</div><div class="sub">${t.eng==null?"No engagement reported":organicPercent(t.er)+" rate · "+metricText(t.shares)+" shares"}</div></div>`;
+  $("#organicOverviewPeriod").textContent=periodText;
+  const columns=[["posted","Posted"],["reported","Reported"],["reads","Reads"],["avg","Reads / post"],
+    ["eng","Engagement"],["er","Eng. rate",organicPercent],["shares","Shares"],["openRate","Avg. open rate",organicPercent]];
+  $("#organicPlatformOverview").innerHTML=`<thead><tr><th scope="col">Channel</th>${columns.map(([,label])=>`<th scope="col">${label}</th>`).join("")}</tr></thead>
+    <tbody>${overview.map(item=>{
+      const child=split&&isWeChat(item.key);
+      return `<tr${child?` class="breakdown" style="--pc:${item.color}"`:""}><th scope="row">${organicIdentity(item,child)}</th>${columns.map(([key,label,format=metricText])=>`<td data-label="${label}">${format(item[key])}</td>`).join("")}</tr>`;
+    }).join("")}</tbody>`;
+  const notes=[];
+  if(calendarStart)notes.push("Calendar counts start in "+monthLabel(calendarStart)+".");
+  if(t.posted==null)notes.push("No calendar coverage for this period.");
+  if(t.reported===0)notes.push("No performance records for this selection.");
+  else if(stats.some(x=>x.posted!=null&&x.reported!==x.posted))notes.push("Counts differ between sources. Only reported posts contribute to the metrics.");
+  if(split)notes.push("WeChat totals count individual Social and Alumni articles.");
+  $("#organicCoverage").textContent=notes.join(" ");
 }
 function destroyOrganicCharts(){Object.keys(ORGANIC_CHARTS).forEach(k=>{if(ORGANIC_CHARTS[k])ORGANIC_CHARTS[k].destroy();delete ORGANIC_CHARTS[k];});}
 function organicChartTokens(){const s=getComputedStyle(document.documentElement);return {text:s.getPropertyValue("--ink-2").trim()||"#5f5a54",muted:s.getPropertyValue("--ink-3").trim()||"#8c877e",grid:s.getPropertyValue("--line").trim()||"#e5e1da",surface:s.getPropertyValue("--surface").trim()||"#fff"};}
@@ -1832,15 +2016,14 @@ const organicValueLabels={
   afterDatasetsDraw(chart,args,options){
     if(options===false)return;
     const {ctx,chartArea}=chart;
-    ctx.save();ctx.font=`${innerWidth<=480?8:9}px Arial, sans-serif`;ctx.textBaseline="middle";ctx.lineJoin="round";
+    ctx.save();ctx.font=`${innerWidth<=480?10:11}px Arial, sans-serif`;ctx.textBaseline="middle";ctx.lineJoin="round";
     chart.data.datasets.forEach((dataset,datasetIndex)=>{
       const meta=chart.getDatasetMeta(datasetIndex);if(meta.hidden)return;
       meta.data.forEach((element,index)=>{
         const raw=dataset.data[index],value=Number(raw);if(raw==null||!Number.isFinite(value))return;
         const label=options.format==="percent"?value.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})+"%":value.toLocaleString();
         const pos=element.tooltipPosition();let x=pos.x,y=pos.y,align="center";
-        if(chart.config.type==="line")y+=options.lineOffsets?.[datasetIndex]??-11;
-        else if(chart.options.indexAxis==="y"){x+=6;align="left";if(x+ctx.measureText(label).width>chartArea.right-2){x=pos.x-6;align="right";}}
+        if(chart.options.indexAxis==="y"){x+=6;align="left";if(x+ctx.measureText(label).width>chartArea.right-2){x=pos.x-6;align="right";}}
         else y-=10;
         x=Math.max(chartArea.left+2,Math.min(chartArea.right-2,x));y=Math.max(chartArea.top+6,Math.min(chartArea.bottom-5,y));
         ctx.textAlign=align;ctx.lineWidth=3;ctx.strokeStyle=options.haloColor;ctx.strokeText(label,x,y);ctx.fillStyle=options.color;ctx.fillText(label,x,y);
@@ -1872,57 +2055,116 @@ function organicSortHeading(field,label,numeric=false,title=""){
 function renderOrganicTable(rows,periodText){
   const sorted=organicSortedRows(rows);
   $("#organicTable").setAttribute("aria-label",`Organic post records for ${periodText}`);
-  $("#organicTable").innerHTML=`<thead><tr>${organicSortHeading("publishDate","Date")}<th>Channel</th><th>Post</th>${organicSortHeading("reads","Reads",true,"Sort by reads, used here as the reach measure")}${organicSortHeading("totalEngagement","Engagement",true)}${organicSortHeading("engagementRatePct","Engagement rate",true)}${organicSortHeading("shares","Shares",true)}${organicSortHeading("followersAfterViewing","Followers +",true,"Sort by followers gained after viewing")}</tr></thead><tbody>${sorted.map(x=>{const title=x.headlineEnglish||x.headlineChinese||"Untitled post",url=safePostUrl(x.postUrl),ch=CH[x.channel]||{color:"var(--ink-3)",label:x.channel};return `<tr><td class="tnum">${organicDate(x.publishDate)}</td><td><span class="chip" style="pointer-events:none;padding:2px 8px"><span class="dot" style="background:${ch.color}"></span>${esc(ch.label)}</span></td><td class="organic-title"><a href="${escAttr(url)}" target="_blank" rel="noopener">${esc(title)}</a>${x.headlineEnglish&&x.headlineChinese?`<span>${esc(x.headlineChinese)}</span>`:''}</td><td class="n tnum">${metricText(x.reads)}</td><td class="n tnum">${metricText(x.totalEngagement)}</td><td class="n tnum">${metricPct(x.engagementRatePct)}</td><td class="n tnum">${metricText(x.shares)}</td><td class="n tnum">${metricText(x.followersAfterViewing)}</td></tr>`;}).join("")||`<tr><td colspan="8" class="organic-empty">No organic performance rows match this filter.</td></tr>`}</tbody>`;
+  $("#organicTable").innerHTML=`<thead><tr>${organicSortHeading("publishDate","Date")}<th>Channel</th><th>Post</th>${organicSortHeading("reads","Reads",true,"Sort by reads, used here as the reach measure")}${organicSortHeading("totalEngagement","Engagement",true)}${organicSortHeading("engagementRatePct","Engagement rate",true)}${organicSortHeading("shares","Shares",true)}${organicSortHeading("followersAfterViewing","Followers +",true,"Sort by followers gained after viewing")}</tr></thead><tbody>${sorted.map(x=>{const title=x.headlineEnglish||x.headlineChinese||"Untitled post",url=safePostUrl(x.postUrl),ch=Object.hasOwn(CH,x.channel)?CH[x.channel]:{color:"var(--ink-3)"};return `<tr><td class="tnum">${organicDate(x.publishDate)}</td><td><span class="chip" style="pointer-events:none;padding:2px 8px"><span class="dot" style="background:${ch.color}"></span>${esc(organicLabel(x.channel))}</span></td><td class="organic-title"><a href="${escAttr(url)}" target="_blank" rel="noopener">${esc(title)}</a>${x.headlineEnglish&&x.headlineChinese?`<span>${esc(x.headlineChinese)}</span>`:''}</td><td class="n tnum">${metricText(x.reads)}</td><td class="n tnum">${metricText(x.totalEngagement)}</td><td class="n tnum">${metricPct(x.engagementRatePct)}</td><td class="n tnum">${metricText(x.shares)}</td><td class="n tnum">${metricText(x.followersAfterViewing)}</td></tr>`;}).join("")||`<tr><td colspan="8" class="organic-empty">No organic performance rows match this filter.</td></tr>`}</tbody>`;
   $$('#organicTable [data-organic-sort]').forEach(button=>button.onclick=()=>{const field=button.dataset.organicSort;organicSort=organicSort.field===field?{field,dir:organicSort.dir==="asc"?"desc":"asc"}:{field,dir:"desc"};renderOrganicTable(rows,periodText);});
 }
-function renderOrganic(){
-  const current=ORGANIC.filter(x=>x.sourcePresent);
-  const periodsAsc=[...new Set(current.map(x=>x.publishDate&&x.publishDate.slice(0,7)).filter(Boolean))].sort();
-  const latest=periodsAsc[periodsAsc.length-1]||"";
-  const periods=[...periodsAsc].reverse();
-  const channels=[...new Set(current.map(x=>x.channel).filter(Boolean))].sort();
-  if(!["latest","last3","all"].includes(organicPeriod)&&!periods.includes(organicPeriod))organicPeriod="latest";
-  if(organicChannel!=="All"&&!channels.includes(organicChannel))organicChannel="All";
-  $("#organicPeriod").innerHTML=`<option value="latest" ${organicPeriod==="latest"?'selected':''}>Latest month${latest?' ('+monthLabel(latest)+')':''}</option><option value="last3" ${organicPeriod==="last3"?'selected':''}>Last 3 months</option><option value="all" ${organicPeriod==="all"?'selected':''}>All time</option>${periods.map(p=>`<option value="${p}" ${p===organicPeriod?'selected':''}>${monthLabel(p)}</option>`).join("")}`;
-  $("#organicChannel").innerHTML=`<option value="All">All channels</option>`+channels.map(ch=>`<option value="${escAttr(ch)}" ${ch===organicChannel?'selected':''}>${esc(ch)}</option>`).join("");
-  $("#organicPeriod").onchange=e=>{organicPeriod=e.target.value;renderOrganic();};
-  $("#organicChannel").onchange=e=>{organicChannel=e.target.value;renderOrganic();};
-  let reportMonths=periodsAsc;
-  if(organicPeriod==="latest")reportMonths=latest?[latest]:[];
-  else if(organicPeriod==="last3")reportMonths=periodsAsc.slice(-3);
-  else if(organicPeriod!=="all")reportMonths=[organicPeriod];
-  const reportSet=new Set(reportMonths),endMonth=reportMonths[reportMonths.length-1]||latest;
-  const periodText=organicPeriod==="all"?(periodsAsc.length?`${monthLabel(periodsAsc[0])} to ${monthLabel(latest)}`:"All time"):organicPeriod==="last3"?(reportMonths.length?`${monthLabel(reportMonths[0])} to ${monthLabel(endMonth)}`:"Last 3 months"):monthLabel(endMonth);
-  const showFollowerDelta=organicPeriod!=="all";
-  const rows=current.filter(x=>reportSet.has(x.publishDate.slice(0,7))&&(organicChannel==="All"||x.channel===organicChannel)).sort((a,b)=>b.publishDate.localeCompare(a.publishDate));
-  const totals=organicAggregate(rows),groups=organicGroups();
-  const audience=groups.reduce((a,g)=>a+groupFollowerAt(g,endMonth).value,0);
-  $("#organicKpis").innerHTML=`
-    <div class="kpi"><div class="rail" style="background:var(--blue)"></div><div class="cap">Posts published</div><div class="val tnum">${rows.length.toLocaleString()}</div><div class="sub">${esc(periodText)}</div></div>
-    <div class="kpi"><div class="rail" style="background:var(--ch-wechat)"></div><div class="cap">Reads</div><div class="val tnum">${compactMetric(totals.reads)}</div><div class="sub">${rows.length?compactMetric(totals.reads/rows.length):0} average per post</div></div>
-    <div class="kpi"><div class="rail" style="background:var(--orange)"></div><div class="cap">Total engagement</div><div class="val tnum">${compactMetric(totals.eng)}</div><div class="sub">${totals.er.toFixed(2)}% engagement rate | ${compactMetric(totals.shares)} shares</div></div>
-    <div class="kpi"><div class="rail" style="background:var(--ch-red)"></div><div class="cap">Audience size</div><div class="val tnum">${compactMetric(audience)}</div><div class="sub">Accumulated followers at month end</div></div>`;
-  $("#organicOverviewPeriod").textContent=periodText;
-  $("#organicPlatformOverview").innerHTML=groups.length?groups.map(g=>{const groupRows=rows.filter(x=>g.channels.includes(x.channel)),r=organicAggregate(groupRows),f=groupFollowerAt(g,endMonth),followerNote=showFollowerDelta&&f.delta!=null?`${f.delta>=0?"+":""}${f.delta.toLocaleString()} vs prior month`:f.month?`as at ${monthLabel(f.month)}`:"",followerClass=showFollowerDelta?(f.delta>0?"up":f.delta<0?"down":""):"";return `<div class="platform-summary-row" style="--pc:${g.color}"><div class="platform-identity"><span class="platform-mark"><img src="${g.logo}" alt="" aria-hidden="true"></span><div><b>${esc(g.name)}</b><span>${groupRows.length} post${groupRows.length===1?'':'s'}${g.shared?' | shared WeChat audience':''}</span></div></div><div class="platform-metric"><span>Reads</span><b>${compactMetric(r.reads)}</b><small>${r.openRate==null?"":r.openRate.toFixed(2)+"% avg. open rate"}</small></div><div class="platform-metric engagement"><span>Engagement</span><b>${compactMetric(r.eng)}</b><small>${r.er.toFixed(2)}% engagement rate</small></div><div class="platform-metric"><span>Followers</span><b>${compactMetric(f.value)}</b><small class="${followerClass}">${followerNote}</small></div></div>`;}).join(""):`<div class="organic-empty">No platform data is available for this selection.</div>`;
-  const top=rows.slice().sort((a,b)=>metricNumber(b.reads)-metricNumber(a.reads)).slice(0,5);
-  $("#organicTopPostsSub").textContent=`Highest-read posts for ${periodText}.`;
-  $("#organicTopPosts").innerHTML=top.length?top.map((x,i)=>{const title=x.headlineEnglish||x.headlineChinese||"Untitled post",ch=CH[x.channel]||{color:"var(--ink-3)",label:x.channel};return `<article class="organic-post"><div class="rank">Top ${i+1}</div><a href="${escAttr(safePostUrl(x.postUrl))}" target="_blank" rel="noopener">${esc(title)}</a><div class="post-stats"><span><i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${ch.color};margin-right:4px"></i>${esc(ch.label)}</span><span><b>${compactMetric(x.reads)}</b> reads</span><span><b>${metricPct(x.engagementRatePct)}</b> engagement rate</span></div></article>`;}).join(""):`<div class="organic-empty" style="grid-column:1/-1">No posts are available for this selection.</div>`;
-  $("#organicDetailsSummary").textContent=`View ${rows.length} post record${rows.length===1?'':'s'} for ${periodText}`;
-  renderOrganicTable(rows,periodText);
-  const run=SYNC_RUNS[0];
-  if(run){const done=run.completed_at||run.started_at,when=new Intl.DateTimeFormat("en-AU",{dateStyle:"medium",timeStyle:"short"}).format(new Date(done));$("#organicSyncSummary").innerHTML=`<span><b>Last sync:</b> ${esc(when)}</span><span><b>Status:</b> ${esc(run.status)}</span><span><b>${run.content_rows||0}</b> post records | <b>${run.follower_rows||0}</b> follower records</span>`;}else $("#organicSyncSummary").textContent="No performance sync has run yet.";
-  destroyOrganicCharts();
-  if(typeof Chart!=="undefined"&&groups.length){
-    const tokens=organicChartTokens(),base=organicBaseChartOptions(tokens);
-    const groupStats=groups.map(g=>organicAggregate(rows.filter(x=>g.channels.includes(x.channel))));
-    const readOptions=structuredClone(base);readOptions.indexAxis="y";readOptions.plugins.legend.display=false;readOptions.plugins.organicValueLabels={format:"integer",color:tokens.text,haloColor:tokens.surface};readOptions.scales.x.ticks.callback=v=>compactMetric(v);readOptions.scales.y.grid.display=false;
-    ORGANIC_CHARTS.reads=new Chart($("#organicReadsChart"),{type:"bar",data:{labels:groups.map(g=>g.name),datasets:[{data:groupStats.map(x=>x.reads),backgroundColor:groups.map(g=>g.color+"CC"),borderColor:groups.map(g=>g.color),borderWidth:1,borderRadius:6,barThickness:30}]},options:readOptions,plugins:[organicValueLabels]});
-    const followerMonths=[...new Set(FOLLOWERS.filter(x=>x.sourcePresent&&x.month.slice(0,7)<=endMonth).map(x=>x.month.slice(0,7)))].sort().slice(-8);
-    const followerOptions=structuredClone(base);followerOptions.scales.y.beginAtZero=false;followerOptions.scales.y.ticks.callback=v=>compactMetric(v);followerOptions.plugins.tooltip.callbacks={label:c=>`${c.dataset.label}: ${metricNumber(c.parsed.y).toLocaleString()}`};followerOptions.plugins.organicValueLabels={format:"integer",color:tokens.text,haloColor:tokens.surface,lineOffsets:groups.map(g=>g.key==="WeChat"?13:-11)};
-    ORGANIC_CHARTS.followers=new Chart($("#organicFollowersChart"),{type:"line",data:{labels:followerMonths.map(monthLabel),datasets:groups.map(g=>({label:g.name,data:followerMonths.map(ym=>{const row=FOLLOWERS.filter(x=>x.sourcePresent&&g.followers.includes(x.channel)&&x.month.startsWith(ym));return row.length?row.reduce((a,x)=>a+metricNumber(x.accumulatedFollowers),0):null;}),borderColor:g.color,backgroundColor:g.color,pointBackgroundColor:g.color,pointRadius:3,pointHoverRadius:5,borderWidth:2,tension:.3,spanGaps:true}))},options:followerOptions,plugins:[organicValueLabels]});
-    const engagementOptions=structuredClone(base);engagementOptions.plugins.legend.display=false;engagementOptions.plugins.organicValueLabels={format:"percent",color:tokens.text,haloColor:tokens.surface};engagementOptions.scales.x.grid.display=false;engagementOptions.scales.y.suggestedMax=Math.max(10,...groupStats.map(x=>x.er))*1.15;engagementOptions.scales.y.ticks.callback=v=>v+"%";engagementOptions.plugins.tooltip.callbacks={label:c=>`${metricNumber(c.parsed.y).toFixed(2)}% engagement rate`};
-    ORGANIC_CHARTS.engagement=new Chart($("#organicEngagementChart"),{type:"bar",data:{labels:groups.map(g=>g.name),datasets:[{data:groupStats.map(x=>+x.er.toFixed(2)),backgroundColor:groups.map(g=>g.color+"CC"),borderColor:groups.map(g=>g.color),borderWidth:1,borderRadius:6,barThickness:32}]},options:engagementOptions,plugins:[organicValueLabels]});
+function organicAccounts({stats,reportMonths,from}){
+  // Use one snapshot month across accounts. Never carry followers into an empty range.
+  const keys=[...new Set(stats.map(x=>x.account))];
+  const snapshots=new Map(keys.map(key=>[key,new Map()]));
+  for(const f of FOLLOWERS){
+    const ym=organicYearMonth(f.month);
+    if(f.sourcePresent&&ym&&f.accumulatedFollowers!=null&&f.accumulatedFollowers!==""){
+      snapshots.get(f.channel)?.set(ym,metricNumber(f.accumulatedFollowers));
+    }
   }
+  const asOf=reportMonths.slice().reverse().find(ym=>keys.some(key=>snapshots.get(key).has(ym)));
+  const previous=from?new Date(from+"-01T00:00:00Z"):null;
+  if(previous)previous.setUTCMonth(previous.getUTCMonth()-1);
+  const accounts=keys.map(account=>{
+    const byMonth=snapshots.get(account);
+    const series=reportMonths.map(ym=>byMonth.get(ym)??null);
+    const end=byMonth.get(asOf)??null;
+    const start=previous?byMonth.get(previous.toISOString().slice(0,7)):null;
+    return {account,name:account,color:Object.hasOwn(CH,account)?CH[account].raw:"#76716b",series,end,
+      delta:start!=null&&end!=null?end-start:null};
+  });
+  const total=accounts.every(a=>a.end!=null)?accounts.reduce((n,a)=>n+a.end,0):null;
+  $("#organicAudience").textContent=total==null?"Month-end total unavailable":metricText(total)+" total followers";
+  $("#organicFollowersSub").textContent=(asOf?"Latest snapshot in range · "+monthLabel(asOf)+". ":"No snapshot in this period. ")+
+    (accounts.some(a=>a.account==="WeChat")?"Social and Alumni share one WeChat account.":"");
+  $("#organicAccounts").innerHTML=accounts.map(a=>{
+    const delta=a.delta==null?"":(a.delta>0?"+":"")+metricText(a.delta)+(from===asOf?" vs previous month":" · "+rangeLabel(from,asOf));
+    return `<div>${organicIdentity(a)}<b>${metricText(a.end)}</b>${delta?`<small>${delta}</small>`:""}</div>`;
+  }).join("");
+  return accounts;
+}
+function organicChartAvailable(canvas,hasData){
+  const frame=canvas.parentElement;
+  frame.querySelector(".organic-empty")?.remove();
+  canvas.hidden=!hasData||typeof Chart==="undefined";
+  if(!canvas.hidden)return true;
+  const msg=document.createElement("div");
+  msg.className="organic-empty";
+  msg.textContent=hasData?"Chart unavailable. See the figures above.":"No data reported for this selection.";
+  frame.append(msg);
+  return false;
+}
+function organicBars(key,id,items,values,percent=false){
+  const canvas=$(id);
+  if(!organicChartAvailable(canvas,values.some(v=>v!=null)))return;
+  const tokens=organicChartTokens(),options=organicBaseChartOptions(tokens);
+  options.indexAxis="y";
+  options.plugins.legend.display=false;
+  options.plugins.organicValueLabels={format:percent?"percent":"integer",color:tokens.text,haloColor:tokens.surface};
+  options.plugins.tooltip.callbacks={label:c=>percent?organicPercent(c.parsed.x):metricText(c.parsed.x)};
+  options.scales.x.beginAtZero=true;
+  options.scales.x.ticks.callback=v=>percent?v+"%":compactMetric(v);
+  options.scales.x.ticks.maxTicksLimit=6;
+  options.scales.y.grid.display=false;
+  options.scales.y.ticks.autoSkip=false;
+  options.scales.y.ticks.color=tokens.text;
+  options.scales.y.ticks.font.size=11;
+  options.interaction.axis="y";
+  ORGANIC_CHARTS[key]=new Chart(canvas,{type:"bar",data:{labels:items.map(g=>g.name),datasets:[{
+    data:values,backgroundColor:items.map(g=>g.color+"CC"),borderColor:items.map(g=>g.color),
+    borderWidth:1,borderRadius:5,maxBarThickness:26
+  }]},options,plugins:[organicValueLabels]});
+}
+function renderOrganicCharts(report){
+  destroyOrganicCharts();
+  const {stats,reportMonths}=report;
+  organicBars("reads","#organicReadsChart",stats,stats.map(s=>s.reads));
+  organicBars("engagement","#organicEngagementChart",stats,stats.map(s=>s.er),true);
+  const accounts=organicAccounts(report);
+  if(reportMonths.length===1){
+    organicBars("followers","#organicFollowersChart",accounts,accounts.map(a=>a.end));
+    return;
+  }
+  const canvas=$("#organicFollowersChart");
+  if(!organicChartAvailable(canvas,accounts.some(a=>a.series.some(v=>v!=null))))return;
+  const options=organicBaseChartOptions(organicChartTokens());
+  options.scales.y.beginAtZero=false;
+  options.scales.y.ticks.callback=v=>compactMetric(v);
+  options.scales.x.ticks.maxTicksLimit=8;
+  options.plugins.tooltip.callbacks={label:c=>c.dataset.label+": "+metricText(c.parsed.y)};
+  ORGANIC_CHARTS.followers=new Chart(canvas,{type:"line",data:{labels:reportMonths.map(monthLabel),
+    datasets:accounts.map(a=>({label:a.name,data:a.series,borderColor:a.color,backgroundColor:a.color,
+      pointRadius:3,pointHoverRadius:5,borderWidth:2,spanGaps:false}))},options});
+}
+function renderOrganic(){
+  const source=organicSources();
+  const report=organicReport(source,organicFilters(source));
+  const {rows,periodText}=report;
+  renderOrganicSummary(report);
+  renderOrganicCharts(report);
+  const top=rows.filter(x=>x.reads!=null&&x.reads!=="").sort((a,b)=>metricNumber(b.reads)-metricNumber(a.reads)).slice(0,5);
+  $("#organicTopPostsSub").textContent=`Highest-read posts for ${periodText}.`;
+  $("#organicTopPosts").innerHTML=top.length?top.map((x,i)=>{
+    const title=x.headlineEnglish||x.headlineChinese||"Untitled post";
+    const color=Object.hasOwn(CH,x.channel)?CH[x.channel].color:"var(--ink-3)";
+    return `<article class="organic-post"><div class="rank">Top ${i+1}</div>
+      <a href="${escAttr(safePostUrl(x.postUrl))}" target="_blank" rel="noopener">${esc(title)}</a>
+      <div class="post-stats"><span><i style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${color};margin-right:4px"></i>${esc(organicLabel(x.channel))}</span>
+      <span><b>${compactMetric(x.reads)}</b> reads</span><span><b>${metricPct(x.engagementRatePct)}</b> engagement rate</span></div></article>`;
+  }).join(""):`<div class="organic-empty" style="grid-column:1/-1">No reads reported for this selection.</div>`;
+  $("#organicDetailsSummary").textContent=`View ${rows.length} reported post${rows.length===1?'':'s'} for ${periodText}`;
+  renderOrganicTable(rows,periodText);
+  const run=SYNC_RUNS[0],done=run?.completed_at||run?.started_at;
+  const when=done?new Intl.DateTimeFormat("en-AU",{dateStyle:"medium",timeStyle:"short"}).format(new Date(done)):"";
+  $("#organicSyncSummary").textContent=run?`Last sync · ${when} · ${run.status}`:"No performance sync has run yet.";
+  if(source.current.length)$("#organicSyncSummary").textContent+="  ·  Latest reporting month · "+monthLabel(source.latest);
+  if(!organicLoaded)$("#organicSyncSummary").textContent="Waiting for calendar and performance data…";
 }
 async function syncOrganicPerformance(){
   const btn=$("#syncOrganic");btn.disabled=true;btn.textContent="Syncing…";
@@ -2500,6 +2742,11 @@ $("#poolAdd").onclick=e=>{e.stopPropagation();openPoolDrawer(null,true);};
 Object.entries(PANEL_COLLAPSE_CONFIG).forEach(([name,cfg])=>{$(cfg.button).onclick=e=>{e.stopPropagation();togglePanelCollapsed(name);};});
 $("#poolSearch").oninput=e=>{poolQuery=e.target.value.trim().toLowerCase();renderPool();};
 $("#statusFilter").onchange=e=>{boostFilter=e.target.value;renderPaid();};
+$("#organicMetrics").onclick=e=>{
+  const compact=$("#organicPlatformOverview").classList.toggle("compact");
+  e.currentTarget.setAttribute("aria-expanded",String(!compact));
+  e.currentTarget.textContent=compact?"Show all metrics":"Show fewer metrics";
+};
 $("#syncOrganic").onclick=syncOrganicPerformance;
 $$("#tabs button").forEach(b=>b.onclick=()=>{view=b.dataset.view;$$("#tabs button").forEach(x=>x.classList.toggle("active",x===b));
   $("#calView").style.display=view==="cal"?"":"none";
@@ -2566,6 +2813,7 @@ async function loadAll(){
   ORGANIC.length=0;(op.data||[]).map(rowToOrganic).forEach(function(r){ORGANIC.push(r);});
   FOLLOWERS.length=0;(fo.data||[]).map(rowToFollower).forEach(function(r){FOLLOWERS.push(r);});
   SYNC_RUNS.length=0;(sr.data||[]).forEach(function(r){SYNC_RUNS.push(r);});
+  organicLoaded=true;
   updateHistoryCount();
   rebuildMonths(); setMonth();
 }
