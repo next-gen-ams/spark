@@ -3,6 +3,12 @@ import { SNAPSHOT_LIMITS } from './snapshot-utils.mjs';
 const API_BASE = 'https://api.meltwater.com';
 
 const REVIEWED_TITLES = new Map(Object.entries({
+  '我们的家 热气腾腾 | 肖恩： 从“移动的家”到草原上的木屋': 'Our Warm, Bustling Home | Sean: From a Mobile Home to a Wooden House on the Grasslands',
+  '700余所高校、万余件作品汇聚上海 第25届上海国际大学生广告节闭幕': 'More Than 700 Universities and 10,000 Works Gather in Shanghai as the 25th International College Student Advertising Festival Closes',
+  '从领奖台到产业门口：第25届上海国际大学生广告节圆满闭幕': 'From the Awards Stage to Industry: The 25th Shanghai International College Student Advertising Festival Concludes',
+  '衣迪阿诺×梁燕：当高校学术力量遇上“行走的彝族美学”': 'Yidi Anuo × Liang Yan: University Research Meets Living Yi Aesthetics',
+  '咖啡渣变身3D打印建筑材料 皇家墨尔本理工大学探索废弃物再利用新路径': 'Coffee Grounds Become 3D-Printed Building Material as RMIT Explores New Ways to Reuse Waste',
+  'Kalu Zhang荣膺今日之星：从会计到设计师，时隔31年再登模特赛场': 'Kalu Zhang Named Star of the Day: From Accountant to Designer, Returning to the Runway After 31 Years',
   '澳洲动画专业博士留学入学要求一览': 'Entry Requirements for Animation PhD Study in Australia',
   '探校 | 怕中考锁死、怕高一选错？松江爱菊给出第三条升学路': 'School Visit | Songjiang Aiju Offers a Third Education Pathway Beyond Exam and Subject-Choice Concerns',
   '2026 广东初中毕业留学新加坡本科机构推荐：粤港教育等低龄升学盘点指南': '2026 Guide to Singapore Undergraduate Study Agencies for Guangdong Junior Secondary Graduates, Including Yuegang Education',

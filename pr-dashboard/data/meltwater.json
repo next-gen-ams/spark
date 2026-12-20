@@ -3,57 +3,29 @@
     "searchId": 29175637,
     "searchName": "RMIT China DSC",
     "rangeLabel": "Past 3 months",
-    "start": "2026-09-13T23:01:29.024Z",
-    "end": "2026-12-13T23:01:29.024Z",
-    "generatedAt": "2026-12-13T23:01:29.024Z",
+    "start": "2026-09-20T23:03:37.962Z",
+    "end": "2026-12-20T23:03:37.962Z",
+    "generatedAt": "2026-12-20T23:03:37.962Z",
     "cached": true,
     "refreshMode": "weekly",
-    "nextRefreshAt": "2026-12-20T23:00:00.000Z"
+    "nextRefreshAt": "2026-12-27T23:00:00.000Z"
   },
   "summary": {
-    "totalMentions": 224,
+    "totalMentions": 226,
     "averagePerDay": 2,
-    "positive": 2,
-    "positivePercent": 0.89,
-    "neutral": 222,
-    "neutralPercent": 99.11,
+    "positive": 3,
+    "positivePercent": 1.33,
+    "neutral": 223,
+    "neutralPercent": 98.67,
     "negative": 0,
     "negativePercent": 0,
-    "potentialReach": 2057693076,
-    "estimatedViews": 36695
+    "potentialReach": 2077663376,
+    "estimatedViews": 32617
   },
   "trend": [
     {
-      "date": "2026-09-13",
-      "count": 0
-    },
-    {
-      "date": "2026-09-14",
-      "count": 2
-    },
-    {
-      "date": "2026-09-15",
-      "count": 4
-    },
-    {
-      "date": "2026-09-16",
-      "count": 1
-    },
-    {
-      "date": "2026-09-17",
-      "count": 5
-    },
-    {
-      "date": "2026-09-18",
-      "count": 1
-    },
-    {
-      "date": "2026-09-19",
-      "count": 0
-    },
-    {
       "date": "2026-09-20",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-09-21",
@@ -305,7 +277,7 @@
     },
     {
       "date": "2026-11-22",
-      "count": 0
+      "count": 1
     },
     {
       "date": "2026-11-23",
@@ -390,41 +362,160 @@
     {
       "date": "2026-12-13",
       "count": 0
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 5
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0
+    },
+    {
+      "date": "2026-12-18",
+      "count": 8
+    },
+    {
+      "date": "2026-12-19",
+      "count": 3
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ],
   "topics": [
     {
       "name": "Colleges & universities",
-      "count": 114,
-      "percentage": 50.89
-    },
-    {
-      "name": "Study abroad",
-      "count": 34,
-      "percentage": 15.18
+      "count": 105,
+      "percentage": 46.46
     },
     {
       "name": "Design",
-      "count": 28,
-      "percentage": 12.5
+      "count": 30,
+      "percentage": 13.27
+    },
+    {
+      "name": "Study abroad",
+      "count": 22,
+      "percentage": 9.73
     },
     {
       "name": "Fashion design",
-      "count": 19,
-      "percentage": 8.48
+      "count": 20,
+      "percentage": 8.85
     },
     {
       "name": "AI & machine learning",
       "count": 8,
-      "percentage": 3.57
+      "percentage": 3.54
     },
     {
       "name": "Architecture",
       "count": 4,
-      "percentage": 1.79
+      "percentage": 1.77
     }
   ],
   "mentions": [
+    {
+      "id": "Ck96H4rN83FpYDXQ_Eo0l_BKEIo",
+      "title": "我们的家 热气腾腾 | 肖恩： 从“移动的家”到草原上的木屋",
+      "titleEn": "Our Warm, Bustling Home | Sean: From a Mobile Home to a Wooden House on the Grasslands",
+      "source": "搜狐新闻",
+      "sourceType": "news",
+      "url": "https://www.sohu.com/a/1116931616_121123740",
+      "publishedDate": "2026-12-19T02:05:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 16564070,
+      "estimatedViews": 10
+    },
+    {
+      "id": "twpy491mYZggnbebaT1jEI-iqEY",
+      "title": "700余所高校、万余件作品汇聚上海 第25届上海国际大学生广告节闭幕",
+      "titleEn": "More Than 700 Universities and 10,000 Works Gather in Shanghai as the 25th International College Student Advertising Festival Closes",
+      "source": "中国新闻网-中新网天津",
+      "sourceType": "news",
+      "url": "https://www.sh.chinanews.com.cn/kjjy/2026-12-18/152083.shtml",
+      "publishedDate": "2026-12-18T14:20:29.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 284,
+      "estimatedViews": 0
+    },
+    {
+      "id": "uL91OknNbKoz9Riz873MWAou5O4",
+      "title": "从领奖台到产业门口：第25届上海国际大学生广告节圆满闭幕",
+      "titleEn": "From the Awards Stage to Industry: The 25th Shanghai International College Student Advertising Festival Concludes",
+      "source": "news.sina.com.cn / 新浪新闻",
+      "sourceType": "news",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-18/doc-inkeqcvf6016342.shtml",
+      "publishedDate": "2026-12-18T11:32:51.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 11543792,
+      "estimatedViews": 0
+    },
+    {
+      "id": "SD_JThsfxQf3qA4pmBPD6trDyDk",
+      "title": "衣迪阿诺×梁燕：当高校学术力量遇上“行走的彝族美学”",
+      "titleEn": "Yidi Anuo × Liang Yan: University Research Meets Living Yi Aesthetics",
+      "source": "企业口碑网",
+      "sourceType": "news",
+      "url": "http://www.qykb.cn/plus/view.php?aid=462247",
+      "publishedDate": "2026-12-17T19:30:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 0,
+      "estimatedViews": 0
+    },
+    {
+      "id": "b7cn5rNKwy9uq16wDqnW6-0zmcU",
+      "title": "咖啡渣变身3D打印建筑材料 皇家墨尔本理工大学探索废弃物再利用新路径",
+      "titleEn": "Coffee Grounds Become 3D-Printed Building Material as RMIT Explores New Ways to Reuse Waste",
+      "source": "Hexun.com / 和讯网",
+      "sourceType": "news",
+      "url": "https://news.hexun.com/2026-12-16/225430098.html",
+      "publishedDate": "2026-12-16T04:03:04.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 98108,
+      "estimatedViews": 13
+    },
+    {
+      "id": "dpIN2GTC4O8Hdl3A8kJhjD8W9YQ",
+      "title": "咖啡渣变身3D打印建筑材料 皇家墨尔本理工大学探索废弃物再利用新路径",
+      "titleEn": "Coffee Grounds Become 3D-Printed Building Material as RMIT Explores New Ways to Reuse Waste",
+      "source": "资讯中国",
+      "sourceType": "news",
+      "url": "http://cn.geceo.com/hangye/156118.html",
+      "publishedDate": "2026-12-16T02:33:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 0,
+      "estimatedViews": 0
+    },
+    {
+      "id": "hC13uWM9afh3pPgCAkCnqUyyKbo",
+      "title": "咖啡渣变身3D打印建筑材料 皇家墨尔本理工大学探索废弃物再利用新路径",
+      "titleEn": "Coffee Grounds Become 3D-Printed Building Material as RMIT Explores New Ways to Reuse Waste",
+      "source": "NetEase News / 网易新闻",
+      "sourceType": "news",
+      "url": "https://www.163.com/tech/article/LE8VIVRH00099BK0.html",
+      "publishedDate": "2026-12-16T02:21:11.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 29036259,
+      "estimatedViews": 120
+    },
     {
       "id": "WFYtsr8_WHwRjGfDB6V_FItG1vI",
       "title": "澳洲动画专业博士留学入学要求一览",
@@ -683,6 +774,19 @@
       "sentiment": "neutral",
       "language": "zh-Hans",
       "reach": 17054056,
+      "estimatedViews": 22
+    },
+    {
+      "id": "Ssziefi1s4x0fdUAZWNuEKql2No",
+      "title": "Kalu Zhang荣膺今日之星：从会计到设计师，时隔31年再登模特赛场",
+      "titleEn": "Kalu Zhang Named Star of the Day: From Accountant to Designer, Returning to the Runway After 31 Years",
+      "source": "搜狐新闻",
+      "sourceType": "news",
+      "url": "https://www.sohu.com/a/1104826462_121683816",
+      "publishedDate": "2026-11-22T05:48:00.000Z",
+      "sentiment": "positive",
+      "language": "zh-Hans",
+      "reach": 16564070,
       "estimatedViews": 22
     },
     {
@@ -970,110 +1074,6 @@
       "language": "zh-Hans",
       "reach": 329294,
       "estimatedViews": 883
-    },
-    {
-      "id": "bpC7QXp0weSLTH9wgxBwdKGmPC4",
-      "title": "2026全球能源前沿报告：光热发电配套大容量熔盐储热实现规模化部署",
-      "titleEn": "2026 Global Energy Frontiers Report: Large-Scale Deployment of High-Capacity Molten Salt Thermal Storage for Solar Thermal Power",
-      "source": "CSP PLAZA / 光热发电网",
-      "sourceType": "news",
-      "url": "https://www.cspplaza.com/article-23264-1.html",
-      "publishedDate": "2026-10-12T09:51:50.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 5574,
-      "estimatedViews": 7
-    },
-    {
-      "id": "FBsxyNbkiiis-UzNYl5DiaPgnEg",
-      "title": "研究报告 | 全球能源领域前沿技术发展报告（2026）",
-      "titleEn": "Research Report | Frontier Technology Developments in Global Energy (2026)",
-      "source": "今日头条",
-      "sourceType": "news",
-      "url": "https://www.toutiao.com/article/7695667144402518568/",
-      "publishedDate": "2026-10-12T06:47:00.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 8441549,
-      "estimatedViews": 68
-    },
-    {
-      "id": "Ng3u24yll22fd1BVq0jlXchpsF4",
-      "title": "澳洲游戏设计专业申请流程解析",
-      "titleEn": "The Application Process for Game Design Programs in Australia",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/20261012141537.html",
-      "publishedDate": "2026-10-12T06:15:37.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
-    },
-    {
-      "id": "5wrLG62qY4CYSRugXSuyAEwt0Eg",
-      "title": "澳洲服装设计本科留学申请要求",
-      "titleEn": "Entry Requirements for Undergraduate Fashion Design Study in Australia",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/2026101117956.html",
-      "publishedDate": "2026-10-11T09:09:56.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
-    },
-    {
-      "id": "Xi7kZngsOJ3n83Bs8ECBDQtifJU",
-      "title": "澳洲奢侈品管理专业研究生留学入学条件",
-      "titleEn": "Entry Requirements for Postgraduate Luxury Management Study in Australia",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/20261011163951.html",
-      "publishedDate": "2026-10-11T08:39:51.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
-    },
-    {
-      "id": "3waUfsq4UO6kjEFXbyacvHFAtyQ",
-      "title": "中戏出国留学条件2026申请流程与工薪适配方案",
-      "titleEn": "Central Academy of Drama Study-Abroad Entry Requirements and Application Process for 2026, with Options for Working Families",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yypx/1309177.html",
-      "publishedDate": "2026-10-11T07:42:29.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
-    },
-    {
-      "id": "IywL8HAkokaaelZcS51i8CkZdDw",
-      "title": "澳洲室内设计本科留学有什么条件",
-      "titleEn": "What Are the Entry Requirements for Undergraduate Interior Design in Australia?",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/2026101194425.html",
-      "publishedDate": "2026-10-11T01:44:25.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
-    },
-    {
-      "id": "u6vznUgYxIoNfkiZK-i_Q43u7UU",
-      "title": "研究报告 | 全球能源领域前沿技术发展报告（2026）",
-      "titleEn": "Research Report | Frontier Technology Developments in Global Energy (2026)",
-      "source": "中国电力新闻网",
-      "sourceType": "news",
-      "url": "https://www.cpnn.com.cn/news/zngc/202610/t20261009_1918868.html",
-      "publishedDate": "2026-10-09T10:23:36.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 31722,
-      "estimatedViews": 35
     }
   ],
   "peaks": [

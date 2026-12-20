@@ -3,53 +3,29 @@
     "searchId": 29175637,
     "searchName": "RMIT China DSC",
     "rangeLabel": "Past 3 months",
-    "start": "2026-09-07T12:25:22.870Z",
-    "end": "2026-12-07T12:25:22.870Z",
-    "generatedAt": "2026-12-07T12:25:22.870Z",
+    "start": "2026-09-13T23:01:29.024Z",
+    "end": "2026-12-13T23:01:29.024Z",
+    "generatedAt": "2026-12-13T23:01:29.024Z",
     "cached": true,
     "refreshMode": "weekly",
-    "nextRefreshAt": "2026-12-13T23:00:00.000Z"
+    "nextRefreshAt": "2026-12-20T23:00:00.000Z"
   },
   "summary": {
-    "totalMentions": 225,
+    "totalMentions": 224,
     "averagePerDay": 2,
-    "positive": 3,
-    "positivePercent": 1.33,
+    "positive": 2,
+    "positivePercent": 0.89,
     "neutral": 222,
-    "neutralPercent": 98.67,
+    "neutralPercent": 99.11,
     "negative": 0,
     "negativePercent": 0,
-    "potentialReach": 2120278360,
-    "estimatedViews": 35872
+    "potentialReach": 2057693076,
+    "estimatedViews": 36695
   },
   "trend": [
     {
-      "date": "2026-09-07",
-      "count": 1
-    },
-    {
-      "date": "2026-09-08",
-      "count": 4
-    },
-    {
-      "date": "2026-09-09",
-      "count": 1
-    },
-    {
-      "date": "2026-09-10",
-      "count": 2
-    },
-    {
-      "date": "2026-09-11",
-      "count": 0
-    },
-    {
-      "date": "2026-09-12",
-      "count": 2
-    },
-    {
       "date": "2026-09-13",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-09-14",
@@ -77,7 +53,7 @@
     },
     {
       "date": "2026-09-20",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-09-21",
@@ -389,6 +365,30 @@
     },
     {
       "date": "2026-12-07",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
+    },
+    {
+      "date": "2026-12-09",
+      "count": 2
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
+      "count": 3
+    },
+    {
+      "date": "2026-12-12",
+      "count": 2
+    },
+    {
+      "date": "2026-12-13",
       "count": 0
     }
   ],
@@ -396,35 +396,100 @@
     {
       "name": "Colleges & universities",
       "count": 114,
-      "percentage": 50.67
+      "percentage": 50.89
     },
     {
       "name": "Study abroad",
-      "count": 38,
-      "percentage": 16.89
+      "count": 34,
+      "percentage": 15.18
     },
     {
       "name": "Design",
-      "count": 27,
-      "percentage": 12
+      "count": 28,
+      "percentage": 12.5
     },
     {
       "name": "Fashion design",
       "count": 19,
-      "percentage": 8.44
+      "percentage": 8.48
     },
     {
       "name": "AI & machine learning",
       "count": 8,
-      "percentage": 3.56
+      "percentage": 3.57
     },
     {
       "name": "Architecture",
       "count": 4,
-      "percentage": 1.78
+      "percentage": 1.79
     }
   ],
   "mentions": [
+    {
+      "id": "WFYtsr8_WHwRjGfDB6V_FItG1vI",
+      "title": "澳洲动画专业博士留学入学要求一览",
+      "titleEn": "Entry Requirements for Animation PhD Study in Australia",
+      "source": "中国教育在线",
+      "sourceType": "news",
+      "url": "https://www.eol.cn/liuxue/yslx/202612121459081383141.html",
+      "publishedDate": "2026-12-12T06:59:09.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 310970,
+      "estimatedViews": 555
+    },
+    {
+      "id": "U5suweeBW2fBhmJjBk3zoq6Ceno",
+      "title": "探校 | 怕中考锁死、怕高一选错？松江爱菊给出第三条升学路",
+      "titleEn": "School Visit | Songjiang Aiju Offers a Third Education Pathway Beyond Exam and Subject-Choice Concerns",
+      "source": "今日头条",
+      "sourceType": "news",
+      "url": "https://www.toutiao.com/article/7718008995251782186/",
+      "publishedDate": "2026-12-11T11:36:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 7523295,
+      "estimatedViews": 48
+    },
+    {
+      "id": "tjbmY1pUpjutR_PckRlviH3R9s8",
+      "title": "2026 广东初中毕业留学新加坡本科机构推荐：粤港教育等低龄升学盘点指南",
+      "titleEn": "2026 Guide to Singapore Undergraduate Study Agencies for Guangdong Junior Secondary Graduates, Including Yuegang Education",
+      "source": "咸宁新闻网",
+      "sourceType": "news",
+      "url": "http://news.xnnews.com.cn/hangy/202612/t20261209_9354432.shtml",
+      "publishedDate": "2026-12-09T12:26:37.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 36128,
+      "estimatedViews": 135
+    },
+    {
+      "id": "Tory8iM5Mf45jOuI1B_OJ6a6dT4",
+      "title": "皇艺伦艺圣马丁RMIT…我拿了英澳大满贯",
+      "titleEn": "Royal College of Art, University of the Arts London, Central Saint Martins, RMIT: I Received Offers Across the UK and Australia",
+      "source": "搜狐新闻",
+      "sourceType": "news",
+      "url": "https://www.sohu.com/a/1112100559_784687",
+      "publishedDate": "2026-12-08T16:02:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 16564070,
+      "estimatedViews": 22
+    },
+    {
+      "id": "RGdPcbpOYC1I2SHweq-dqwdSYDc",
+      "title": "澳洲平面设计专业研究生有前途吗",
+      "titleEn": "What Are the Career Prospects for Graphic Design Postgraduates in Australia?",
+      "source": "中国教育在线",
+      "sourceType": "news",
+      "url": "https://www.eol.cn/liuxue/yslx/202612071455581377175.html",
+      "publishedDate": "2026-12-07T06:55:59.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 384096,
+      "estimatedViews": 555
+    },
     {
       "id": "gfVe9ZZbrbDkFacMwLJbxbB5ulM",
       "title": "台湾传媒类专业硕士留学申请难度等同于澳洲平面设计硕士申请",
@@ -1009,71 +1074,6 @@
       "language": "zh-Hans",
       "reach": 31722,
       "estimatedViews": 35
-    },
-    {
-      "id": "wnhIEUgpsQgdKjPkIVgNeQ34SqU",
-      "title": "澳洲美术专业研究生留学申请条件及作品集要求详解",
-      "titleEn": "Postgraduate Fine Art in Australia: Entry and Portfolio Requirements",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/20261009104729.html",
-      "publishedDate": "2026-10-09T02:47:29.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 398340,
-      "estimatedViews": 883
-    },
-    {
-      "id": "ftf67YCFOgjYNVdHdnKqr-h9ISk",
-      "title": "SS2027 BFW NEXT｜下一种风格，正在成形",
-      "titleEn": "BFW NEXT | The Next Style Is Taking Shape",
-      "source": "freestyle潮流网",
-      "sourceType": "news",
-      "url": "https://www.freestyle666.com/a/shizhuang/shizhuangzhou/2026/1008/30010.html",
-      "publishedDate": "2026-10-08T15:59:59.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 1975,
-      "estimatedViews": 11
-    },
-    {
-      "id": "zOwFH4Sck7EVbk1IeP73-75cVSw",
-      "title": "中澳设计教育论坛在上海举行",
-      "titleEn": "China–Australia Design Education Forum Takes Place in Shanghai",
-      "source": "新华网",
-      "sourceType": "news",
-      "url": "http://sh.news.cn/20261008/1b2e3e713d4e4b07a5030a6783d270a4/c.html",
-      "publishedDate": "2026-10-08T11:52:29.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 2027599,
-      "estimatedViews": 322
-    },
-    {
-      "id": "G1CvZgJbAet10LlwJCOq5bOOVI4",
-      "title": "养老大调研丨从安全监测到情感陪伴，国外智慧养老给北京哪些启示？",
-      "titleEn": "From Safety Monitoring to Companionship: What Can Beijing Learn from Smart Aged Care Abroad?",
-      "source": "今日头条",
-      "sourceType": "news",
-      "url": "https://www.toutiao.com/article/7694127616941146687/",
-      "publishedDate": "2026-10-08T03:04:00.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 8441549,
-      "estimatedViews": 68
-    },
-    {
-      "id": "8OxL0h9bu7S5t2j4eaYnL4UVT2c",
-      "title": "养老大调研丨从安全监测到情感陪伴，国外智慧养老给北京哪些启示？",
-      "titleEn": "From Safety Monitoring to Companionship: What Can Beijing Learn from Smart Aged Care Abroad?",
-      "source": "京报网",
-      "sourceType": "news",
-      "url": "https://news.bjd.com.cn/2026/10/08/11986787.shtml",
-      "publishedDate": "2026-10-08T02:49:00.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 292452,
-      "estimatedViews": 14
     }
   ],
   "peaks": [
@@ -1095,30 +1095,30 @@
           "estimatedViews": 127
         },
         {
-          "id": "cPvGuodkI4hkg4JSpXGCKDYTGe0",
-          "title": "从“建造”到“创造“：城市与产业变化带来艺术设计教育新命题",
-          "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
-          "source": "今日头条",
-          "sourceType": "news",
-          "url": "https://www.toutiao.com/article/7688029637980537383/",
-          "publishedDate": "2026-09-21T16:41:00.000Z",
-          "sentiment": "neutral",
-          "language": "zh-Hans",
-          "reach": 8562549,
-          "estimatedViews": 68
-        },
-        {
-          "id": "ijf1Oitt2awEZPSK_TtLTAWbI8w",
+          "id": "oFxYAjM9VVjvTIuxg_cjG5-nDZo",
           "title": "从“建造”到“创造“：城市与产业变化带来的艺术设计教育新命题",
           "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
-          "source": "北晚在线",
+          "source": "搜狐新闻",
           "sourceType": "news",
-          "url": "https://www.takefoto.cn/news/2026/09/21/11967638.shtml",
-          "publishedDate": "2026-09-21T07:11:00.000Z",
+          "url": "https://www.sohu.com/a/1078991782_120244154",
+          "publishedDate": "2026-09-21T06:47:00.000Z",
           "sentiment": "neutral",
           "language": "zh-Hans",
-          "reach": 14250,
-          "estimatedViews": 19
+          "reach": 17156201,
+          "estimatedViews": 22
+        },
+        {
+          "id": "t0VR_NYGmefBJzrJD6xL14NRTO4",
+          "title": "从“建造”到“创造“：城市与产业变化带来的艺术设计教育新命题",
+          "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
+          "source": "解放日报 Jiefang Daily",
+          "sourceType": "news",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1181031&sid=11",
+          "publishedDate": "2026-09-20T23:47:00.000Z",
+          "sentiment": "neutral",
+          "language": "zh-Hans",
+          "reach": 429714,
+          "estimatedViews": 0
         }
       ]
     },
@@ -1153,17 +1153,17 @@
           "estimatedViews": 62
         },
         {
-          "id": "Hw2pX6gH0w5ZQ5oG4KSgG-jZYv4",
-          "title": "澳洲服装设计硕士就业前景解析：悉尼墨尔本热门城市与作品集准备要点",
-          "titleEn": "Fashion Design Master's Degrees in Australia: Career Prospects and Portfolio Preparation",
-          "source": "中国教育在线",
+          "id": "RQ9k1zNo_xcumSzM6fP-BxVncmM",
+          "title": "上海大学再次亮相世界设计之都大会",
+          "titleEn": "Shanghai University Returns to the World Design Cities Conference",
+          "source": "解放日报 Jiefang Daily",
           "sourceType": "news",
-          "url": "https://www.eol.cn/liuxue/yslx/20260929104829.html",
-          "publishedDate": "2026-09-29T02:48:29.000Z",
+          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1186546&sid=200",
+          "publishedDate": "2026-09-28T20:36:00.000Z",
           "sentiment": "neutral",
-          "language": "zh-Hans",
-          "reach": 398340,
-          "estimatedViews": 883
+          "language": "zh-Hant",
+          "reach": 429714,
+          "estimatedViews": 0
         }
       ]
     },
