@@ -3,57 +3,29 @@
     "searchId": 29175637,
     "searchName": "RMIT China DSC",
     "rangeLabel": "Past 3 months",
-    "start": "2026-09-20T23:03:37.962Z",
-    "end": "2026-12-20T23:03:37.962Z",
-    "generatedAt": "2026-12-20T23:03:37.962Z",
+    "start": "2026-09-27T23:06:35.130Z",
+    "end": "2026-12-27T23:06:35.130Z",
+    "generatedAt": "2026-12-27T23:06:35.130Z",
     "cached": true,
     "refreshMode": "weekly",
-    "nextRefreshAt": "2026-12-27T23:00:00.000Z"
+    "nextRefreshAt": "2027-01-03T23:00:00.000Z"
   },
   "summary": {
-    "totalMentions": 226,
+    "totalMentions": 196,
     "averagePerDay": 2,
     "positive": 3,
-    "positivePercent": 1.33,
-    "neutral": 223,
-    "neutralPercent": 98.67,
+    "positivePercent": 1.53,
+    "neutral": 193,
+    "neutralPercent": 98.47,
     "negative": 0,
     "negativePercent": 0,
-    "potentialReach": 2077663376,
-    "estimatedViews": 32617
+    "potentialReach": 1810697707,
+    "estimatedViews": 29287
   },
   "trend": [
     {
-      "date": "2026-09-20",
-      "count": 0
-    },
-    {
-      "date": "2026-09-21",
-      "count": 19
-    },
-    {
-      "date": "2026-09-22",
-      "count": 5
-    },
-    {
-      "date": "2026-09-23",
-      "count": 4
-    },
-    {
-      "date": "2026-09-24",
-      "count": 0
-    },
-    {
-      "date": "2026-09-25",
-      "count": 1
-    },
-    {
-      "date": "2026-09-26",
-      "count": 1
-    },
-    {
       "date": "2026-09-27",
-      "count": 2
+      "count": 0
     },
     {
       "date": "2026-09-28",
@@ -390,41 +362,95 @@
     {
       "date": "2026-12-20",
       "count": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 1
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0
     }
   ],
   "topics": [
     {
       "name": "Colleges & universities",
-      "count": 105,
-      "percentage": 46.46
+      "count": 80,
+      "percentage": 40.82
     },
     {
       "name": "Design",
-      "count": 30,
+      "count": 26,
       "percentage": 13.27
     },
     {
       "name": "Study abroad",
-      "count": 22,
-      "percentage": 9.73
+      "count": 18,
+      "percentage": 9.18
     },
     {
       "name": "Fashion design",
-      "count": 20,
-      "percentage": 8.85
+      "count": 16,
+      "percentage": 8.16
     },
     {
       "name": "AI & machine learning",
       "count": 8,
-      "percentage": 3.54
+      "percentage": 4.08
     },
     {
       "name": "Architecture",
-      "count": 4,
-      "percentage": 1.77
+      "count": 2,
+      "percentage": 1.02
     }
   ],
   "mentions": [
+    {
+      "id": "Nq-kJNoPEFIs_eTzqPNNXB6PDUQ",
+      "title": "著名学者去世，曾兼任C9大学教授",
+      "titleEn": "Prominent Scholar Dies; Previously Held a Professorship at a C9 University",
+      "source": "NetEase News / 网易新闻",
+      "sourceType": "news",
+      "url": "https://www.163.com/dy/article/LESKFVKF0536N8D8.html",
+      "publishedDate": "2026-12-23T17:45:10.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 29036259,
+      "estimatedViews": 55
+    },
+    {
+      "id": "eCEHk0LY6WendhpFbMe3VdL7bL0",
+      "title": "从领奖台到产业门口：第25届上海国际大学生广告节圆满闭幕",
+      "titleEn": "From the Awards Stage to Industry: The 25th Shanghai International College Student Advertising Festival Concludes",
+      "source": "今日头条",
+      "sourceType": "news",
+      "url": "https://www.toutiao.com/article/7721653289850438186/",
+      "publishedDate": "2026-12-21T07:28:00.000Z",
+      "sentiment": "neutral",
+      "language": "zh-Hans",
+      "reach": 7523295,
+      "estimatedViews": 22
+    },
     {
       "id": "Ck96H4rN83FpYDXQ_Eo0l_BKEIo",
       "title": "我们的家 热气腾腾 | 肖恩： 从“移动的家”到草原上的木屋",
@@ -1048,80 +1074,9 @@
       "language": "zh-Hans",
       "reach": 82893,
       "estimatedViews": 72
-    },
-    {
-      "id": "pTI0UjX5VBWMoWcvScVGWDH-SPg",
-      "title": "2026交互设计本科留学前十所院校有哪些",
-      "titleEn": "Which Are the Top 10 Schools for Undergraduate Interactive Design Study Abroad in 2026?",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/2026102295415.html",
-      "publishedDate": "2026-10-22T01:54:15.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 666
-    },
-    {
-      "id": "EZDzseLPP0FIzMqhkwQ9bc6kIHY",
-      "title": "澳洲游戏设计本科留学申请条件是什么",
-      "titleEn": "Entry Requirements for Undergraduate Game Design Study in Australia",
-      "source": "中国教育在线",
-      "sourceType": "news",
-      "url": "https://www.eol.cn/liuxue/yslx/20261015173011.html",
-      "publishedDate": "2026-10-15T09:30:11.000Z",
-      "sentiment": "neutral",
-      "language": "zh-Hans",
-      "reach": 329294,
-      "estimatedViews": 883
     }
   ],
   "peaks": [
-    {
-      "date": "2026-09-21",
-      "count": 19,
-      "mentions": [
-        {
-          "id": "2i-C2iEFNw7wOeW_b4ltZI9SxXw",
-          "title": "从“建造”到“创造“：城市与产业变化带来的艺术设计教育新命题",
-          "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
-          "source": "NetEase News / 网易新闻",
-          "sourceType": "news",
-          "url": "https://www.163.com/dy/article/L7C0EJBJ05506BEH.html",
-          "publishedDate": "2026-09-21T06:57:10.000Z",
-          "sentiment": "neutral",
-          "language": "zh-Hans",
-          "reach": 28311861,
-          "estimatedViews": 127
-        },
-        {
-          "id": "oFxYAjM9VVjvTIuxg_cjG5-nDZo",
-          "title": "从“建造”到“创造“：城市与产业变化带来的艺术设计教育新命题",
-          "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
-          "source": "搜狐新闻",
-          "sourceType": "news",
-          "url": "https://www.sohu.com/a/1078991782_120244154",
-          "publishedDate": "2026-09-21T06:47:00.000Z",
-          "sentiment": "neutral",
-          "language": "zh-Hans",
-          "reach": 17156201,
-          "estimatedViews": 22
-        },
-        {
-          "id": "t0VR_NYGmefBJzrJD6xL14NRTO4",
-          "title": "从“建造”到“创造“：城市与产业变化带来的艺术设计教育新命题",
-          "titleEn": "From “Building” to “Creating”: New Questions for Art and Design Education Amid Urban and Industrial Change",
-          "source": "解放日报 Jiefang Daily",
-          "sourceType": "news",
-          "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1181031&sid=11",
-          "publishedDate": "2026-09-20T23:47:00.000Z",
-          "sentiment": "neutral",
-          "language": "zh-Hans",
-          "reach": 429714,
-          "estimatedViews": 0
-        }
-      ]
-    },
     {
       "date": "2026-09-29",
       "count": 14,
@@ -1209,6 +1164,51 @@
           "language": "zh-Hans",
           "reach": 398340,
           "estimatedViews": 883
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "count": 11,
+      "mentions": [
+        {
+          "id": "HM7myBVHRbk4XEbQDK7JT0F_WA0",
+          "title": "固态电池神话破灭？中科院发“王炸”，2026电池江湖或将迎新变局",
+          "titleEn": "Is the Solid-State Battery Hype Over? Chinese Academy of Sciences Announces a Breakthrough That Could Reshape the Sector in 2026",
+          "source": "搜狐新闻",
+          "sourceType": "news",
+          "url": "https://www.sohu.com/a/1084832606_122575080",
+          "publishedDate": "2026-10-07T13:43:00.000Z",
+          "sentiment": "neutral",
+          "language": "zh-Hans",
+          "reach": 15549867,
+          "estimatedViews": 22
+        },
+        {
+          "id": "G1CvZgJbAet10LlwJCOq5bOOVI4",
+          "title": "养老大调研丨从安全监测到情感陪伴，国外智慧养老给北京哪些启示？",
+          "titleEn": "From Safety Monitoring to Companionship: What Can Beijing Learn from Smart Aged Care Abroad?",
+          "source": "今日头条",
+          "sourceType": "news",
+          "url": "https://www.toutiao.com/article/7694127616941146687/",
+          "publishedDate": "2026-10-08T03:04:00.000Z",
+          "sentiment": "neutral",
+          "language": "zh-Hans",
+          "reach": 8441549,
+          "estimatedViews": 68
+        },
+        {
+          "id": "zOwFH4Sck7EVbk1IeP73-75cVSw",
+          "title": "中澳设计教育论坛在上海举行",
+          "titleEn": "China–Australia Design Education Forum Takes Place in Shanghai",
+          "source": "新华网",
+          "sourceType": "news",
+          "url": "http://sh.news.cn/20261008/1b2e3e713d4e4b07a5030a6783d270a4/c.html",
+          "publishedDate": "2026-10-08T11:52:29.000Z",
+          "sentiment": "neutral",
+          "language": "zh-Hans",
+          "reach": 2027599,
+          "estimatedViews": 322
         }
       ]
     }
