@@ -3,6 +3,7 @@ import { SNAPSHOT_LIMITS } from './snapshot-utils.mjs';
 const API_BASE = 'https://api.meltwater.com';
 
 const REVIEWED_TITLES = new Map(Object.entries({
+  '著名学者去世，曾兼任C9大学教授': 'Prominent Scholar Dies; Previously Held a Professorship at a C9 University',
   '我们的家 热气腾腾 | 肖恩： 从“移动的家”到草原上的木屋': 'Our Warm, Bustling Home | Sean: From a Mobile Home to a Wooden House on the Grasslands',
   '700余所高校、万余件作品汇聚上海 第25届上海国际大学生广告节闭幕': 'More Than 700 Universities and 10,000 Works Gather in Shanghai as the 25th International College Student Advertising Festival Closes',
   '从领奖台到产业门口：第25届上海国际大学生广告节圆满闭幕': 'From the Awards Stage to Industry: The 25th Shanghai International College Student Advertising Festival Concludes',
